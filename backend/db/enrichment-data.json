@@ -1,0 +1,1294 @@
+{
+ "version": 7,
+ "firstId": 62,
+ "lastId": 131,
+ "shared_sources": {
+  "uz-east-mammals": {
+   "title": "Анализ современного состояния фауны редких млекопитающих восточной части Узбекистана",
+   "organization": "CyberLeninka (ilmiy maqola)",
+   "url": "https://cyberleninka.ru/article/n/analiz-sovremennogo-sostoyaniya-fauny-redkih-mlekopitayuschih-vostochnoy-chasti-uzbekistana",
+   "year": null,
+   "type": "paper"
+  },
+  "rb2019-ruwiki-mammals": {
+   "title": "Список млекопитающих, занесённых в Красную книгу Узбекистана (по изданию 2019 г.)",
+   "organization": "Vikipediya (ikkilamchi ro'yxat; asl manba — Qizil kitob)",
+   "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BC%D0%BB%D0%B5%D0%BA%D0%BE%D0%BF%D0%B8%D1%82%D0%B0%D1%8E%D1%89%D0%B8%D1%85,_%D0%B7%D0%B0%D0%BD%D0%B5%D1%81%D1%91%D0%BD%D0%BD%D1%8B%D1%85_%D0%B2_%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D1%83%D1%8E_%D0%BA%D0%BD%D0%B8%D0%B3%D1%83_%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D0%B0",
+   "year": 2019,
+   "type": "website"
+  },
+  "rb2019-ruwiki-fish": {
+   "title": "Список рыб, занесённых в Красную книгу Узбекистана (по изданию 2019 г.)",
+   "organization": "Vikipediya (ikkilamchi ro'yxat; asl manba — Qizil kitob)",
+   "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D1%80%D1%8B%D0%B1,_%D0%B7%D0%B0%D0%BD%D0%B5%D1%81%D1%91%D0%BD%D0%BD%D1%8B%D1%85_%D0%B2_%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D1%83%D1%8E_%D0%BA%D0%BD%D0%B8%D0%B3%D1%83_%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D0%B0",
+   "year": 2019,
+   "type": "website"
+  },
+  "rb2019-savemanul": {
+   "title": "Red Book: Republic of Uzbekistan (2019) — Pallas's cat",
+   "organization": "savemanul.org",
+   "url": "https://savemanul.org/download/red-book-republic-of-uzbekistan/",
+   "year": 2019,
+   "type": "website"
+  },
+  "uz-birds-checklist": {
+   "title": "Полный список видов птиц Узбекистана",
+   "organization": "uzbekistan.birding.day",
+   "url": "https://uzbekistan.birding.day/m/v2checklist.php?l=ru",
+   "year": null,
+   "type": "website"
+  },
+  "birds-uz": {
+   "title": "Birds.uz — Степной орёл (Aquila nipalensis)",
+   "organization": "Birds.uz",
+   "url": "https://t.me/s/birdsuz?before=270",
+   "year": null,
+   "type": "website"
+  },
+  "cabar-redbook": {
+   "title": "Along the Red Line: How to Prevent the Extinction of Rare Animal Species in Uzbekistan?",
+   "organization": "CABAR / Cabar School",
+   "url": "https://school.cabar.asia/en/articles/along-the-red-line-how-to-prevent-the-extinction-of-rare-animal-species-in-uzbekistan/",
+   "year": null,
+   "type": "website"
+  },
+  "govuz-saiga": {
+   "title": "Фауна пустыни Аралкум: редкие сайгаки в объективе фотоловушки",
+   "organization": "gov.uz (Ekologiya vazirligi)",
+   "url": "https://gov.uz/ru/eco/news/view/44712",
+   "year": 2025,
+   "type": "government"
+  },
+  "afisha-migrants": {
+   "title": "Мигрирующие животные, занесенные в «Красную книгу» Узбекистана",
+   "organization": "afisha.uz",
+   "url": "https://www.afisha.uz/ru/gorod/2023/11/10/animals",
+   "year": 2023,
+   "type": "website"
+  },
+  "timesca-houbara": {
+   "title": "Thousands of Red-listed Birds Released in Uzbekistan",
+   "organization": "The Times of Central Asia (gov.uz ma'lumoti)",
+   "url": "https://timesca.com/?p=24400",
+   "year": null,
+   "type": "website"
+  },
+  "zin-tortoise": {
+   "title": "Опыт сохранения среднеазиатской черепахи Agrionemys horsfieldii (Kashkarov va boshq.)",
+   "organization": "Труды Зоологического института РАН, 2024",
+   "url": "https://zin.ru/journals/trudyzin/doc/vol_328_4/TZ_328_4_Kashkarov.pdf",
+   "year": 2024,
+   "type": "paper"
+  },
+  "seaturtle-green": {
+   "title": "Green Turtle (IUCN status update, 2025)",
+   "organization": "seaturtlestatus.org",
+   "url": "https://www.seaturtlestatus.org/green-turtle",
+   "year": 2025,
+   "type": "website"
+  }
+ },
+ "species": {
+  "62": {
+   "scientific_name": "Ursus arctos",
+   "synonyms": [],
+   "subcategory": "Ursidae",
+   "iucn_code": "LC",
+   "is_uzbekistan": true,
+   "country": "Uzbekistan, Kazakhstan, Kyrgyzstan / O'zbekiston, Qozog'iston, Qirg'iziston / Узбекистан, Казахстан, Киргизия",
+   "key": "brown-bear",
+   "sources": [
+    [
+     "iucn",
+     "Ursus arctos"
+    ],
+    [
+     "shared",
+     "uz-east-mammals"
+    ]
+   ]
+  },
+  "63": {
+   "scientific_name": "Marmota menzbieri",
+   "synonyms": [],
+   "subcategory": "Sciuridae",
+   "iucn_code": "VU",
+   "is_uzbekistan": true,
+   "country": "Uzbekistan, Kazakhstan, Kyrgyzstan / O'zbekiston, Qozog'iston, Qirg'iziston / Узбекистан, Казахстан, Киргизия",
+   "key": "menzbiers-marmot",
+   "sources": [
+    [
+     "iucn",
+     "Marmota menzbieri"
+    ],
+    [
+     "shared",
+     "rb2019-ruwiki-mammals"
+    ],
+    [
+     "rb-base",
+     ""
+    ]
+   ],
+   "red_book_ref": "O'zbekiston Respublikasi Qizil kitobi, 2019-yil nashri"
+  },
+  "64": {
+   "scientific_name": "Lynx lynx isabellinus",
+   "synonyms": [],
+   "subcategory": "Felidae",
+   "iucn_code": "LC",
+   "is_uzbekistan": true,
+   "country": "Uzbekistan, Kazakhstan, Kyrgyzstan, Tajikistan / O'zbekiston, Qozog'iston, Qirg'iziston, Tojikiston / Узбекистан, Казахстан, Киргизия, Таджикистан",
+   "key": "turkestan-lynx",
+   "sources": [
+    [
+     "iucn",
+     "Lynx lynx isabellinus"
+    ],
+    [
+     "shared",
+     "uz-east-mammals"
+    ]
+   ]
+  },
+  "65": {
+   "scientific_name": "Capra falconeri",
+   "synonyms": [],
+   "subcategory": "Bovidae",
+   "iucn_code": "NT",
+   "is_uzbekistan": false,
+   "country": "Pakistan, Afghanistan, Tajikistan, Turkmenistan / Pokiston, Afg'oniston, Tojikiston, Turkmaniston / Пакистан, Афганистан, Таджикистан, Туркменистан",
+   "key": "markhor",
+   "sources": [
+    [
+     "iucn",
+     "Capra falconeri"
+    ]
+   ]
+  },
+  "66": {
+   "scientific_name": "Equus hemionus kulan",
+   "synonyms": [],
+   "subcategory": "Equidae",
+   "iucn_code": "NT",
+   "is_uzbekistan": true,
+   "country": "Turkmenistan, Kazakhstan, Iran, Uzbekistan / Turkmaniston, Qozog'iston, Eron, O'zbekiston / Туркменистан, Казахстан, Иран, Узбекистан",
+   "key": "turkmenian-kulan",
+   "sources": [
+    [
+     "iucn",
+     "Equus hemionus kulan"
+    ],
+    [
+     "shared",
+     "afisha-migrants"
+    ]
+   ]
+  },
+  "67": {
+   "scientific_name": "Saiga tatarica",
+   "synonyms": [],
+   "subcategory": "Bovidae",
+   "iucn_code": "NT",
+   "is_uzbekistan": true,
+   "country": "Kazakhstan, Russia, Uzbekistan / Qozog'iston, Rossiya, O'zbekiston / Казахстан, Россия, Узбекистан",
+   "key": "saiga",
+   "sources": [
+    [
+     "iucn",
+     "Saiga tatarica"
+    ],
+    [
+     "shared",
+     "govuz-saiga"
+    ],
+    [
+     "shared",
+     "afisha-migrants"
+    ]
+   ]
+  },
+  "68": {
+   "scientific_name": "Felis margarita",
+   "synonyms": [
+    "Felis margarita thinobia"
+   ],
+   "subcategory": "Felidae",
+   "iucn_code": "LC",
+   "is_uzbekistan": true,
+   "country": "Uzbekistan, Kazakhstan, Turkmenistan, Iran, Pakistan / O'zbekiston, Qozog'iston, Turkmaniston, Eron, Pokiston / Узбекистан, Казахстан, Туркменистан, Иран, Пакистан",
+   "key": "sand-cat",
+   "sources": [
+    [
+     "iucn",
+     "Felis margarita"
+    ],
+    [
+     "shared",
+     "rb2019-ruwiki-mammals"
+    ],
+    [
+     "rb-base",
+     ""
+    ]
+   ],
+   "red_book_ref": "O'zbekiston Respublikasi Qizil kitobi, 2019-yil nashri (Felis margarita thinobia)"
+  },
+  "69": {
+   "scientific_name": "Caracal caracal",
+   "synonyms": [
+    "Caracal caracal michaeli"
+   ],
+   "subcategory": "Felidae",
+   "iucn_code": "LC",
+   "is_uzbekistan": true,
+   "country": "Uzbekistan, Turkmenistan, Kazakhstan, Iran / O'zbekiston, Turkmaniston, Qozog'iston, Eron / Узбекистан, Туркменистан, Казахстан, Иран",
+   "key": "caracal",
+   "sources": [
+    [
+     "iucn",
+     "Caracal caracal"
+    ],
+    [
+     "shared",
+     "rb2019-ruwiki-mammals"
+    ],
+    [
+     "rb-base",
+     ""
+    ]
+   ],
+   "red_book_ref": "O'zbekiston Respublikasi Qizil kitobi, 2019-yil nashri (Caracal caracal michaeli)"
+  },
+  "70": {
+   "scientific_name": "Lutra lutra",
+   "synonyms": [],
+   "subcategory": "Mustelidae",
+   "iucn_code": "NT",
+   "is_uzbekistan": true,
+   "country": "Uzbekistan, Kazakhstan, Tajikistan, Kyrgyzstan / O'zbekiston, Qozog'iston, Tojikiston, Qirg'iziston / Узбекистан, Казахстан, Таджикистан, Киргизия",
+   "key": "eurasian-otter",
+   "sources": [
+    [
+     "iucn",
+     "Lutra lutra"
+    ]
+   ]
+  },
+  "71": {
+   "scientific_name": "Vormela peregusna",
+   "synonyms": [],
+   "subcategory": "Mustelidae",
+   "iucn_code": "VU",
+   "is_uzbekistan": true,
+   "country": "Uzbekistan, Kazakhstan, Turkey, Iran, Mongolia / O'zbekiston, Qozog'iston, Turkiya, Eron, Mo'g'uliston / Узбекистан, Казахстан, Турция, Иран, Монголия",
+   "key": "marbled-polecat",
+   "sources": [
+    [
+     "iucn",
+     "Vormela peregusna"
+    ],
+    [
+     "shared",
+     "rb2019-ruwiki-mammals"
+    ],
+    [
+     "rb-base",
+     ""
+    ]
+   ],
+   "red_book_ref": "O'zbekiston Respublikasi Qizil kitobi, 2019-yil nashri"
+  },
+  "72": {
+   "scientific_name": "Otocolobus manul",
+   "synonyms": [
+    "Felis manul"
+   ],
+   "subcategory": "Felidae",
+   "iucn_code": "LC",
+   "is_uzbekistan": true,
+   "country": "Mongolia, China, Russia, Kazakhstan, Kyrgyzstan, Uzbekistan / Mo'g'uliston, Xitoy, Rossiya, Qozog'iston, Qirg'iziston, O'zbekiston / Монголия, Китай, Россия, Казахстан, Киргизия, Узбекистан",
+   "key": "pallass-cat",
+   "sources": [
+    [
+     "iucn",
+     "Otocolobus manul"
+    ],
+    [
+     "shared",
+     "rb2019-savemanul"
+    ],
+    [
+     "rb-base",
+     ""
+    ]
+   ],
+   "red_book_ref": "O'zbekiston Respublikasi Qizil kitobi, 2019-yil nashri"
+  },
+  "73": {
+   "scientific_name": "Hyaena hyaena",
+   "synonyms": [],
+   "subcategory": "Hyaenidae",
+   "iucn_code": "NT",
+   "is_uzbekistan": true,
+   "country": "Uzbekistan, Turkmenistan, Iran, India / O'zbekiston, Turkmaniston, Eron, Hindiston / Узбекистан, Туркменистан, Иран, Индия",
+   "key": "striped-hyena",
+   "sources": [
+    [
+     "iucn",
+     "Hyaena hyaena"
+    ],
+    [
+     "shared",
+     "rb2019-ruwiki-mammals"
+    ],
+    [
+     "rb-base",
+     ""
+    ]
+   ],
+   "red_book_ref": "O'zbekiston Respublikasi Qizil kitobi, 2019-yil nashri"
+  },
+  "74": {
+   "scientific_name": "Loxodonta cyclotis",
+   "synonyms": [],
+   "subcategory": "Elephantidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Gabon, Republic of the Congo, DR Congo, Cameroon / Gabon, Kongo Respublikasi, Kongo Demokratik Respublikasi, Kamerun / Габон, Республика Конго, ДР Конго, Камерун",
+   "key": "african-forest-elephant",
+   "sources": [
+    [
+     "iucn",
+     "Loxodonta cyclotis"
+    ]
+   ]
+  },
+  "75": {
+   "scientific_name": "Dicerorhinus sumatrensis",
+   "synonyms": [],
+   "subcategory": "Rhinocerotidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Indonesia / Indoneziya / Индонезия",
+   "key": "sumatran-rhino",
+   "sources": [
+    [
+     "iucn",
+     "Dicerorhinus sumatrensis"
+    ]
+   ]
+  },
+  "76": {
+   "scientific_name": "Okapia johnstoni",
+   "synonyms": [],
+   "subcategory": "Giraffidae",
+   "iucn_code": "EN",
+   "is_uzbekistan": false,
+   "country": "DR Congo / Kongo Demokratik Respublikasi / ДР Конго",
+   "key": "okapi",
+   "sources": [
+    [
+     "iucn",
+     "Okapia johnstoni"
+    ]
+   ]
+  },
+  "77": {
+   "scientific_name": "Canis simensis",
+   "synonyms": [],
+   "subcategory": "Canidae",
+   "iucn_code": "EN",
+   "is_uzbekistan": false,
+   "country": "Ethiopia / Efiopiya / Эфиопия",
+   "key": "ethiopian-wolf",
+   "sources": [
+    [
+     "iucn",
+     "Canis simensis"
+    ]
+   ]
+  },
+  "78": {
+   "scientific_name": "Canis rufus",
+   "synonyms": [],
+   "subcategory": "Canidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "United States / AQSh / США",
+   "key": "red-wolf",
+   "sources": [
+    [
+     "iucn",
+     "Canis rufus"
+    ]
+   ]
+  },
+  "79": {
+   "scientific_name": "Bradypus pygmaeus",
+   "synonyms": [],
+   "subcategory": "Bradypodidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Panama / Panama / Панама",
+   "key": "pygmy-three-toed-sloth",
+   "sources": [
+    [
+     "iucn",
+     "Bradypus pygmaeus"
+    ]
+   ]
+  },
+  "80": {
+   "scientific_name": "Tapirus pinchaque",
+   "synonyms": [],
+   "subcategory": "Tapiridae",
+   "iucn_code": "EN",
+   "is_uzbekistan": false,
+   "country": "Colombia, Ecuador, Peru / Kolumbiya, Ekvador, Peru / Колумбия, Эквадор, Перу",
+   "key": "mountain-tapir",
+   "sources": [
+    [
+     "iucn",
+     "Tapirus pinchaque"
+    ]
+   ]
+  },
+  "81": {
+   "scientific_name": "Manis pentadactyla",
+   "synonyms": [],
+   "subcategory": "Manidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "China, Taiwan, Nepal, India, Vietnam / Xitoy, Tayvan, Nepal, Hindiston, Vyetnam / Китай, Тайвань, Непал, Индия, Вьетнам",
+   "key": "chinese-pangolin",
+   "sources": [
+    [
+     "iucn",
+     "Manis pentadactyla"
+    ]
+   ]
+  },
+  "82": {
+   "scientific_name": "Manis culionensis",
+   "synonyms": [],
+   "subcategory": "Manidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Philippines / Filippin / Филиппины",
+   "key": "philippine-pangolin",
+   "sources": [
+    [
+     "iucn",
+     "Manis culionensis"
+    ]
+   ]
+  },
+  "83": {
+   "scientific_name": "Mustela nigripes",
+   "synonyms": [],
+   "subcategory": "Mustelidae",
+   "iucn_code": "EN",
+   "is_uzbekistan": false,
+   "country": "United States / AQSh / США",
+   "key": "black-footed-ferret",
+   "sources": [
+    [
+     "iucn",
+     "Mustela nigripes"
+    ]
+   ]
+  },
+  "84": {
+   "scientific_name": "Addax nasomaculatus",
+   "synonyms": [],
+   "subcategory": "Bovidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Niger, Chad / Niger, Chad / Нигер, Чад",
+   "key": "addax",
+   "sources": [
+    [
+     "iucn",
+     "Addax nasomaculatus"
+    ]
+   ]
+  },
+  "85": {
+   "scientific_name": "Nanger dama",
+   "synonyms": [],
+   "subcategory": "Bovidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Niger, Chad, Mali / Niger, Chad, Mali / Нигер, Чад, Мали",
+   "key": "dama-gazelle",
+   "sources": [
+    [
+     "iucn",
+     "Nanger dama"
+    ]
+   ]
+  },
+  "86": {
+   "scientific_name": "Beatragus hunteri",
+   "synonyms": [],
+   "subcategory": "Bovidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Kenya / Keniya / Кения",
+   "key": "hirola",
+   "sources": [
+    [
+     "iucn",
+     "Beatragus hunteri"
+    ]
+   ]
+  },
+  "87": {
+   "scientific_name": "Choeropsis liberiensis",
+   "synonyms": [],
+   "subcategory": "Hippopotamidae",
+   "iucn_code": "EN",
+   "is_uzbekistan": false,
+   "country": "Liberia, Sierra Leone, Guinea, Côte d'Ivoire / Liberiya, Syerra-Leone, Gvineya, Kot-d'Ivuar / Либерия, Сьерра-Леоне, Гвинея, Кот-д'Ивуар",
+   "key": "pygmy-hippopotamus",
+   "sources": [
+    [
+     "iucn",
+     "Choeropsis liberiensis"
+    ]
+   ]
+  },
+  "88": {
+   "scientific_name": "Neophron percnopterus",
+   "synonyms": [],
+   "subcategory": "Accipitridae",
+   "iucn_code": "EN",
+   "is_uzbekistan": true,
+   "country": "Uzbekistan, Turkmenistan, India, Iran / O'zbekiston, Turkmaniston, Hindiston, Eron / Узбекистан, Туркменистан, Индия, Иран",
+   "key": "egyptian-vulture",
+   "sources": [
+    [
+     "iucn",
+     "Neophron percnopterus"
+    ],
+    [
+     "shared",
+     "uz-birds-checklist"
+    ]
+   ]
+  },
+  "89": {
+   "scientific_name": "Gypaetus barbatus",
+   "synonyms": [],
+   "subcategory": "Accipitridae",
+   "iucn_code": "NT",
+   "is_uzbekistan": true,
+   "country": "Uzbekistan, Kazakhstan, Kyrgyzstan, Tajikistan / O'zbekiston, Qozog'iston, Qirg'iziston, Tojikiston / Узбекистан, Казахстан, Киргизия, Таджикистан",
+   "key": "bearded-vulture",
+   "sources": [
+    [
+     "iucn",
+     "Gypaetus barbatus"
+    ],
+    [
+     "shared",
+     "uz-birds-checklist"
+    ]
+   ]
+  },
+  "90": {
+   "scientific_name": "Aquila nipalensis",
+   "synonyms": [],
+   "subcategory": "Accipitridae",
+   "iucn_code": "EN",
+   "is_uzbekistan": true,
+   "country": "Kazakhstan, Russia, Uzbekistan, Mongolia, India / Qozog'iston, Rossiya, O'zbekiston, Mo'g'uliston, Hindiston / Казахстан, Россия, Узбекистан, Монголия, Индия",
+   "key": "steppe-eagle",
+   "sources": [
+    [
+     "iucn",
+     "Aquila nipalensis"
+    ],
+    [
+     "shared",
+     "birds-uz"
+    ],
+    [
+     "rb-base",
+     ""
+    ]
+   ],
+   "red_book_ref": "O'zbekiston Respublikasi Qizil kitobi (qush turi sifatida Birds.uz ma'lumoti bo'yicha)"
+  },
+  "91": {
+   "scientific_name": "Aquila heliaca",
+   "synonyms": [],
+   "subcategory": "Accipitridae",
+   "iucn_code": "VU",
+   "is_uzbekistan": true,
+   "country": "Kazakhstan, Russia, Uzbekistan, Turkey / Qozog'iston, Rossiya, O'zbekiston, Turkiya / Казахстан, Россия, Узбекистан, Турция",
+   "key": "eastern-imperial-eagle",
+   "sources": [
+    [
+     "iucn",
+     "Aquila heliaca"
+    ],
+    [
+     "shared",
+     "uz-birds-checklist"
+    ]
+   ]
+  },
+  "92": {
+   "scientific_name": "Vanellus gregarius",
+   "synonyms": [],
+   "subcategory": "Charadriidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Kazakhstan, Russia, India / Qozog'iston, Rossiya, Hindiston / Казахстан, Россия, Индия",
+   "key": "sociable-lapwing",
+   "sources": [
+    [
+     "iucn",
+     "Vanellus gregarius"
+    ]
+   ]
+  },
+  "93": {
+   "scientific_name": "Oxyura leucocephala",
+   "synonyms": [],
+   "subcategory": "Anatidae",
+   "iucn_code": "EN",
+   "is_uzbekistan": false,
+   "country": "Kazakhstan, Turkey / Qozog'iston, Turkiya / Казахстан, Турция",
+   "key": "white-headed-duck",
+   "sources": [
+    [
+     "iucn",
+     "Oxyura leucocephala"
+    ]
+   ]
+  },
+  "94": {
+   "scientific_name": "Chlamydotis macqueenii",
+   "synonyms": [
+    "Chlamydotis undulata macqueenii"
+   ],
+   "subcategory": "Otididae",
+   "iucn_code": "VU",
+   "is_uzbekistan": true,
+   "country": "Uzbekistan, Kazakhstan, Turkmenistan, Iran / O'zbekiston, Qozog'iston, Turkmaniston, Eron / Узбекистан, Казахстан, Туркменистан, Иран",
+   "key": "asian-houbara",
+   "sources": [
+    [
+     "iucn",
+     "Chlamydotis macqueenii"
+    ],
+    [
+     "shared",
+     "timesca-houbara"
+    ]
+   ]
+  },
+  "95": {
+   "scientific_name": "Leucogeranus leucogeranus",
+   "synonyms": [],
+   "subcategory": "Gruidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Russia, Iran, China / Rossiya, Eron, Xitoy / Россия, Иран, Китай",
+   "key": "siberian-crane",
+   "sources": [
+    [
+     "iucn",
+     "Leucogeranus leucogeranus"
+    ],
+    [
+     "shared",
+     "cabar-redbook"
+    ]
+   ]
+  },
+  "96": {
+   "scientific_name": "Pelecanus crispus",
+   "synonyms": [],
+   "subcategory": "Pelecanidae",
+   "iucn_code": "NT",
+   "is_uzbekistan": true,
+   "country": "Uzbekistan, Kazakhstan, Russia, Turkey, Iran / O'zbekiston, Qozog'iston, Rossiya, Turkiya, Eron / Узбекистан, Казахстан, Россия, Турция, Иран",
+   "key": "dalmatian-pelican",
+   "sources": [
+    [
+     "iucn",
+     "Pelecanus crispus"
+    ],
+    [
+     "shared",
+     "uz-birds-checklist"
+    ]
+   ]
+  },
+  "97": {
+   "scientific_name": "Haliaeetus leucoryphus",
+   "synonyms": [],
+   "subcategory": "Accipitridae",
+   "iucn_code": "EN",
+   "is_uzbekistan": true,
+   "country": "India, Kazakhstan, Uzbekistan, China, Pakistan / Hindiston, Qozog'iston, O'zbekiston, Xitoy, Pokiston / Индия, Казахстан, Узбекистан, Китай, Пакистан",
+   "key": "pallass-fish-eagle",
+   "sources": [
+    [
+     "iucn",
+     "Haliaeetus leucoryphus"
+    ],
+    [
+     "shared",
+     "uz-birds-checklist"
+    ]
+   ]
+  },
+  "98": {
+   "scientific_name": "Grus monacha",
+   "synonyms": [],
+   "subcategory": "Gruidae",
+   "iucn_code": "VU",
+   "is_uzbekistan": false,
+   "country": "Russia, Japan, South Korea, China / Rossiya, Yaponiya, Janubiy Koreya, Xitoy / Россия, Япония, Южная Корея, Китай",
+   "key": "hooded-crane",
+   "sources": [
+    [
+     "iucn",
+     "Grus monacha"
+    ]
+   ]
+  },
+  "99": {
+   "scientific_name": "Asarcornis scutulata",
+   "synonyms": [],
+   "subcategory": "Anatidae",
+   "iucn_code": "EN",
+   "is_uzbekistan": false,
+   "country": "India, Thailand, Myanmar, Indonesia, Vietnam, Laos / Hindiston, Tailand, Myanma, Indoneziya, Vyetnam, Laos / Индия, Таиланд, Мьянма, Индонезия, Вьетнам, Лаос",
+   "key": "white-winged-duck",
+   "sources": [
+    [
+     "iucn",
+     "Asarcornis scutulata"
+    ]
+   ]
+  },
+  "100": {
+   "scientific_name": "Megadyptes antipodes",
+   "synonyms": [],
+   "subcategory": "Spheniscidae",
+   "iucn_code": "EN",
+   "is_uzbekistan": false,
+   "country": "New Zealand / Yangi Zelandiya / Новая Зеландия",
+   "key": "yellow-eyed-penguin",
+   "sources": [
+    [
+     "iucn",
+     "Megadyptes antipodes"
+    ]
+   ]
+  },
+  "101": {
+   "scientific_name": "Psittacus erithacus",
+   "synonyms": [],
+   "subcategory": "Psittacidae",
+   "iucn_code": "EN",
+   "is_uzbekistan": false,
+   "country": "DR Congo, Cameroon, Republic of the Congo, Gabon, Ghana / Kongo Demokratik Respublikasi, Kamerun, Kongo Respublikasi, Gabon, Gana / ДР Конго, Камерун, Республика Конго, Габон, Гана",
+   "key": "african-grey-parrot",
+   "sources": [
+    [
+     "iucn",
+     "Psittacus erithacus"
+    ]
+   ]
+  },
+  "102": {
+   "scientific_name": "Cacatua haematuropygia",
+   "synonyms": [],
+   "subcategory": "Cacatuidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Philippines / Filippin / Филиппины",
+   "key": "philippine-cockatoo",
+   "sources": [
+    [
+     "iucn",
+     "Cacatua haematuropygia"
+    ]
+   ]
+  },
+  "103": {
+   "scientific_name": "Ara glaucogularis",
+   "synonyms": [],
+   "subcategory": "Psittacidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Bolivia / Boliviya / Боливия",
+   "key": "blue-throated-macaw",
+   "sources": [
+    [
+     "iucn",
+     "Ara glaucogularis"
+    ]
+   ]
+  },
+  "104": {
+   "scientific_name": "Neophocaena asiaeorientalis asiaeorientalis",
+   "synonyms": [],
+   "subcategory": "Phocoenidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "China / Xitoy / Китай",
+   "key": "yangtze-finless-porpoise",
+   "sources": [
+    [
+     "iucn",
+     "Neophocaena asiaeorientalis asiaeorientalis"
+    ]
+   ]
+  },
+  "105": {
+   "scientific_name": "Orcaella brevirostris",
+   "synonyms": [],
+   "subcategory": "Delphinidae",
+   "iucn_code": "EN",
+   "is_uzbekistan": false,
+   "country": "Bangladesh, India, Cambodia, Laos, Myanmar, Indonesia, Thailand / Bangladesh, Hindiston, Kambodja, Laos, Myanma, Indoneziya, Tailand / Бангладеш, Индия, Камбоджа, Лаос, Мьянма, Индонезия, Таиланд",
+   "key": "irrawaddy-dolphin",
+   "sources": [
+    [
+     "iucn",
+     "Orcaella brevirostris"
+    ]
+   ]
+  },
+  "106": {
+   "scientific_name": "Platanista gangetica",
+   "synonyms": [],
+   "subcategory": "Platanistidae",
+   "iucn_code": "EN",
+   "is_uzbekistan": false,
+   "country": "India, Bangladesh, Nepal / Hindiston, Bangladesh, Nepal / Индия, Бангладеш, Непал",
+   "key": "ganges-river-dolphin",
+   "sources": [
+    [
+     "iucn",
+     "Platanista gangetica"
+    ]
+   ]
+  },
+  "107": {
+   "scientific_name": "Platanista minor",
+   "synonyms": [],
+   "subcategory": "Platanistidae",
+   "iucn_code": "EN",
+   "is_uzbekistan": false,
+   "country": "Pakistan, India / Pokiston, Hindiston / Пакистан, Индия",
+   "key": "indus-river-dolphin",
+   "sources": [
+    [
+     "iucn",
+     "Platanista minor"
+    ]
+   ]
+  },
+  "108": {
+   "scientific_name": "Cephalorhynchus hectori",
+   "synonyms": [],
+   "subcategory": "Delphinidae",
+   "iucn_code": "EN",
+   "is_uzbekistan": false,
+   "country": "New Zealand / Yangi Zelandiya / Новая Зеландия",
+   "key": "hectors-dolphin",
+   "sources": [
+    [
+     "iucn",
+     "Cephalorhynchus hectori"
+    ]
+   ]
+  },
+  "109": {
+   "scientific_name": "Cephalorhynchus hectori maui",
+   "synonyms": [],
+   "subcategory": "Delphinidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "New Zealand / Yangi Zelandiya / Новая Зеландия",
+   "key": "maui-dolphin",
+   "sources": [
+    [
+     "iucn",
+     "Cephalorhynchus hectori maui"
+    ]
+   ]
+  },
+  "110": {
+   "scientific_name": "Balaenoptera borealis",
+   "synonyms": [],
+   "subcategory": "Balaenopteridae",
+   "iucn_code": "EN",
+   "is_uzbekistan": false,
+   "country": "Worldwide oceans / Dunyo okeanlari / Мировой океан",
+   "key": "sei-whale",
+   "sources": [
+    [
+     "iucn",
+     "Balaenoptera borealis"
+    ]
+   ]
+  },
+  "111": {
+   "scientific_name": "Rhincodon typus",
+   "synonyms": [],
+   "subcategory": "Rhincodontidae",
+   "iucn_code": "EN",
+   "is_uzbekistan": false,
+   "country": "Worldwide oceans / Dunyo okeanlari / Мировой океан",
+   "key": "whale-shark",
+   "sources": [
+    [
+     "iucn",
+     "Rhincodon typus"
+    ]
+   ]
+  },
+  "112": {
+   "scientific_name": "Carcharhinus longimanus",
+   "synonyms": [],
+   "subcategory": "Carcharhinidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Worldwide oceans / Dunyo okeanlari / Мировой океан",
+   "key": "oceanic-whitetip-shark",
+   "sources": [
+    [
+     "iucn",
+     "Carcharhinus longimanus"
+    ]
+   ]
+  },
+  "113": {
+   "scientific_name": "Sphyrna lewini",
+   "synonyms": [],
+   "subcategory": "Sphyrnidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Worldwide oceans / Dunyo okeanlari / Мировой океан",
+   "key": "scalloped-hammerhead",
+   "sources": [
+    [
+     "iucn",
+     "Sphyrna lewini"
+    ]
+   ]
+  },
+  "114": {
+   "scientific_name": "Pristis pristis",
+   "synonyms": [],
+   "subcategory": "Pristidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Worldwide oceans / Dunyo okeanlari / Мировой океан",
+   "key": "largetooth-sawfish",
+   "sources": [
+    [
+     "iucn",
+     "Pristis pristis"
+    ]
+   ]
+  },
+  "115": {
+   "scientific_name": "Dermochelys coriacea",
+   "synonyms": [],
+   "subcategory": "Dermochelyidae",
+   "iucn_code": "VU",
+   "is_uzbekistan": false,
+   "country": "Worldwide oceans / Dunyo okeanlari / Мировой океан",
+   "key": "leatherback-sea-turtle",
+   "sources": [
+    [
+     "iucn",
+     "Dermochelys coriacea"
+    ]
+   ]
+  },
+  "116": {
+   "scientific_name": "Chelonia mydas",
+   "synonyms": [],
+   "subcategory": "Cheloniidae",
+   "iucn_code": "LC",
+   "is_uzbekistan": false,
+   "country": "Worldwide oceans / Dunyo okeanlari / Мировой океан",
+   "key": "green-sea-turtle",
+   "sources": [
+    [
+     "iucn",
+     "Chelonia mydas"
+    ],
+    [
+     "shared",
+     "seaturtle-green"
+    ]
+   ]
+  },
+  "117": {
+   "scientific_name": "Psephurus gladius",
+   "synonyms": [],
+   "subcategory": "Polyodontidae",
+   "iucn_code": "EX",
+   "is_uzbekistan": false,
+   "country": "China / Xitoy / Китай",
+   "key": "chinese-paddlefish",
+   "sources": [
+    [
+     "iucn",
+     "Psephurus gladius"
+    ]
+   ]
+  },
+  "118": {
+   "scientific_name": "Pangasianodon gigas",
+   "synonyms": [],
+   "subcategory": "Pangasiidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Thailand, Laos, Cambodia, Vietnam / Tailand, Laos, Kambodja, Vyetnam / Таиланд, Лаос, Камбоджа, Вьетнам",
+   "key": "mekong-giant-catfish",
+   "sources": [
+    [
+     "iucn",
+     "Pangasianodon gigas"
+    ]
+   ]
+  },
+  "119": {
+   "scientific_name": "Urogymnus polylepis",
+   "synonyms": [
+    "Himantura polylepis",
+    "Himantura chaophraya"
+   ],
+   "subcategory": "Dasyatidae",
+   "iucn_code": "EN",
+   "is_uzbekistan": false,
+   "country": "Cambodia, Laos, Thailand, Indonesia / Kambodja, Laos, Tailand, Indoneziya / Камбоджа, Лаос, Таиланд, Индонезия",
+   "key": "giant-freshwater-stingray",
+   "sources": [
+    [
+     "iucn",
+     "Urogymnus polylepis"
+    ]
+   ]
+  },
+  "120": {
+   "scientific_name": "Pseudoscaphirhynchus fedtschenkoi",
+   "synonyms": [],
+   "subcategory": "Acipenseridae",
+   "iucn_code": "CR",
+   "is_uzbekistan": true,
+   "country": "Uzbekistan, Kazakhstan, Tajikistan / O'zbekiston, Qozog'iston, Tojikiston / Узбекистан, Казахстан, Таджикистан",
+   "key": "syr-darya-shovelnose",
+   "sources": [
+    [
+     "iucn",
+     "Pseudoscaphirhynchus fedtschenkoi"
+    ],
+    [
+     "shared",
+     "rb2019-ruwiki-fish"
+    ],
+    [
+     "rb-base",
+     ""
+    ]
+   ],
+   "red_book_ref": "O'zbekiston Respublikasi Qizil kitobi, 2019-yil nashri (ikkilamchi ro'yxat bo'yicha; rasmiy nashr bilan solishtirish tavsiya etiladi)"
+  },
+  "121": {
+   "scientific_name": "Acipenser nudiventris",
+   "synonyms": [],
+   "subcategory": "Acipenseridae",
+   "iucn_code": "CR",
+   "is_uzbekistan": true,
+   "country": "Uzbekistan, Kazakhstan, Iran, Russia / O'zbekiston, Qozog'iston, Eron, Rossiya / Узбекистан, Казахстан, Иран, Россия",
+   "key": "ship-sturgeon",
+   "sources": [
+    [
+     "iucn",
+     "Acipenser nudiventris"
+    ],
+    [
+     "shared",
+     "rb2019-ruwiki-fish"
+    ],
+    [
+     "rb-base",
+     ""
+    ]
+   ],
+   "red_book_ref": "O'zbekiston Respublikasi Qizil kitobi, 2019-yil nashri"
+  },
+  "122": {
+   "scientific_name": "Testudo horsfieldii",
+   "synonyms": [
+    "Agrionemys horsfieldii",
+    "Agrionemys horsfieldi"
+   ],
+   "subcategory": "Testudinidae",
+   "iucn_code": "VU",
+   "is_uzbekistan": true,
+   "country": "Uzbekistan, Kazakhstan, Turkmenistan, Afghanistan, Iran, Pakistan / O'zbekiston, Qozog'iston, Turkmaniston, Afg'oniston, Eron, Pokiston / Узбекистан, Казахстан, Туркменистан, Афганистан, Иран, Пакистан",
+   "key": "central-asian-tortoise",
+   "sources": [
+    [
+     "iucn",
+     "Testudo horsfieldii"
+    ],
+    [
+     "shared",
+     "zin-tortoise"
+    ]
+   ]
+  },
+  "123": {
+   "scientific_name": "Testudo kleinmanni",
+   "synonyms": [],
+   "subcategory": "Testudinidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Egypt, Libya / Misr, Liviya / Египет, Ливия",
+   "key": "egyptian-tortoise",
+   "sources": [
+    [
+     "iucn",
+     "Testudo kleinmanni"
+    ]
+   ]
+  },
+  "124": {
+   "scientific_name": "Astrochelys radiata",
+   "synonyms": [],
+   "subcategory": "Testudinidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Madagascar / Madagaskar / Мадагаскар",
+   "key": "radiated-tortoise",
+   "sources": [
+    [
+     "iucn",
+     "Astrochelys radiata"
+    ]
+   ]
+  },
+  "125": {
+   "scientific_name": "Astrochelys yniphora",
+   "synonyms": [],
+   "subcategory": "Testudinidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Madagascar / Madagaskar / Мадагаскар",
+   "key": "ploughshare-tortoise",
+   "sources": [
+    [
+     "iucn",
+     "Astrochelys yniphora"
+    ]
+   ]
+  },
+  "126": {
+   "scientific_name": "Gavialis gangeticus",
+   "synonyms": [],
+   "subcategory": "Gavialidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "India, Nepal / Hindiston, Nepal / Индия, Непал",
+   "key": "gharial",
+   "sources": [
+    [
+     "iucn",
+     "Gavialis gangeticus"
+    ]
+   ]
+  },
+  "127": {
+   "scientific_name": "Crocodylus mindorensis",
+   "synonyms": [],
+   "subcategory": "Crocodylidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Philippines / Filippin / Филиппины",
+   "key": "philippine-crocodile",
+   "sources": [
+    [
+     "iucn",
+     "Crocodylus mindorensis"
+    ]
+   ]
+  },
+  "128": {
+   "scientific_name": "Crocodylus siamensis",
+   "synonyms": [],
+   "subcategory": "Crocodylidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "Cambodia, Laos, Vietnam, Thailand, Indonesia / Kambodja, Laos, Vyetnam, Tailand, Indoneziya / Камбоджа, Лаос, Вьетнам, Таиланд, Индонезия",
+   "key": "siamese-crocodile",
+   "sources": [
+    [
+     "iucn",
+     "Crocodylus siamensis"
+    ]
+   ]
+  },
+  "129": {
+   "scientific_name": "Alligator sinensis",
+   "synonyms": [],
+   "subcategory": "Alligatoridae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "China / Xitoy / Китай",
+   "key": "chinese-alligator",
+   "sources": [
+    [
+     "iucn",
+     "Alligator sinensis"
+    ]
+   ]
+  },
+  "130": {
+   "scientific_name": "Varanus komodoensis",
+   "synonyms": [],
+   "subcategory": "Varanidae",
+   "iucn_code": "EN",
+   "is_uzbekistan": false,
+   "country": "Indonesia / Indoneziya / Индонезия",
+   "key": "komodo-dragon",
+   "sources": [
+    [
+     "iucn",
+     "Varanus komodoensis"
+    ]
+   ]
+  },
+  "131": {
+   "scientific_name": "Andrias davidianus",
+   "synonyms": [],
+   "subcategory": "Cryptobranchidae",
+   "iucn_code": "CR",
+   "is_uzbekistan": false,
+   "country": "China / Xitoy / Китай",
+   "key": "chinese-giant-salamander",
+   "sources": [
+    [
+     "iucn",
+     "Andrias davidianus"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Kamyob Tabiat",
+  "short_name": "Kamyob Tabiat",
+  "description": "Dunyodagi eng kamyob o'simliklar, hayvonlar, qushlar va suv osti jonzotlari haqida ma'lumotlar manbai.",
+  "start_url": "/home.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b120c",
+  "theme_color": "#0b120c",
+  "lang": "uz",
+  "icons": [
+    { "src": "/img/logo.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

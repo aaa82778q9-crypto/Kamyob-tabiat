@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-tr-uz="O'simliklar — Kamyob Tabiat" data-tr-ru="Растения — Kamyob Tabiat" data-tr-en="Plants — Kamyob Tabiat">O'simliklar — Kamyob Tabiat</title>
+<meta name="description" content="Dunyodagi eng kamyob va yo'qolib borayotgan o'simliklar haqida ma'lumot." data-tr-uz="Dunyodagi eng kamyob va yo'qolib borayotgan o'simliklar haqida ma'lumot." data-tr-ru="Информация о самых редких и исчезающих растениях мира." data-tr-en="Information about the world's rarest and most endangered plants.">
+<link rel="icon" href="./img/logo.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0b120c">
+<link rel="apple-touch-icon" href="./img/logo.png">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="./css/style.css">
+<link rel="stylesheet" href="/css/platform.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-row">
+    <a href="home.html" class="brand">
+      <img src="./img/logo.png" alt="">
+      <span class="brand-word">Kamyob <b>Tabiat</b></span>
+    </a>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="home.html" data-tr-uz="Bosh sahifa" data-tr-ru="Главная" data-tr-en="Home">Bosh sahifa</a></li>
+        <li><a href="nature.html" class="active" data-tr-uz="O'simliklar" data-tr-ru="Растения" data-tr-en="Plants">O'simliklar</a></li>
+        <li><a href="animals.html" data-tr-uz="Hayvonlar" data-tr-ru="Животные" data-tr-en="Animals">Hayvonlar</a></li>
+        <li><a href="underwater.html" data-tr-uz="Suv osti" data-tr-ru="Подводный мир" data-tr-en="Underwater">Suv osti</a></li>
+        <li><a href="birds.html" data-tr-uz="Qushlar" data-tr-ru="Птицы" data-tr-en="Birds">Qushlar</a></li>
+        <li><a href="/species" data-tr-uz="Katalog" data-tr-ru="Каталог" data-tr-en="Catalog">Katalog</a></li>
+        <li><a href="/map" data-tr-uz="Xarita" data-tr-ru="Карта" data-tr-en="Map">Xarita</a></li>
+        <li><a href="/protected-areas" data-tr-uz="Hududlar" data-tr-ru="Территории" data-tr-en="Areas">Hududlar</a></li>
+        <li><a href="/articles" data-tr-uz="Maqolalar" data-tr-ru="Статьи" data-tr-en="Articles">Maqolalar</a></li>
+        <li><a href="/statistics" data-tr-uz="Statistika" data-tr-ru="Статистика" data-tr-en="Statistics">Statistika</a></li>
+        <li><a href="/education" data-tr-uz="Ta'lim" data-tr-ru="Образование" data-tr-en="Education">Ta'lim</a></li>
+        <li class="logout-item"><button class="logout-button logout-mobile" type="button" data-logout data-tr-uz="Chiqish" data-tr-ru="Выйти" data-tr-en="Log out">Chiqish</button></li>
+      </ul>
+    </nav>
+
+    <div class="nav-right">
+      <button class="logout-button logout-desktop" type="button" data-logout data-tr-uz="Chiqish" data-tr-ru="Выйти" data-tr-en="Log out">Chiqish</button>
+      <a href="contact.html" class="btn-ghost" data-tr-uz="Bog'lanish" data-tr-ru="Связаться" data-tr-en="Contact">Bog'lanish</a>
+      <button class="nav-toggle" aria-label="Menyu" data-tr-aria-uz="Menyu" data-tr-aria-ru="Меню" data-tr-aria-en="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-media">
+    <video data-lazy data-autoplay data-bg muted loop playsinline preload="none" poster="./img/nature-page.jpg" aria-hidden="true">
+      <source data-src="./vidyo/nature.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <div class="hero-grid" style="grid-template-columns:1fr;">
+    <div class="hero-copy" style="max-width:720px;">
+      <span class="eyebrow">Flora rara</span>
+      <h1 data-tr-uz="Tabiatning noyob mo'jizalari" data-tr-ru="Уникальные чудеса природы" data-tr-en="Nature's rare wonders">Tabiatning <em>noyob</em> mo'jizalari</h1>
+      <p class="lede" style="max-width:56ch;" data-tr-uz="Yer yuzida mavjud bo'lgan eng g'aroyib va yo'qolib borayotgan o'simliklar haqida ma'lumot oling va ularni asrashga hissa qo'shing." data-tr-ru="Узнайте о самых удивительных и исчезающих растениях планеты и внесите вклад в их защиту." data-tr-en="Learn about the world's most astonishing and endangered plants and help contribute to protecting them.">Yer yuzida mavjud bo'lgan eng g'aroyib va yo'qolib borayotgan o'simliklar haqida ma'lumot oling va ularni asrashga hissa qo'shing.</p>
+      <div class="hero-actions">
+        <a href="#turlar" class="btn-gold" data-tr-uz="Turlarni ko'rish" data-tr-ru="Смотреть виды" data-tr-en="View species">Turlarni ko'rish</a>
+      </div>
+    </div>
+  </div>
+
+  <a href="#turlar" class="scroll-cue"><span data-tr-uz="Pastga" data-tr-ru="Вниз" data-tr-en="Scroll down">Pastga</span><span class="line"></span></a>
+</section>
+
+<div class="leaf-divider">
+  <svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0,20 C220,70 420,0 700,26 C980,52 1200,4 1440,30 L1440,70 L0,70 Z" fill="var(--ink)" style="filter:drop-shadow(0 -10px 16px rgba(0,0,0,.4));"></path></svg>
+</div>
+
+<section class="section">
+  <div class="container split">
+    <div class="split-media">
+      <img src="./img/nature-page.jpg" alt="O'simliklar — Kamyob Tabiat">
+      <div class="tag">
+        <strong>4</strong>
+        <span data-tr-uz="noyob o'simlik turi bilan tanishasiz" data-tr-ru="редких видов растений" data-tr-en="rare plant species">noyob o'simlik turi bilan tanishasiz</span>
+      </div>
+    </div>
+
+    <div class="split-body">
+      <span class="kicker" data-tr-uz="🌿 O'simliklar haqida" data-tr-ru="🌿 О растениях" data-tr-en="🌿 About plants">🌿 O'simliklar haqida</span>
+      <h2 data-tr-uz="Hayot manbai — o'simliklar" data-tr-ru="Источник жизни — растения" data-tr-en="The source of life — plants">Hayot manbai — o'simliklar</h2>
+      <p data-tr-uz="O'simliklar Yer yuzidagi hayotning asosi hisoblanadi. Ular kislorod ishlab chiqaradi, iqlimni muvozanatda ushlab turadi, tuproqni himoya qiladi va barcha tirik mavjudotlar uchun muhim manba hisoblanadi." data-tr-ru="Растения — основа жизни на Земле. Они производят кислород, поддерживают климатический баланс, защищают почву и служат важным ресурсом для всех живых существ." data-tr-en="Plants are the foundation of life on Earth. They produce oxygen, help balance the climate, protect the soil, and serve as a vital resource for all living things.">O'simliklar Yer yuzidagi hayotning asosi hisoblanadi. Ular kislorod ishlab chiqaradi, iqlimni muvozanatda ushlab turadi, tuproqni himoya qiladi va barcha tirik mavjudotlar uchun muhim manba hisoblanadi.</p>
+      <p data-tr-uz="Ushbu bo'limda dunyodagi eng noyob to'rtta o'simlik turi bilan tanishasiz — ularning har biri o'ziga xos tarixga va yo'qolib ketish xavfiga ega." data-tr-ru="В этом разделе вы познакомитесь с четырьмя самыми редкими видами растений мира — у каждого своя история и своя угроза исчезновения." data-tr-en="In this section you'll get to know four of the world's rarest plant species — each with its own story and its own risk of extinction.">Ushbu bo'limda dunyodagi eng noyob to'rtta o'simlik turi bilan tanishasiz — ularning har biri o'ziga xos tarixga va yo'qolib ketish xavfiga ega.</p>
+
+      <div class="pillars">
+        <div class="pillar">
+          <div class="glyph">🌱</div>
+          <p data-tr-uz="Tabiat muvozanatini saqlaydi" data-tr-ru="Поддерживает баланс природы" data-tr-en="Maintains nature's balance">Tabiat muvozanatini saqlaydi</p>
+        </div>
+        <div class="pillar">
+          <div class="glyph">🌍</div>
+          <p data-tr-uz="Iqlim o'zgarishini kamaytiradi" data-tr-ru="Смягчает изменение климата" data-tr-en="Mitigates climate change">Iqlim o'zgarishini kamaytiradi</p>
+        </div>
+        <div class="pillar">
+          <div class="glyph">💧</div>
+          <p data-tr-uz="Barchaga hayot beradi" data-tr-ru="Даёт жизнь всему живому" data-tr-en="Gives life to everything">Barchaga hayot beradi</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="turlar">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker" data-tr-uz="🌿 Kamyob o'simliklar" data-tr-ru="🌿 Редкие растения" data-tr-en="🌿 Rare plants">🌿 Kamyob o'simliklar</span>
+      <h2 data-tr-uz="To'rtta nodir tur" data-tr-ru="Четыре редчайших вида" data-tr-en="Four rare species">To'rtta nodir tur</h2>
+      <p data-tr-uz="Har bir karta ortida to'liq ma'lumot bor — batafsil tugmasini bosing." data-tr-ru="За каждой карточкой скрыта полная информация — нажмите «Подробнее»." data-tr-en="Full details are behind every card — click 'Learn more'.">Har bir karta ortida to'liq ma'lumot bor — batafsil tugmasini bosing.</p>
+    </div>
+
+    <div class="specimen-grid">
+      <div class="tilt-wrap reveal">
+        <div class="specimen-card">
+          <div class="specimen-media">
+            <img src="./img/flovers.jpg" alt="Rafflesiya">
+            <span class="status-pill status-endangered" data-tr-uz="Xavf ostida" data-tr-ru="Под угрозой" data-tr-en="Endangered">Xavf ostida</span>
+            <div class="specimen-glare"></div>
+          </div>
+          <div class="specimen-body">
+            <span class="latin">Rafflesia arnoldii</span>
+            <h3>Rafflesiya</h3>
+            <p data-tr-uz="Dunyodagi eng katta yakka gul. Chirigan go'shtga o'xshash hid chiqarib, pashshalarni o'ziga jalb qiladi." data-tr-ru="Самый большой одиночный цветок в мире. Издаёт запах гниющего мяса, привлекающий мух." data-tr-en="The largest single flower in the world. It emits a smell of rotting meat that attracts flies.">Dunyodagi eng katta yakka gul. Chirigan go'shtga o'xshash hid chiqarib, pashshalarni o'ziga jalb qiladi.</p>
+            <div class="specimen-foot">
+              <button class="link-more" data-specimen="1" data-tr-uz="Batafsil" data-tr-ru="Подробнее" data-tr-en="Learn more">Batafsil</button>
+              <label class="compare-check"><input type="checkbox" data-compare="1"> <span data-tr-uz="Solishtirish" data-tr-ru="Сравнить" data-tr-en="Compare">Solishtirish</span></label>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tilt-wrap reveal">
+        <div class="specimen-card">
+          <div class="specimen-media">
+            <img src="./img/ghost-orchid.jpg" alt="Ghost Orchid">
+            <span class="status-pill status-vulnerable" data-tr-uz="Zaif holatda" data-tr-ru="Уязвимый вид" data-tr-en="Vulnerable">Zaif holatda</span>
+            <div class="specimen-glare"></div>
+          </div>
+          <div class="specimen-body">
+            <span class="latin">Dendrophylax lindenii</span>
+            <h3>Ghost Orchid</h3>
+            <p data-tr-uz="Juda noyob orkide turi. Asosan Florida botqoqliklarida uchraydi, o'sishi qiyin va kam uchraydi." data-tr-ru="Крайне редкий вид орхидеи. Встречается в основном в болотах Флориды, растёт с трудом." data-tr-en="An extremely rare orchid species. Found mainly in the swamps of Florida, it is hard to grow and rarely seen.">Juda noyob orkide turi. Asosan Florida botqoqliklarida uchraydi, o'sishi qiyin va kam uchraydi.</p>
+            <div class="specimen-foot">
+              <button class="link-more" data-specimen="2" data-tr-uz="Batafsil" data-tr-ru="Подробнее" data-tr-en="Learn more">Batafsil</button>
+              <label class="compare-check"><input type="checkbox" data-compare="2"> <span data-tr-uz="Solishtirish" data-tr-ru="Сравнить" data-tr-en="Compare">Solishtirish</span></label>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tilt-wrap reveal">
+        <div class="specimen-card">
+          <div class="specimen-media">
+            <img src="./img/flover.jpg" alt="Titan Arum">
+            <span class="status-pill status-endangered" data-tr-uz="Xavf ostida" data-tr-ru="Под угрозой" data-tr-en="Endangered">Xavf ostida</span>
+            <div class="specimen-glare"></div>
+          </div>
+          <div class="specimen-body">
+            <span class="latin">Amorphophallus titanum</span>
+            <h3>Titan Arum</h3>
+            <p data-tr-uz="Dunyodagi eng yirik shoxlanmagan to'pgul. Har 7–10 yilda bir marta, bor-yo'g'i 1-2 kunga gullaydi." data-tr-ru="Крупнейшее неразветвлённое соцветие в мире. Цветёт раз в 7–10 лет, всего 1–2 дня." data-tr-en="The world's largest unbranched inflorescence. It flowers only once every 7–10 years, for just 1–2 days.">Dunyodagi eng yirik shoxlanmagan to'pgul. Har 7–10 yilda bir marta, bor-yo'g'i 1-2 kunga gullaydi.</p>
+            <div class="specimen-foot">
+              <button class="link-more" data-specimen="3" data-tr-uz="Batafsil" data-tr-ru="Подробнее" data-tr-en="Learn more">Batafsil</button>
+              <label class="compare-check"><input type="checkbox" data-compare="3"> <span data-tr-uz="Solishtirish" data-tr-ru="Сравнить" data-tr-en="Compare">Solishtirish</span></label>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tilt-wrap reveal">
+        <div class="specimen-card">
+          <div class="specimen-media">
+            <img src="./img/fruit.jpg" alt="Jade Vine">
+            <span class="status-pill status-endangered" data-tr-uz="Xavf ostida" data-tr-ru="Под угрозой" data-tr-en="Endangered">Xavf ostida</span>
+            <div class="specimen-glare"></div>
+          </div>
+          <div class="specimen-body">
+            <span class="latin">Strongylodon macrobotrys</span>
+            <h3>Jade Vine</h3>
+            <p data-tr-uz="Filippinda uchraydigan noyob o'simlik. Gullarining firuza rangi juda o'ziga xos va chiroyli." data-tr-ru="Редкое растение, встречающееся на Филиппинах. Бирюзовый цвет его цветов уникален и красив." data-tr-en="A rare plant found in the Philippines. The turquoise color of its flowers is unique and beautiful.">Filippinda uchraydigan noyob o'simlik. Gullarining firuza rangi juda o'ziga xos va chiroyli.</p>
+            <div class="specimen-foot">
+              <button class="link-more" data-specimen="4" data-tr-uz="Batafsil" data-tr-ru="Подробнее" data-tr-en="Learn more">Batafsil</button>
+              <label class="compare-check"><input type="checkbox" data-compare="4"> <span data-tr-uz="Solishtirish" data-tr-ru="Сравнить" data-tr-en="Compare">Solishtirish</span></label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats-strip">
+  <div class="container stats-row">
+    <div class="stat">
+      <div class="num">1m</div>
+      <div class="lbl" data-tr-uz="Rafflesiya gulining maksimal diametri" data-tr-ru="Максимальный диаметр цветка раффлезии" data-tr-en="Maximum diameter of the Rafflesia flower">Rafflesiya gulining maksimal diametri</div>
+    </div>
+    <div class="stat">
+      <div class="num">7–10 yil</div>
+      <div class="lbl" data-tr-uz="Titan Arum bir marta gullaguncha o'tadigan vaqt" data-tr-ru="Промежуток между цветениями Титан Арум" data-tr-en="Time between Titan Arum blooms">Titan Arum bir marta gullaguncha o'tadigan vaqt</div>
+    </div>
+    <div class="stat">
+      <div class="num">5–7 kun</div>
+      <div class="lbl" data-tr-uz="Rafflesiya gulining ochiq turish muddati" data-tr-ru="Сколько дней раффлезия остаётся раскрытой" data-tr-en="How long the Rafflesia flower stays open">Rafflesiya gulining ochiq turish muddati</div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2 data-tr-uz="Nega kamyob o'simliklarni asrashimiz kerak?" data-tr-ru="Почему важно защищать редкие растения?" data-tr-en="Why should we protect rare plants?">Nega kamyob o'simliklarni asrashimiz kerak?</h2>
+        <p data-tr-uz="Har bir o'simlik tabiatning ajralmas qismi. Ularni asrash orqali biz kelajak avlod uchun sog'lom tabiatni saqlab qolamiz." data-tr-ru="Каждое растение — неотъемлемая часть природы. Защищая их, мы сохраняем здоровую природу для будущих поколений." data-tr-en="Every plant is an integral part of nature. By protecting them, we preserve a healthy natural world for future generations.">Har bir o'simlik tabiatning ajralmas qismi. Ularni asrash orqali biz kelajak avlod uchun sog'lom tabiatni saqlab qolamiz.</p>
+      </div>
+      <div class="actions">
+        <a href="contact.html" class="btn-gold" data-tr-uz="Bog'lanish" data-tr-ru="Связаться" data-tr-en="Contact">Bog'lanish</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="catalogCta">
+  <div class="container">
+    <div class="sp-grid" id="liveCatGrid" data-category="plants" aria-live="polite" style="margin-bottom:34px"></div>
+    <div class="cta-band"><div>
+    <h2 data-tr-uz="O'simliklar: barcha turlar katalogi" data-tr-ru="Растения: полный каталог видов" data-tr-en="Plants: full species catalog">O'simliklar: barcha turlar katalogi</h2>
+    <p data-tr-uz="Qidiruv, filtr, Qizil Kitob va IUCN holati bo'yicha bazadagi barcha yozuvlar." data-tr-ru="Все записи базы с поиском, фильтрами, статусами Красной книги и МСОП." data-tr-en="Every record in the database with search, filters, Red Book and IUCN statuses.">Qidiruv, filtr, Qizil Kitob va IUCN holati bo'yicha bazadagi barcha yozuvlar.</p>
+  </div><div class="actions"><a href="/plants" class="btn-gold" data-tr-uz="Katalogni ochish" data-tr-ru="Открыть каталог" data-tr-en="Open catalog">Katalogni ochish</a></div></div></div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="home.html" class="brand">
+        <img src="./img/logo.png" alt="">
+        <span class="brand-word">Kamyob <b>Tabiat</b></span>
+      </a>
+      <p data-tr-uz="Dunyodagi eng kamyob o'simliklar, hayvonlar, qushlar va suv osti jonzotlari haqida ma'lumotlar manbai." data-tr-ru="Источник информации о самых редких растениях, животных, птицах и обитателях водного мира планеты." data-tr-en="A source of information about the world's rarest plants, animals, birds and underwater creatures.">Dunyodagi eng kamyob o'simliklar, hayvonlar, qushlar va suv osti jonzotlari haqida ma'lumotlar manbai.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-tr-uz="Bo'limlar" data-tr-ru="Разделы" data-tr-en="Sections">Bo'limlar</h4>
+      <a href="home.html" data-tr-uz="Bosh sahifa" data-tr-ru="Главная" data-tr-en="Home">Bosh sahifa</a>
+      <a href="nature.html" data-tr-uz="O'simliklar" data-tr-ru="Растения" data-tr-en="Plants">O'simliklar</a>
+      <a href="animals.html" data-tr-uz="Hayvonlar" data-tr-ru="Животные" data-tr-en="Animals">Hayvonlar</a>
+      <a href="underwater.html" data-tr-uz="Suv osti" data-tr-ru="Подводный мир" data-tr-en="Underwater">Suv osti</a>
+      <a href="birds.html" data-tr-uz="Qushlar" data-tr-ru="Птицы" data-tr-en="Birds">Qushlar</a>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-tr-uz="Sayt" data-tr-ru="Сайт" data-tr-en="Site">Sayt</h4>
+      <a href="contact.html" data-tr-uz="Bog'lanish" data-tr-ru="Связаться" data-tr-en="Contact">Bog'lanish</a>
+      <a href="index.html" data-tr-uz="Kirish sahifasi" data-tr-ru="Страница входа" data-tr-en="Login page">Kirish sahifasi</a>
+      <a href="admin.html" id="adminLink" hidden>Boshqaruv paneli</a>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-tr-uz="Aloqa" data-tr-ru="Контакты" data-tr-en="Contacts">Aloqa</h4>
+      <p>info@kamyobtabiat.uz</p>
+      <p>+998 93 234 23 73</p>
+      <p data-tr-uz="Toshkent, O'zbekiston" data-tr-ru="Ташкент, Узбекистан" data-tr-en="Tashkent, Uzbekistan">Toshkent, O'zbekiston</p>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <span data-tr-uz="© 2026 Kamyob Tabiat. Barcha huquqlar himoyalangan." data-tr-ru="© 2026 Kamyob Tabiat. Все права защищены." data-tr-en="© 2026 Kamyob Tabiat. All rights reserved.">© 2026 Kamyob Tabiat. Barcha huquqlar himoyalangan.</span>
+    <span data-tr-uz="Tabiat bilan uyg'unlikda yaratilgan" data-tr-ru="Создано в гармонии с природой" data-tr-en="Created in harmony with nature">Tabiat bilan uyg'unlikda yaratilgan</span>
+  </div>
+</footer>
+
+<div class="fn-overlay" id="fnOverlay">
+  <aside class="fn-panel">
+    <div class="fn-media">
+      <img src="" alt="">
+      <button class="fn-close" aria-label="Yopish" data-tr-aria-uz="Yopish" data-tr-aria-ru="Закрыть" data-tr-aria-en="Close">&times;</button>
+    </div>
+    <div class="fn-body">
+      <span class="latin fn-latin"></span>
+      <h3 class="fn-title"></h3>
+      <span class="status-pill fn-pill"></span>
+      <p class="fn-text"></p>
+      <a href="#" target="_blank" rel="noopener" class="fn-video" data-tr-uz="▶ To'liq video ma'lumot" data-tr-ru="▶ Полная видео-информация" data-tr-en="▶ Full video">▶ To'liq video ma'lumot</a>
+      <a href="#" class="fn-pdf" data-tr-uz="⬇ PDF yuklab olish" data-tr-ru="⬇ Скачать PDF" data-tr-en="⬇ Download PDF">⬇ PDF yuklab olish</a>
+    </div>
+  </aside>
+</div>
+
+<script src="/js/csrf.js"></script>
+<script src="./js/site.js"></script>
+<script src="/js/platform.js"></script>
+<script src="/js/media.js"></script>
+</body>
+</html>

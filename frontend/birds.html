@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-tr-uz="Qushlar — Kamyob Tabiat" data-tr-ru="Птицы — Kamyob Tabiat" data-tr-en="Birds — Kamyob Tabiat">Qushlar — Kamyob Tabiat</title>
+<meta name="description" content="Dunyodagi eng kamyob va yo'qolib borayotgan qushlar haqida ma'lumot." data-tr-uz="Dunyodagi eng kamyob va yo'qolib borayotgan qushlar haqida ma'lumot." data-tr-ru="Информация о самых редких и исчезающих птицах мира." data-tr-en="Information about the world's rarest and most endangered birds.">
+<link rel="icon" href="./img/logo.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0b120c">
+<link rel="apple-touch-icon" href="./img/logo.png">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="./css/style.css">
+<link rel="stylesheet" href="/css/platform.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-row">
+    <a href="home.html" class="brand">
+      <img src="./img/logo.png" alt="">
+      <span class="brand-word">Kamyob <b>Tabiat</b></span>
+    </a>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="home.html" data-tr-uz="Bosh sahifa" data-tr-ru="Главная" data-tr-en="Home">Bosh sahifa</a></li>
+        <li><a href="nature.html" data-tr-uz="O'simliklar" data-tr-ru="Растения" data-tr-en="Plants">O'simliklar</a></li>
+        <li><a href="animals.html" data-tr-uz="Hayvonlar" data-tr-ru="Животные" data-tr-en="Animals">Hayvonlar</a></li>
+        <li><a href="underwater.html" data-tr-uz="Suv osti" data-tr-ru="Подводный мир" data-tr-en="Underwater">Suv osti</a></li>
+        <li><a href="birds.html" class="active" data-tr-uz="Qushlar" data-tr-ru="Птицы" data-tr-en="Birds">Qushlar</a></li>
+        <li><a href="/species" data-tr-uz="Katalog" data-tr-ru="Каталог" data-tr-en="Catalog">Katalog</a></li>
+        <li><a href="/map" data-tr-uz="Xarita" data-tr-ru="Карта" data-tr-en="Map">Xarita</a></li>
+        <li><a href="/protected-areas" data-tr-uz="Hududlar" data-tr-ru="Территории" data-tr-en="Areas">Hududlar</a></li>
+        <li><a href="/articles" data-tr-uz="Maqolalar" data-tr-ru="Статьи" data-tr-en="Articles">Maqolalar</a></li>
+        <li><a href="/statistics" data-tr-uz="Statistika" data-tr-ru="Статистика" data-tr-en="Statistics">Statistika</a></li>
+        <li><a href="/education" data-tr-uz="Ta'lim" data-tr-ru="Образование" data-tr-en="Education">Ta'lim</a></li>
+        <li class="logout-item"><button class="logout-button logout-mobile" type="button" data-logout data-tr-uz="Chiqish" data-tr-ru="Выйти" data-tr-en="Log out">Chiqish</button></li>
+      </ul>
+    </nav>
+
+    <div class="nav-right">
+      <button class="logout-button logout-desktop" type="button" data-logout data-tr-uz="Chiqish" data-tr-ru="Выйти" data-tr-en="Log out">Chiqish</button>
+      <a href="contact.html" class="btn-ghost" data-tr-uz="Bog'lanish" data-tr-ru="Связаться" data-tr-en="Contact">Bog'lanish</a>
+      <button class="nav-toggle" aria-label="Menyu" data-tr-aria-uz="Menyu" data-tr-aria-ru="Меню" data-tr-aria-en="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-media">
+    <video data-lazy data-autoplay data-bg muted loop playsinline preload="none" poster="./img/birds-page.jpg" aria-hidden="true">
+      <source data-src="./vidyo/birds.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <div class="hero-grid" style="grid-template-columns:1fr;">
+    <div class="hero-copy" style="max-width:720px;">
+      <span class="eyebrow">Aves rarae</span>
+      <h1 data-tr-uz="Osmonning nodir egalari" data-tr-ru="Редкие властелины неба" data-tr-en="Rare rulers of the sky">Osmonning <em>nodir</em> egalari</h1>
+      <p class="lede" style="max-width:56ch;" data-tr-uz="Yo'qolib ketish arafasidan qaytarilgan va hali ham xavf ostida turgan eng nodir qush turlari bilan tanishing." data-tr-ru="Познакомьтесь с редчайшими видами птиц, которые были возвращены с грани исчезновения, но всё ещё находятся под угрозой." data-tr-en="Meet the rarest bird species that have been brought back from the brink of extinction but remain at risk.">Yo'qolib ketish arafasidan qaytarilgan va hali ham xavf ostida turgan eng nodir qush turlari bilan tanishing.</p>
+      <div class="hero-actions">
+        <a href="#turlar" class="btn-gold" data-tr-uz="Turlarni ko'rish" data-tr-ru="Смотреть виды" data-tr-en="View species">Turlarni ko'rish</a>
+      </div>
+    </div>
+  </div>
+
+  <a href="#turlar" class="scroll-cue"><span data-tr-uz="Pastga" data-tr-ru="Вниз" data-tr-en="Scroll down">Pastga</span><span class="line"></span></a>
+</section>
+
+<div class="leaf-divider">
+  <svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0,20 C220,70 420,0 700,26 C980,52 1200,4 1440,30 L1440,70 L0,70 Z" fill="var(--ink)" style="filter:drop-shadow(0 -10px 16px rgba(0,0,0,.4));"></path></svg>
+</div>
+
+<section class="section">
+  <div class="container split">
+    <div class="split-media">
+      <img src="./img/birds-page.jpg" alt="Qushlar — Kamyob Tabiat">
+      <div class="tag">
+        <strong>4</strong>
+        <span data-tr-uz="noyob qush turi bilan tanishasiz" data-tr-ru="редких видов птиц" data-tr-en="rare bird species">noyob qush turi bilan tanishasiz</span>
+      </div>
+    </div>
+
+    <div class="split-body">
+      <span class="kicker" data-tr-uz="🦅 Qushlar haqida" data-tr-ru="🦅 О птицах" data-tr-en="🦅 About birds">🦅 Qushlar haqida</span>
+      <h2 data-tr-uz="Osmon bo'ylab erkinlik ramzlari" data-tr-ru="Символы свободы небес" data-tr-en="Symbols of freedom across the sky">Osmon bo'ylab erkinlik ramzlari</h2>
+      <p data-tr-uz="Qushlar urug' tarqatish, hasharotlar sonini nazorat qilish va ekotizim salomatligining ko'rsatkichi sifatida muhim rol o'ynaydi. Ularning yo'qolishi butun bir muhitning izdan chiqishidan darak beradi." data-tr-ru="Птицы играют важную роль в распространении семян, контроле численности насекомых и служат индикатором здоровья экосистемы. Их исчезновение говорит о нарушении всей среды." data-tr-en="Birds play a vital role in seed dispersal, controlling insect populations, and serving as an indicator of ecosystem health. Their disappearance signals that an entire environment is breaking down.">Qushlar urug' tarqatish, hasharotlar sonini nazorat qilish va ekotizim salomatligining ko'rsatkichi sifatida muhim rol o'ynaydi. Ularning yo'qolishi butun bir muhitning izdan chiqishidan darak beradi.</p>
+      <p data-tr-uz="Ushbu bo'limda yo'q bo'lib ketish arafasidan qaytarilgan va hali ham kurashayotgan to'rtta nodir qush turi bilan tanishasiz." data-tr-ru="В этом разделе вы познакомитесь с четырьмя редкими видами птиц, возвращёнными с грани исчезновения и всё ещё борющимися за выживание." data-tr-en="In this section you'll meet four rare bird species that were brought back from the edge of extinction and are still fighting to survive.">Ushbu bo'limda yo'q bo'lib ketish arafasidan qaytarilgan va hali ham kurashayotgan to'rtta nodir qush turi bilan tanishasiz.</p>
+
+      <div class="pillars">
+        <div class="pillar">
+          <div class="glyph">🥚</div>
+          <p data-tr-uz="Ko'pchiligi juda kam tuxum qo'yadi" data-tr-ru="Большинство откладывает очень мало яиц" data-tr-en="Most lay very few eggs">Ko'pchiligi juda kam tuxum qo'yadi</p>
+        </div>
+        <div class="pillar">
+          <div class="glyph">🏝️</div>
+          <p data-tr-uz="Ko'plari faqat bitta orolda yashaydi" data-tr-ru="Многие обитают только на одном острове" data-tr-en="Many live only on a single island">Ko'plari faqat bitta orolda yashaydi</p>
+        </div>
+        <div class="pillar">
+          <div class="glyph">♻️</div>
+          <p data-tr-uz="Qutqarish dasturlari natija bermoqda" data-tr-ru="Программы спасения дают результаты" data-tr-en="Rescue programs are showing results">Qutqarish dasturlari natija bermoqda</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="turlar">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker" data-tr-uz="🦅 Kamyob qushlar" data-tr-ru="🦅 Редкие птицы" data-tr-en="🦅 Rare birds">🦅 Kamyob qushlar</span>
+      <h2 data-tr-uz="To'rtta nodir tur" data-tr-ru="Четыре редчайших вида" data-tr-en="Four rare species">To'rtta nodir tur</h2>
+      <p data-tr-uz="Har bir karta ortida to'liq ma'lumot bor — batafsil tugmasini bosing." data-tr-ru="За каждой карточкой скрыта полная информация — нажмите «Подробнее»." data-tr-en="Full details are behind every card — click 'Learn more'.">Har bir karta ortida to'liq ma'lumot bor — batafsil tugmasini bosing.</p>
+    </div>
+
+    <div class="specimen-grid">
+      <div class="tilt-wrap reveal">
+        <div class="specimen-card">
+          <div class="specimen-media">
+            <img src="./img/kalhat.webp" alt="Kaliforniya kondori">
+            <span class="status-pill status-critical" data-tr-uz="Jiddiy xavf ostida" data-tr-ru="Критическая угроза" data-tr-en="Critically endangered">Jiddiy xavf ostida</span>
+            <div class="specimen-glare"></div>
+          </div>
+          <div class="specimen-body">
+            <span class="latin">Gymnogyps californianus</span>
+            <h3>Kaliforniya kondori</h3>
+            <p data-tr-uz="Shimoliy Amerikaning eng yirik qushi. 1987-yilda tabiatda butunlay yo'q bo'lib ketgan edi." data-tr-ru="Крупнейшая птица Северной Америки. В 1987 году полностью исчезла в дикой природе." data-tr-en="The largest bird in North America. It went completely extinct in the wild in 1987.">Shimoliy Amerikaning eng yirik qushi. 1987-yilda tabiatda butunlay yo'q bo'lib ketgan edi.</p>
+            <div class="specimen-foot">
+              <button class="link-more" data-specimen="13" data-tr-uz="Batafsil" data-tr-ru="Подробнее" data-tr-en="Learn more">Batafsil</button>
+              <label class="compare-check"><input type="checkbox" data-compare="13"> <span data-tr-uz="Solishtirish" data-tr-ru="Сравнить" data-tr-en="Compare">Solishtirish</span></label>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tilt-wrap reveal">
+        <div class="specimen-card">
+          <div class="specimen-media">
+            <img src="./img/bird-3.jpg" alt="Filippin burguti">
+            <span class="status-pill status-critical" data-tr-uz="Jiddiy xavf ostida" data-tr-ru="Критическая угроза" data-tr-en="Critically endangered">Jiddiy xavf ostida</span>
+            <div class="specimen-glare"></div>
+          </div>
+          <div class="specimen-body">
+            <span class="latin">Pithecophaga jefferyi</span>
+            <h3>Filippin burguti</h3>
+            <p data-tr-uz="Dunyodagi eng yirik va kuchli burgutlardan biri. Faqat Filippin orollarida yashaydi." data-tr-ru="Один из крупнейших и мощнейших орлов в мире. Обитает только на Филиппинских островах." data-tr-en="One of the largest and most powerful eagles in the world. Found only in the Philippine Islands.">Dunyodagi eng yirik va kuchli burgutlardan biri. Faqat Filippin orollarida yashaydi.</p>
+            <div class="specimen-foot">
+              <button class="link-more" data-specimen="14" data-tr-uz="Batafsil" data-tr-ru="Подробнее" data-tr-en="Learn more">Batafsil</button>
+              <label class="compare-check"><input type="checkbox" data-compare="14"> <span data-tr-uz="Solishtirish" data-tr-ru="Сравнить" data-tr-en="Compare">Solishtirish</span></label>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tilt-wrap reveal">
+        <div class="specimen-card">
+          <div class="specimen-media">
+            <img src="./img/birds-4.jpg" alt="Katta adyutant laylagi">
+            <span class="status-pill status-critical" data-tr-uz="Jiddiy xavf ostida" data-tr-ru="Критическая угроза" data-tr-en="Critically endangered">Jiddiy xavf ostida</span>
+            <div class="specimen-glare"></div>
+          </div>
+          <div class="specimen-body">
+            <span class="latin">Leptoptilos dubius</span>
+            <h3>Katta adyutant laylagi</h3>
+            <p data-tr-uz="Osiyoning eng kamyob laylak turlaridan biri, asosan Hindiston va Kambodjada uchraydi." data-tr-ru="Один из редчайших видов аистов Азии, встречается в основном в Индии и Камбодже." data-tr-en="One of Asia's rarest stork species, found mainly in India and Cambodia.">Osiyoning eng kamyob laylak turlaridan biri, asosan Hindiston va Kambodjada uchraydi.</p>
+            <div class="specimen-foot">
+              <button class="link-more" data-specimen="15" data-tr-uz="Batafsil" data-tr-ru="Подробнее" data-tr-en="Learn more">Batafsil</button>
+              <label class="compare-check"><input type="checkbox" data-compare="15"> <span data-tr-uz="Solishtirish" data-tr-ru="Сравнить" data-tr-en="Compare">Solishtirish</span></label>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tilt-wrap reveal">
+        <div class="specimen-card">
+          <div class="specimen-media">
+            <img src="./img/birds-5.jpg" alt="Kakapo">
+            <span class="status-pill status-critical" data-tr-uz="Jiddiy xavf ostida" data-tr-ru="Критическая угроза" data-tr-en="Critically endangered">Jiddiy xavf ostida</span>
+            <div class="specimen-glare"></div>
+          </div>
+          <div class="specimen-body">
+            <span class="latin">Strigops habroptilus</span>
+            <h3>Kakapo</h3>
+            <p data-tr-uz="Dunyodagi yagona uchmaydigan tovuqsimon to'tiqush. Faqat Yangi Zelandiyada yashaydi." data-tr-ru="Единственный в мире нелетающий попугай. Обитает только в Новой Зеландии." data-tr-en="The world's only flightless parrot. Found only in New Zealand.">Dunyodagi yagona uchmaydigan tovuqsimon to'tiqush. Faqat Yangi Zelandiyada yashaydi.</p>
+            <div class="specimen-foot">
+              <button class="link-more" data-specimen="16" data-tr-uz="Batafsil" data-tr-ru="Подробнее" data-tr-en="Learn more">Batafsil</button>
+              <label class="compare-check"><input type="checkbox" data-compare="16"> <span data-tr-uz="Solishtirish" data-tr-ru="Сравнить" data-tr-en="Compare">Solishtirish</span></label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats-strip">
+  <div class="container stats-row">
+    <div class="stat">
+      <div class="num">27</div>
+      <div class="lbl" data-tr-uz="1987-yilda tabiatda qolgan Kaliforniya kondorlari soni" data-tr-ru="Осталось калифорнийских кондоров в дикой природе в 1987" data-tr-en="California condors left in the wild in 1987">1987-yilda tabiatda qolgan Kaliforniya kondorlari soni</div>
+    </div>
+    <div class="stat">
+      <div class="num">250+</div>
+      <div class="lbl" data-tr-uz="Bugungi kunda tabiatdagi Kakapo soni" data-tr-ru="Число какапо в дикой природе сегодня" data-tr-en="Number of kakapo in the wild today">Bugungi kunda tabiatdagi Kakapo soni</div>
+    </div>
+    <div class="stat">
+      <div class="num">3 m</div>
+      <div class="lbl" data-tr-uz="Kaliforniya kondorining qanot yozilishi" data-tr-ru="Размах крыльев калифорнийского кондора" data-tr-en="California condor's wingspan">Kaliforniya kondorining qanot yozilishi</div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2 data-tr-uz="Nega kamyob qushlarni asrashimiz kerak?" data-tr-ru="Почему важно защищать редких птиц?" data-tr-en="Why should we protect rare birds?">Nega kamyob qushlarni asrashimiz kerak?</h2>
+        <p data-tr-uz="Har bir qush turi ekotizim salomatligining ko'rsatkichi. Ularni asrash — butun tabiatni asrash demakdir." data-tr-ru="Каждый вид птиц — показатель здоровья экосистемы. Защищая их, мы защищаем всю природу." data-tr-en="Every bird species is an indicator of ecosystem health. Protecting them means protecting all of nature.">Har bir qush turi ekotizim salomatligining ko'rsatkichi. Ularni asrash — butun tabiatni asrash demakdir.</p>
+      </div>
+      <div class="actions">
+        <a href="contact.html" class="btn-gold" data-tr-uz="Bog'lanish" data-tr-ru="Связаться" data-tr-en="Contact">Bog'lanish</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="catalogCta">
+  <div class="container">
+    <div class="sp-grid" id="liveCatGrid" data-category="birds" aria-live="polite" style="margin-bottom:34px"></div>
+    <div class="cta-band"><div>
+    <h2 data-tr-uz="Qushlar: barcha turlar katalogi" data-tr-ru="Птицы: полный каталог видов" data-tr-en="Birds: full species catalog">Qushlar: barcha turlar katalogi</h2>
+    <p data-tr-uz="Qidiruv, filtr, Qizil Kitob va IUCN holati bo'yicha bazadagi barcha yozuvlar." data-tr-ru="Все записи базы с поиском, фильтрами, статусами Красной книги и МСОП." data-tr-en="Every record in the database with search, filters, Red Book and IUCN statuses.">Qidiruv, filtr, Qizil Kitob va IUCN holati bo'yicha bazadagi barcha yozuvlar.</p>
+  </div><div class="actions"><a href="/birds" class="btn-gold" data-tr-uz="Katalogni ochish" data-tr-ru="Открыть каталог" data-tr-en="Open catalog">Katalogni ochish</a></div></div></div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="home.html" class="brand">
+        <img src="./img/logo.png" alt="">
+        <span class="brand-word">Kamyob <b>Tabiat</b></span>
+      </a>
+      <p data-tr-uz="Dunyodagi eng kamyob o'simliklar, hayvonlar, qushlar va suv osti jonzotlari haqida ma'lumotlar manbai." data-tr-ru="Источник информации о самых редких растениях, животных, птицах и обитателях водного мира планеты." data-tr-en="A source of information about the world's rarest plants, animals, birds and underwater creatures.">Dunyodagi eng kamyob o'simliklar, hayvonlar, qushlar va suv osti jonzotlari haqida ma'lumotlar manbai.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-tr-uz="Bo'limlar" data-tr-ru="Разделы" data-tr-en="Sections">Bo'limlar</h4>
+      <a href="home.html" data-tr-uz="Bosh sahifa" data-tr-ru="Главная" data-tr-en="Home">Bosh sahifa</a>
+      <a href="nature.html" data-tr-uz="O'simliklar" data-tr-ru="Растения" data-tr-en="Plants">O'simliklar</a>
+      <a href="animals.html" data-tr-uz="Hayvonlar" data-tr-ru="Животные" data-tr-en="Animals">Hayvonlar</a>
+      <a href="underwater.html" data-tr-uz="Suv osti" data-tr-ru="Подводный мир" data-tr-en="Underwater">Suv osti</a>
+      <a href="birds.html" data-tr-uz="Qushlar" data-tr-ru="Птицы" data-tr-en="Birds">Qushlar</a>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-tr-uz="Sayt" data-tr-ru="Сайт" data-tr-en="Site">Sayt</h4>
+      <a href="contact.html" data-tr-uz="Bog'lanish" data-tr-ru="Связаться" data-tr-en="Contact">Bog'lanish</a>
+      <a href="index.html" data-tr-uz="Kirish sahifasi" data-tr-ru="Страница входа" data-tr-en="Login page">Kirish sahifasi</a>
+      <a href="admin.html" id="adminLink" hidden>Boshqaruv paneli</a>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-tr-uz="Aloqa" data-tr-ru="Контакты" data-tr-en="Contacts">Aloqa</h4>
+      <p>info@kamyobtabiat.uz</p>
+      <p>+998 93 234 23 73</p>
+      <p data-tr-uz="Toshkent, O'zbekiston" data-tr-ru="Ташкент, Узбекистан" data-tr-en="Tashkent, Uzbekistan">Toshkent, O'zbekiston</p>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <span data-tr-uz="© 2026 Kamyob Tabiat. Barcha huquqlar himoyalangan." data-tr-ru="© 2026 Kamyob Tabiat. Все права защищены." data-tr-en="© 2026 Kamyob Tabiat. All rights reserved.">© 2026 Kamyob Tabiat. Barcha huquqlar himoyalangan.</span>
+    <span data-tr-uz="Tabiat bilan uyg'unlikda yaratilgan" data-tr-ru="Создано в гармонии с природой" data-tr-en="Created in harmony with nature">Tabiat bilan uyg'unlikda yaratilgan</span>
+  </div>
+</footer>
+
+<div class="fn-overlay" id="fnOverlay">
+  <aside class="fn-panel">
+    <div class="fn-media">
+      <img src="" alt="">
+      <button class="fn-close" aria-label="Yopish" data-tr-aria-uz="Yopish" data-tr-aria-ru="Закрыть" data-tr-aria-en="Close">&times;</button>
+    </div>
+    <div class="fn-body">
+      <span class="latin fn-latin"></span>
+      <h3 class="fn-title"></h3>
+      <span class="status-pill fn-pill"></span>
+      <p class="fn-text"></p>
+      <a href="#" target="_blank" rel="noopener" class="fn-video" data-tr-uz="▶ To'liq video ma'lumot" data-tr-ru="▶ Полная видео-информация" data-tr-en="▶ Full video">▶ To'liq video ma'lumot</a>
+      <a href="#" class="fn-pdf" data-tr-uz="⬇ PDF yuklab olish" data-tr-ru="⬇ Скачать PDF" data-tr-en="⬇ Download PDF">⬇ PDF yuklab olish</a>
+    </div>
+  </aside>
+</div>
+
+<script src="/js/csrf.js"></script>
+<script src="./js/site.js"></script>
+<script src="/js/platform.js"></script>
+<script src="/js/media.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /contact.html
+Disallow: /admin.html
+Disallow: /api/
+
+Sitemap: https://kamyobtabiat.uz/sitemap.xml

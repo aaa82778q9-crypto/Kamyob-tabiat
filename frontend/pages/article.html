@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{{HEAD}}
+<link rel="icon" href="/img/logo.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0b120c">
+<link rel="apple-touch-icon" href="/img/logo.png">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/platform.css">
+
+
+</head>
+<body {{BODY_ATTRS}}>
+{{HEADER}}
+<main id="main" tabindex="-1">
+<div class="container p-main" id="articleRoot">{{SSR}}</div>
+</main>
+{{FOOTER}}
+
+<script src="/js/csrf.js"></script>
+<script src="/js/site.js"></script>
+<script src="/js/platform.js"></script>
+</body>
+</html>

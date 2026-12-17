@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{{HEAD}}
+<link rel="icon" href="/img/logo.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0b120c">
+<link rel="apple-touch-icon" href="/img/logo.png">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/platform.css">
+
+
+</head>
+<body {{BODY_ATTRS}}>
+{{HEADER}}
+<main id="main" tabindex="-1">
+<div class="container p-main"><div class="container p-head"><span class="kicker" data-tr-uz="Shaxsiy" data-tr-ru="Личное" data-tr-en="Personal">Shaxsiy</span><h1 data-tr-uz="Sevimlilar" data-tr-ru="Избранное" data-tr-en="Favorites">Sevimlilar</h1><p data-tr-uz="Tizimga kirgan bo'lsangiz sevimlilar bazada saqlanadi, aks holda shu qurilmada." data-tr-ru="После входа избранное хранится в базе, иначе — на этом устройстве." data-tr-en="Saved in the database when signed in, otherwise on this device.">Tizimga kirgan bo'lsangiz sevimlilar bazada saqlanadi, aks holda shu qurilmada.</p></div><div class="sp-grid" id="favGrid"></div></div>
+</main>
+{{FOOTER}}
+
+<script src="/js/csrf.js"></script>
+<script src="/js/site.js"></script>
+<script src="/js/platform.js"></script>
+</body>
+</html>

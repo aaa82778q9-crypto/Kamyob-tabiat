@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-tr-uz="Kamyob Tabiat — Yer yuzidagi noyob hayot" data-tr-ru="Kamyob Tabiat — редкая жизнь планеты" data-tr-en="Kamyob Tabiat — Rare Life on Earth">Kamyob Tabiat — Yer yuzidagi noyob hayot</title>
+<meta name="description" content="Dunyodagi eng kamyob o'simliklar, hayvonlar, qushlar va suv osti jonzotlari haqida ishonchli ma'lumotlar." data-tr-uz="Dunyodagi eng kamyob o'simliklar, hayvonlar, qushlar va suv osti jonzotlari haqida ishonchli ma'lumotlar." data-tr-ru="Достоверная информация о самых редких растениях, животных, птицах и обитателях водного мира." data-tr-en="Reliable information about the world's rarest plants, animals, birds and underwater creatures.">
+<link rel="icon" href="./img/logo.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0b120c">
+<link rel="apple-touch-icon" href="./img/logo.png">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="./css/style.css">
+<link rel="stylesheet" href="/css/platform.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-row">
+    <a href="home.html" class="brand">
+      <img src="./img/logo.png" alt="">
+      <span class="brand-word">Kamyob <b>Tabiat</b></span>
+    </a>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="home.html" data-tr-uz="Bosh sahifa" data-tr-ru="Главная" data-tr-en="Home">Bosh sahifa</a></li>
+        <li><a href="nature.html" data-tr-uz="O'simliklar" data-tr-ru="Растения" data-tr-en="Plants">O'simliklar</a></li>
+        <li><a href="animals.html" data-tr-uz="Hayvonlar" data-tr-ru="Животные" data-tr-en="Animals">Hayvonlar</a></li>
+        <li><a href="underwater.html" data-tr-uz="Suv osti" data-tr-ru="Подводный мир" data-tr-en="Underwater">Suv osti</a></li>
+        <li><a href="birds.html" data-tr-uz="Qushlar" data-tr-ru="Птицы" data-tr-en="Birds">Qushlar</a></li>
+        <li><a href="/species" data-tr-uz="Katalog" data-tr-ru="Каталог" data-tr-en="Catalog">Katalog</a></li>
+        <li><a href="/map" data-tr-uz="Xarita" data-tr-ru="Карта" data-tr-en="Map">Xarita</a></li>
+        <li><a href="/protected-areas" data-tr-uz="Hududlar" data-tr-ru="Территории" data-tr-en="Areas">Hududlar</a></li>
+        <li><a href="/articles" data-tr-uz="Maqolalar" data-tr-ru="Статьи" data-tr-en="Articles">Maqolalar</a></li>
+        <li><a href="/statistics" data-tr-uz="Statistika" data-tr-ru="Статистика" data-tr-en="Statistics">Statistika</a></li>
+        <li><a href="/education" data-tr-uz="Ta'lim" data-tr-ru="Образование" data-tr-en="Education">Ta'lim</a></li>
+        <li class="logout-item"><button class="logout-button logout-mobile" type="button" data-logout data-tr-uz="Chiqish" data-tr-ru="Выйти" data-tr-en="Log out">Chiqish</button></li>
+      </ul>
+    </nav>
+
+    <div class="nav-right">
+      <button class="site-search-btn" id="siteSearchBtn" type="button" aria-label="Qidiruv" data-tr-aria-uz="Qidiruv" data-tr-aria-ru="Поиск" data-tr-aria-en="Search">⌕ <span data-tr-uz="Qidiruv" data-tr-ru="Поиск" data-tr-en="Search">Qidiruv</span></button>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Mavzuni o'zgartirish">☼</button>
+      <div class="lang-switch" id="langSwitch" aria-label="Til tanlash">
+        <button type="button" data-lang="uz" class="active">UZ</button>
+        <button type="button" data-lang="ru">RU</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <button class="logout-button logout-desktop" type="button" data-logout data-tr-uz="Chiqish" data-tr-ru="Выйти" data-tr-en="Log out">Chiqish</button>
+      <a href="contact.html" class="btn-ghost" data-tr-uz="Bog'lanish" data-tr-ru="Связаться" data-tr-en="Contact">Bog'lanish</a>
+      <button class="nav-toggle" aria-label="Menyu" data-tr-aria-uz="Menyu" data-tr-aria-ru="Меню" data-tr-aria-en="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-media">
+    <img src="./img/changalzor.jpg" alt="Tropik o'rmon" data-tr-alt-uz="Tropik o'rmon" data-tr-alt-ru="Тропический лес" data-tr-alt-en="Tropical forest">
+  </div>
+
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow" data-tr-uz="Yer yuzining unutilayotgan burchaklaridan" data-tr-ru="Из забытых уголков планеты" data-tr-en="From the forgotten corners of the Earth">Yer yuzining unutilayotgan burchaklaridan</span>
+      <h1 data-tr-uz="Tabiatning eng nodir mo'jizalari" data-tr-ru="Самые редкие чудеса природы" data-tr-en="Nature's rarest wonders">Tabiatning <em>eng nodir</em><br>mo'jizalari</h1>
+      <p class="lede" data-tr-uz="O'simliklar, hayvonlar, qushlar va suv osti jonzotlari orasidan eng kamyob va yo'qolib borayotgan turlarni yaqindan tanishtiramiz — ular qayerda yashaydi, nega xavf ostida va biz nima qila olamiz." data-tr-ru="Мы знакомим вас с самыми редкими и исчезающими видами растений, животных, птиц и обитателей водного мира — где они живут, почему находятся под угрозой и что мы можем сделать." data-tr-en="We introduce you to the rarest and most endangered plants, animals, birds and underwater creatures — where they live, why they are at risk, and what we can do.">
+        O'simliklar, hayvonlar, qushlar va suv osti jonzotlari orasidan
+        eng kamyob va yo'qolib borayotgan turlarni yaqindan tanishtiramiz —
+        ular qayerda yashaydi, nega xavf ostida va biz nima qila olamiz.
+      </p>
+      <div class="hero-actions">
+        <a href="#bolimlar" class="btn-gold" data-tr-uz="Turlarni kashf eting" data-tr-ru="Открыть виды" data-tr-en="Discover species">Turlarni kashf eting</a>
+        <a href="#maqsad" class="btn-ghost" data-tr-uz="Bizning maqsadimiz" data-tr-ru="Наша цель" data-tr-en="Our mission">Bizning maqsadimiz</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="cube-wrap" aria-hidden="true">
+        <div class="vd-cube">
+          <div class="vd-face vd-front"><video data-src="./vidyo/animals.mp4" poster="./vidyo/posters/animals.webp" data-autoplay data-lazy data-bg muted loop playsinline preload="none" aria-hidden="true"></video></div>
+          <div class="vd-face vd-back"><video data-src="./vidyo/underwater.mp4" poster="./vidyo/posters/underwater.webp" data-autoplay data-lazy data-bg muted loop playsinline preload="none" aria-hidden="true"></video></div>
+          <div class="vd-face vd-right"><video data-src="./vidyo/birds.mp4" poster="./vidyo/posters/birds.webp" data-autoplay data-lazy data-bg muted loop playsinline preload="none" aria-hidden="true"></video></div>
+          <div class="vd-face vd-left"><video data-src="./vidyo/nature.mp4" poster="./vidyo/posters/nature.webp" data-autoplay data-lazy data-bg muted loop playsinline preload="none" aria-hidden="true"></video></div>
+          <div class="vd-face vd-top"><span>✦</span></div>
+          <div class="vd-face vd-bottom"><span>✦</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#bolimlar" class="scroll-cue"><span data-tr-uz="Pastga" data-tr-ru="Вниз" data-tr-en="Scroll down">Pastga</span><span class="line"></span></a>
+</section>
+
+
+<div class="search-overlay" id="searchOverlay" aria-hidden="true">
+  <div class="search-panel">
+    <div class="search-head">
+      <div>
+        <span class="kicker">KAMYOB TABIAT AI</span>
+        <h2 id="searchTitle">Noyob turlarni qidiring</h2>
+      </div>
+      <button class="search-close" id="searchClose" type="button" aria-label="Yopish">×</button>
+    </div>
+    <div class="search-form">
+      <input id="siteSearchInput" type="search" autocomplete="off" placeholder="Hayvon, qush, baliq yoki o'simlik nomi...">
+      <button id="siteSearchSubmit" class="btn-gold" type="button">Qidirish</button>
+    </div>
+    <div class="search-meta"><span id="searchMeta">50 tagacha natija</span><span id="searchRegionMeta">Global</span></div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+
+<div class="leaf-divider">
+  <svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0,20 C220,70 420,0 700,26 C980,52 1200,4 1440,30 L1440,70 L0,70 Z" fill="var(--ink)" style="filter:drop-shadow(0 -10px 16px rgba(0,0,0,.4));"></path></svg>
+</div>
+
+<section class="premium-section" data-time-capsule>
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker" data-tr-uz="Tabiat vaqt kapsulasi" data-tr-ru="Временная капсула природы" data-tr-en="Time capsule of nature">Tabiat vaqt kapsulasi</span>
+      <h2 data-tr-uz="Biologik xilma-xillikning ehtimoliy kelajagi" data-tr-ru="Возможные сценарии будущего биоразнообразия" data-tr-en="Scenario-based future of biodiversity">Biologik xilma-xillikning ehtimoliy kelajagi</h2>
+      <p data-tr-uz="Muhofaza qilinadigan yashash muhitlari, turlar sonining tez kamayishi va tiklanish yo'llari qat'iy bashorat emas, ilmiy ssenariylar sifatida ko'rsatiladi." data-tr-ru="Охраняемые места обитания, ускоренное сокращение численности и возможные пути восстановления представлены как научные сценарии, а не точные прогнозы." data-tr-en="Protected habitats, accelerated decline, and realistic recovery pathways are visualized as scientific simulations rather than fixed facts.">Muhofaza qilinadigan yashash muhitlari, turlar sonining tez kamayishi va tiklanish yo'llari qat'iy bashorat emas, ilmiy ssenariylar sifatida ko'rsatiladi.</p>
+    </div>
+
+    <div class="capsule-shell">
+      <div class="capsule-title-row">
+        <div>
+          <span class="eyebrow" data-tr-uz="KASHF ETING • ANGLANG • ASRANG" data-tr-ru="ИЗУЧАЙТЕ • ПОНИМАЙТЕ • ЗАЩИЩАЙТЕ" data-tr-en="DISCOVER • UNDERSTAND • PROTECT">KASHF ETING • ANGLANG • ASRANG</span>
+          <h3 data-tr-uz="Xavf ostidagi tur uchun kelajak ssenariylari" data-tr-ru="Сценарии будущего для вида под угрозой" data-tr-en="Future scenarios for a threatened species">Xavf ostidagi tur uchun kelajak ssenariylari</h3>
+        </div>
+        <div class="capsule-years" aria-label="Kelajak vaqt chizig'i" data-tr-aria-uz="Kelajak vaqt chizig'i" data-tr-aria-ru="Временная шкала будущего" data-tr-aria-en="Future timeline">
+          <button class="capsule-year is-active" type="button" data-year="today" aria-pressed="true" data-tr-uz="Bugun" data-tr-ru="Сегодня" data-tr-en="Today">Bugun</button>
+          <button class="capsule-year" type="button" data-year="2030" aria-pressed="false">2030</button>
+          <button class="capsule-year" type="button" data-year="2050" aria-pressed="false">2050</button>
+          <button class="capsule-year" type="button" data-year="2100" aria-pressed="false">2100</button>
+        </div>
+      </div>
+
+      <div class="capsule-grid">
+        <div class="capsule-visual" aria-hidden="true">
+          <div class="capsule-graph">
+            <span class="graph-line graph-line-1"></span>
+            <span class="graph-line graph-line-2"></span>
+            <span class="graph-line graph-line-3"></span>
+            <span class="graph-dot graph-dot-1"></span>
+            <span class="graph-dot graph-dot-2"></span>
+            <span class="graph-dot graph-dot-3"></span>
+          </div>
+        </div>
+
+        <div class="capsule-panel" id="capsulePanel">
+          <span class="capsule-label" id="capsuleLabel">Bugun</span>
+          <h4 id="capsuleHeading">Populyatsiyaning tiklanish ssenariysi</h4>
+          <p id="capsuleText">Tabiatni muhofaza qilish, yashash muhitlarini bog'lash va davlatlararo huquqiy himoya turlarning barqarorlashishi va tiklanishiga yordam beradi.</p>
+          <div class="capsule-meters">
+            <div>
+              <span data-tr-uz="Populyatsiya" data-tr-ru="Популяция" data-tr-en="Population">Populyatsiya</span>
+              <strong id="capsulePopulation">78%</strong>
+            </div>
+            <div>
+              <span data-tr-uz="Yashash muhiti" data-tr-ru="Среда обитания" data-tr-en="Habitat">Yashash muhiti</span>
+              <strong id="capsuleHabitat">Barqaror</strong>
+            </div>
+            <div>
+              <span data-tr-uz="Xavf" data-tr-ru="Угроза" data-tr-en="Threat">Xavf</span>
+              <strong id="capsuleThreat">O'rtacha</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="premium-section alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker" data-tr-uz="RAQAMLI EGIZAK + TABIAT DNKSI" data-tr-ru="ЦИФРОВОЙ ДВОЙНИК + ДНК ПРИРОДЫ" data-tr-en="DIGITAL TWIN + NATURE DNA">RAQAMLI EGIZAK + TABIAT DNKSI</span>
+      <h2 data-tr-uz="Turning tirik profili" data-tr-ru="Живой профиль вида" data-tr-en="Living profile of a species">Turning tirik profili</h2>
+      <p data-tr-uz="Har bir tur yashash muhiti, iqlim, ekologiya, harakatlanish va ilmiy ma'lumotlarga asoslangan xavf holatini birlashtirgan raqamli yozuvga aylanadi." data-tr-ru="Для каждого вида создаётся цифровая запись, объединяющая сведения о среде обитания, климате, экологии, перемещениях и научно обоснованном уровне угрозы." data-tr-en="Each species becomes a living digital record combining habitat, climate, ecology, movement, and science-backed risk status.">Har bir tur yashash muhiti, iqlim, ekologiya, harakatlanish va ilmiy ma'lumotlarga asoslangan xavf holatini birlashtirgan raqamli yozuvga aylanadi.</p>
+    </div>
+
+    <div class="digital-grid">
+      <article class="digital-card twin-card">
+        <span class="card-label" data-tr-uz="RAQAMLI EGIZAK" data-tr-ru="ЦИФРОВОЙ ДВОЙНИК" data-tr-en="DIGITAL TWIN">RAQAMLI EGIZAK</span>
+        <h3 data-tr-uz="Qor qoplon" data-tr-ru="Снежный барс" data-tr-en="Snow Leopard">Qor qoplon</h3>
+        <ul>
+          <li data-tr-uz="3D / 2D tasvir" data-tr-ru="Представление в 3D / 2D" data-tr-en="3D / 2D representation">3D / 2D tasvir</li>
+          <li data-tr-uz="Yashash muhiti va migratsiya yo'lagi" data-tr-ru="Среда обитания и миграционный коридор" data-tr-en="Habitat and migration corridor">Yashash muhiti va migratsiya yo'lagi</li>
+          <li data-tr-uz="Populyatsiya tendensiyasi va iqlim bosimi" data-tr-ru="Динамика популяции и влияние климата" data-tr-en="Population trend and climate pressure">Populyatsiya tendensiyasi va iqlim bosimi</li>
+          <li data-tr-uz="Tahdidlar, o'lja va oziq zanjiri" data-tr-ru="Угрозы, добыча и пищевая цепь" data-tr-en="Threats, prey, and food chain">Tahdidlar, o'lja va oziq zanjiri</li>
+          <li data-tr-uz="Ovoz, video va xarita manbalari" data-tr-ru="Аудио, видео и данные карты" data-tr-en="Sound, video, and map references">Ovoz, video va xarita manbalari</li>
+        </ul>
+      </article>
+
+      <article class="digital-card dna-card">
+        <span class="card-label" data-tr-uz="TABIAT DNKSI" data-tr-ru="ДНК ПРИРОДЫ" data-tr-en="NATURE DNA">TABIAT DNKSI</span>
+        <h3 data-tr-uz="Tur profili" data-tr-ru="Профиль вида" data-tr-en="Species profile">Tur profili</h3>
+        <div class="dna-grid">
+          <div><span data-tr-uz="Yashash muhiti" data-tr-ru="Среда обитания" data-tr-en="Habitat">Yashash muhiti</span><strong data-tr-uz="Tog'" data-tr-ru="Горы" data-tr-en="Mountain">Tog'</strong></div>
+          <div><span data-tr-uz="Iqlim" data-tr-ru="Климат" data-tr-en="Climate">Iqlim</span><strong data-tr-uz="Sovuq" data-tr-ru="Холодный" data-tr-en="Cold">Sovuq</strong></div>
+          <div><span data-tr-uz="Oziqlanishi" data-tr-ru="Питание" data-tr-en="Diet">Oziqlanishi</span><strong data-tr-uz="Yirtqich" data-tr-ru="Хищник" data-tr-en="Carnivore">Yirtqich</strong></div>
+          <div><span data-tr-uz="Faolligi" data-tr-ru="Активность" data-tr-en="Activity">Faolligi</span><strong data-tr-uz="Tunda faol" data-tr-ru="Ночной образ жизни" data-tr-en="Nocturnal">Tunda faol</strong></div>
+          <div><span data-tr-uz="Xavf" data-tr-ru="Угроза" data-tr-en="Threat">Xavf</span><strong data-tr-uz="Yuqori" data-tr-ru="Высокая" data-tr-en="High">Yuqori</strong></div>
+          <div><span data-tr-uz="Populyatsiya" data-tr-ru="Популяция" data-tr-en="Population">Populyatsiya</span><strong data-tr-uz="Kamaymoqda" data-tr-ru="Сокращается" data-tr-en="Declining">Kamaymoqda</strong></div>
+          <div><span data-tr-uz="Muhofaza" data-tr-ru="Охрана" data-tr-en="Protection">Muhofaza</span><strong data-tr-uz="Juda muhim" data-tr-ru="Критически важная" data-tr-en="Critical">Juda muhim</strong></div>
+          <div><span data-tr-uz="Ekologik roli" data-tr-ru="Экологическая роль" data-tr-en="Role">Ekologik roli</span><strong data-tr-uz="Oziq zanjirining yuqori pog'onasidagi yirtqich" data-tr-ru="Хищник высшего уровня" data-tr-en="Apex predator">Oziq zanjirining yuqori pog'onasidagi yirtqich</strong></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="premium-section">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker" data-tr-uz="EKOTIZIM ALOQALARI XARITASI" data-tr-ru="СХЕМА СВЯЗЕЙ В ЭКОСИСТЕМЕ" data-tr-en="ECOSYSTEM CONNECTION GRAPH">EKOTIZIM ALOQALARI XARITASI</span>
+      <h2 data-tr-uz="Turlar va yashash muhiti o'rtasidagi aloqalar" data-tr-ru="Связи между видами и средой обитания" data-tr-en="Connection map between species and habitat">Turlar va yashash muhiti o'rtasidagi aloqalar</h2>
+      <p data-tr-uz="Ekologik bog'liqliklarni anglash bitta turning yo'qolishi butun ekotizimga qanday ta'sir qilishini ko'rsatadi." data-tr-ru="Понимание экологических связей помогает увидеть, как исчезновение одного вида может повлиять на всю экосистему." data-tr-en="Understanding ecological dependencies helps explain why a single species loss can cascade across an entire ecosystem.">Ekologik bog'liqliklarni anglash bitta turning yo'qolishi butun ekotizimga qanday ta'sir qilishini ko'rsatadi.</p>
+    </div>
+
+    <div class="graph-shell">
+      <div class="graph-stage" role="img" aria-label="Qor qoplon tog' echkilari, o'simliklar va tog' ekotizimi bilan bog'langan" data-tr-aria-uz="Qor qoplon tog' echkilari, o'simliklar va tog' ekotizimi bilan bog'langan" data-tr-aria-ru="Снежный барс связан с горными козлами, растениями и горной экосистемой" data-tr-aria-en="Snow leopard is connected to mountain goats, plants, and the mountain ecosystem">
+        <div class="graph-node node-primary" data-tr-uz="Qor qoplon" data-tr-ru="Снежный барс" data-tr-en="Snow Leopard">Qor qoplon</div>
+        <div class="graph-link graph-link-1"></div>
+        <div class="graph-node node-secondary" data-tr-uz="Tog' echkisi" data-tr-ru="Горный козёл" data-tr-en="Mountain Goat">Tog' echkisi</div>
+        <div class="graph-link graph-link-2"></div>
+        <div class="graph-node node-secondary" data-tr-uz="O'simliklar" data-tr-ru="Растения" data-tr-en="Plants">O'simliklar</div>
+        <div class="graph-link graph-link-3"></div>
+        <div class="graph-node node-secondary" data-tr-uz="Tog' ekotizimi" data-tr-ru="Горная экосистема" data-tr-en="Mountain ecosystem">Tog' ekotizimi</div>
+      </div>
+      <div class="graph-controls">
+        <p class="graph-outcome" id="graphOutcome" role="status" aria-live="polite" hidden></p>
+        <button class="graph-action" type="button" aria-expanded="false" aria-controls="graphOutcome" data-tr-uz="Bu tur yo'qolib ketsa, nima bo'ladi?" data-tr-ru="Что произойдёт, если этот вид исчезнет?" data-tr-en="What happens if this species disappears?">Bu tur yo'qolib ketsa, nima bo'ladi?</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="premium-section alt" id="ecosystemSimulator">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker" data-tr-uz="EKOTIZIM SIMULYATORI" data-tr-ru="СИМУЛЯТОР ЭКОСИСТЕМЫ" data-tr-en="ECOSYSTEM SIMULATOR">EKOTIZIM SIMULYATORI</span>
+      <h2 data-tr-uz="Biologik xilma-xillikka bosimning interaktiv modeli" data-tr-ru="Интерактивная модель воздействия на биоразнообразие" data-tr-en="Interactive biodiversity stress model">Biologik xilma-xillikka bosimning interaktiv modeli</h2>
+      <p data-tr-uz="Iqlim va inson ta'sirini o'zgartirib, muhofaza choralarining turlar saqlanishi, biologik xilma-xillik va yashash muhiti barqarorligiga ta'sirini ko'ring." data-tr-ru="Изменяйте климатические и антропогенные факторы, чтобы увидеть, как охрана природы влияет на выживание видов, биоразнообразие и устойчивость среды обитания." data-tr-en="Adjust climate and human pressures to see how conservation balance shifts across survival, biodiversity and habitat stability.">Iqlim va inson ta'sirini o'zgartirib, muhofaza choralarining turlar saqlanishi, biologik xilma-xillik va yashash muhiti barqarorligiga ta'sirini ko'ring.</p>
+    </div>
+
+    <div class="simulator-shell">
+      <div class="simulator-editor">
+      <p class="simulator-access-note" id="simulatorAccessNote" role="status" aria-live="polite"></p>
+      <div class="simulator-controls" id="simulatorControls">
+        <label>
+          <span data-tr-uz="Harorat" data-tr-ru="Температура" data-tr-en="Temperature">Harorat</span>
+          <input type="range" min="0" max="100" value="58" data-key="temperature" disabled>
+          <strong data-value="temperature">58</strong>
+        </label>
+        <label>
+          <span data-tr-uz="Suv" data-tr-ru="Вода" data-tr-en="Water">Suv</span>
+          <input type="range" min="0" max="100" value="72" data-key="water" disabled>
+          <strong data-value="water">72</strong>
+        </label>
+        <label>
+          <span data-tr-uz="O'rmon" data-tr-ru="Лес" data-tr-en="Forest">O'rmon</span>
+          <input type="range" min="0" max="100" value="70" data-key="forest" disabled>
+          <strong data-value="forest">70</strong>
+        </label>
+        <label>
+          <span data-tr-uz="Ifloslanish" data-tr-ru="Загрязнение" data-tr-en="Pollution">Ifloslanish</span>
+          <input type="range" min="0" max="100" value="38" data-key="pollution" disabled>
+          <strong data-value="pollution">38</strong>
+        </label>
+        <label>
+          <span data-tr-uz="Ov bosimi" data-tr-ru="Пресс охоты" data-tr-en="Hunting pressure">Ov bosimi</span>
+          <input type="range" min="0" max="100" value="28" data-key="hunting" disabled>
+          <strong data-value="hunting">28</strong>
+        </label>
+        <label>
+          <span data-tr-uz="Oziqa mavjudligi" data-tr-ru="Доступность пищи" data-tr-en="Food availability">Oziqa mavjudligi</span>
+          <input type="range" min="0" max="100" value="64" data-key="food" disabled>
+          <strong data-value="food">64</strong>
+        </label>
+        <label>
+          <span data-tr-uz="Muhofaza darajasi" data-tr-ru="Уровень охраны" data-tr-en="Protection level">Muhofaza darajasi</span>
+          <input type="range" min="0" max="100" value="76" data-key="protection" disabled>
+          <strong data-value="protection">76</strong>
+        </label>
+      </div>
+      </div>
+
+      <div class="simulator-scoreboard">
+        <div class="score-card">
+          <span data-tr-uz="TURLARNING SAQLANIB QOLISHI" data-tr-ru="ВЫЖИВАНИЕ ВИДОВ" data-tr-en="SPECIES SURVIVAL">TURLARNING SAQLANIB QOLISHI</span>
+          <strong data-score="survival">75%</strong>
+        </div>
+        <div class="score-card">
+          <span data-tr-uz="BIOLOGIK XILMA-XILLIK" data-tr-ru="БИОРАЗНООБРАЗИЕ" data-tr-en="BIODIVERSITY">BIOLOGIK XILMA-XILLIK</span>
+          <strong data-score="biodiversity">78%</strong>
+        </div>
+        <div class="score-card">
+          <span data-tr-uz="YASHASH MUHITI HOLATI" data-tr-ru="СОСТОЯНИЕ СРЕДЫ ОБИТАНИЯ" data-tr-en="HABITAT HEALTH">YASHASH MUHITI HOLATI</span>
+          <strong data-score="habitat">76%</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="premium-section">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker" data-tr-uz="TURLARNI ASRAYLIK" data-tr-ru="СОХРАНИМ ВИДЫ" data-tr-en="SAVE A SPECIES">TURLARNI ASRAYLIK</span>
+      <h2 data-tr-uz="Tabiatni muhofaza qilish bo'yicha amaliy choralar" data-tr-ru="Практические меры по охране природы" data-tr-en="Practical conservation actions">Tabiatni muhofaza qilish bo'yicha amaliy choralar</h2>
+      <p data-tr-uz="Quyidagi choralar xavfsiz, qonuniy va jamoatchilikka tayangan: ular yashash muhitini tiklash, xabardorlikni oshirish va ekotizim barqarorligini qo'llab-quvvatlaydi." data-tr-ru="Все перечисленные меры безопасны, законны и основаны на участии местных сообществ: они помогают восстанавливать среду обитания, повышать осведомлённость и укреплять устойчивость экосистем." data-tr-en="Every action below is safe, lawful and community-centered: it supports habitat recovery, public awareness and ecosystem resilience.">Quyidagi choralar xavfsiz, qonuniy va jamoatchilikka tayangan: ular yashash muhitini tiklash, xabardorlikni oshirish va ekotizim barqarorligini qo'llab-quvvatlaydi.</p>
+    </div>
+
+    <div class="action-grid">
+      <div class="action-card"><span>01</span><h3 data-tr-uz="Yashash muhitini muhofaza qilish" data-tr-ru="Охрана среды обитания" data-tr-en="Habitat protection">Yashash muhitini muhofaza qilish</h3><p data-tr-uz="Ekologik yo'laklar, uya qurish joylari va migratsiya yo'llarini parchalanishdan asrang." data-tr-ru="Защищайте экологические коридоры, места гнездования и пути миграции от фрагментации." data-tr-en="Safeguard corridors, nesting areas and migration routes from fragmentation.">Ekologik yo'laklar, uya qurish joylari va migratsiya yo'llarini parchalanishdan asrang.</p></div>
+      <div class="action-card"><span>02</span><h3 data-tr-uz="Mas'uliyatli turizm" data-tr-ru="Ответственный туризм" data-tr-en="Responsible tourism">Mas'uliyatli turizm</h3><p data-tr-uz="Yo'riqchi bilan sayohat, yo'nalishni rejalash va mahalliy mas'uliyat orqali bezovtalikni kamaytiring." data-tr-ru="Снижайте беспокойство животных благодаря экскурсиям с гидом, планированию маршрутов и участию местных жителей." data-tr-en="Reduce disturbance through guided visits, route planning and local stewardship.">Yo'riqchi bilan sayohat, yo'nalishni rejalash va mahalliy mas'uliyat orqali bezovtalikni kamaytiring.</p></div>
+      <div class="action-card"><span>03</span><h3 data-tr-uz="Suvni asrash" data-tr-ru="Сохранение водных ресурсов" data-tr-en="Water conservation">Suvni asrash</h3><p data-tr-uz="Butun oziq tarmoqlarini ta'minlaydigan botqoqliklar, buloqlar va chuchuk suv tizimlarini muhofaza qiling." data-tr-ru="Охраняйте водно-болотные угодья, родники и пресноводные системы, поддерживающие пищевые сети." data-tr-en="Protect wetlands, springs and freshwater systems that support whole food webs.">Butun oziq tarmoqlarini ta'minlaydigan botqoqliklar, buloqlar va chuchuk suv tizimlarini muhofaza qiling.</p></div>
+      <div class="action-card"><span>04</span><h3 data-tr-uz="Ifloslanishni kamaytirish" data-tr-ru="Сокращение загрязнения" data-tr-en="Pollution reduction">Ifloslanishni kamaytirish</h3><p data-tr-uz="Ekologik jihatdan sezgir hududlarda chiqindi, oqova va sanoat ta'sirini kamaytiring." data-tr-ru="Сокращайте количество отходов, стоков и промышленное воздействие в экологически уязвимых районах." data-tr-en="Lower waste, runoff and industrial damage in ecologically sensitive areas.">Ekologik jihatdan sezgir hududlarda chiqindi, oqova va sanoat ta'sirini kamaytiring.</p></div>
+      <div class="action-card"><span>05</span><h3 data-tr-uz="Ta'lim" data-tr-ru="Образование" data-tr-en="Education">Ta'lim</h3><p data-tr-uz="Maktablar, targ'ibot va ilmiy muloqot orqali jamoatchilik bilimini oshiring." data-tr-ru="Повышайте осведомлённость через школы, просветительские программы и научную коммуникацию." data-tr-en="Build public understanding through schools, outreach and science communication.">Maktablar, targ'ibot va ilmiy muloqot orqali jamoatchilik bilimini oshiring.</p></div>
+      <div class="action-card"><span>06</span><h3 data-tr-uz="Huquqiy muhofaza haqida xabardorlik" data-tr-ru="Информирование о правовой охране" data-tr-en="Legal protection awareness">Huquqiy muhofaza haqida xabardorlik</h3><p data-tr-uz="Xavf ostidagi turlarni qonuniy himoya qilish, qoidabuzarliklar haqida xabar berish va jamoatchilik tashabbuslarini qo'llab-quvvatlang." data-tr-ru="Поддерживайте соблюдение законов, сообщайте о нарушениях и участвуйте в общественных инициативах по защите видов под угрозой." data-tr-en="Support lawful enforcement, reporting and community advocacy for threatened species.">Xavf ostidagi turlarni qonuniy himoya qilish, qoidabuzarliklar haqida xabar berish va jamoatchilik tashabbuslarini qo'llab-quvvatlang.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="premium-section alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker" data-tr-uz="MENING TABIATIM / TABIAT PASPORTI" data-tr-ru="МОЯ ПРИРОДА / ПАСПОРТ ПРИРОДЫ" data-tr-en="MY NATURE / NATURE PASSPORT">MENING TABIATIM / TABIAT PASPORTI</span>
+      <h2 data-tr-uz="Shaxsiy biologik xilma-xillik profili" data-tr-ru="Личный профиль биоразнообразия" data-tr-en="Personal biodiversity profile">Shaxsiy biologik xilma-xillik profili</h2>
+      <p data-tr-uz="Foydalanuvchilar turlarni kashf etish, ekotizimlarni solishtirish va ta'lim bosqichlarini bajarish orqali o'z tabiat pasportini shakllantiradi." data-tr-ru="Пользователи создают свой паспорт природы, изучая виды, сравнивая экосистемы и выполняя задания." data-tr-en="Users build a living passport as they discover species, compare ecosystems and complete learning steps.">Foydalanuvchilar turlarni kashf etish, ekotizimlarni solishtirish va ta'lim bosqichlarini bajarish orqali o'z tabiat pasportini shakllantiradi.</p>
+    </div>
+
+    <div class="passport-shell">
+      <div class="passport-card">
+        <div class="passport-head">
+          <span data-tr-uz="Tabiat pasporti" data-tr-ru="Паспорт природы" data-tr-en="Nature Passport">Tabiat pasporti</span>
+          <strong data-tr-uz="Tadqiqotchi" data-tr-ru="Исследователь" data-tr-en="Explorer">Tadqiqotchi</strong>
+        </div>
+        <ul>
+          <li data-tr-uz="🐆 Qor qoplon — kashf etildi" data-tr-ru="🐆 Снежный барс — открыт" data-tr-en="🐆 Snow Leopard — discovered">🐆 Qor qoplon — kashf etildi</li>
+          <li data-tr-uz="🦅 Oltin burgut — kashf etildi" data-tr-ru="🦅 Беркут — открыт" data-tr-en="🦅 Golden Eagle — discovered">🦅 Oltin burgut — kashf etildi</li>
+          <li data-tr-uz="🌱 Noyob o'simlik — kashf etildi" data-tr-ru="🌱 Редкое растение — открыто" data-tr-en="🌱 Rare Plant — discovered">🌱 Noyob o'simlik — kashf etildi</li>
+          <li data-tr-uz="🐠 Mahalliy baliq — kashf etildi" data-tr-ru="🐠 Эндемичная рыба — открыта" data-tr-en="🐠 Endemic Fish — discovered">🐠 Mahalliy baliq — kashf etildi</li>
+        </ul>
+      </div>
+      <div class="passport-stats">
+        <div><span data-tr-uz="O'rganilgan turlar" data-tr-ru="Изученные виды" data-tr-en="Explored species">O'rganilgan turlar</span><strong>24</strong></div>
+        <div><span data-tr-uz="Sevimli turlar" data-tr-ru="Избранные виды" data-tr-en="Favorite species">Sevimli turlar</span><strong>6</strong></div>
+        <div><span data-tr-uz="Yutuqlar" data-tr-ru="Достижения" data-tr-en="Achievements">Yutuqlar</span><strong>12</strong></div>
+        <div><span data-tr-uz="O'qish jarayoni" data-tr-ru="Прогресс обучения" data-tr-en="Learning progress">O'qish jarayoni</span><strong>68%</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="premium-section">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker" data-tr-uz="SUN'IY INTELLEKT VA TABIAT" data-tr-ru="ИИ И ЗНАНИЯ О ПРИРОДЕ" data-tr-en="AI NATURE INTELLIGENCE">SUN'IY INTELLEKT VA TABIAT</span>
+      <h2 data-tr-uz="Faqat bazadan emas, platformadan ham so'rang" data-tr-ru="Задавайте вопросы платформе, а не только базе" data-tr-en="Ask the platform, not just the database">Faqat bazadan emas, platformadan ham so'rang</h2>
+      <p data-tr-uz="Tizim biologik xilma-xillik bo'yicha savollarga, yashash muhitiga oid izohlarga, muhofaza tamoyillari va turlarni solishtirishga manbalari ko'rsatilgan holda javob beradi." data-tr-ru="Система отвечает на вопросы о биоразнообразии, объясняет особенности среды обитания, принципы охраны и сравнение видов с указанием источников." data-tr-en="The system answers in the language of biodiversity science: species questions, habitat explanation, conservation logic and comparison guidance, backed by a transparent source-aware workflow.">Tizim biologik xilma-xillik bo'yicha savollarga, yashash muhitiga oid izohlarga, muhofaza tamoyillari va turlarni solishtirishga manbalari ko'rsatilgan holda javob beradi.</p>
+    </div>
+
+    <div class="intel-grid">
+      <article class="intel-card">
+        <span class="card-label" data-tr-uz="TURLARNI QIDIRISH" data-tr-ru="ПОИСК ВИДОВ" data-tr-en="SPECIES SEARCH">TURLARNI QIDIRISH</span>
+        <h3 data-tr-uz="Oddiy tilda qidirish" data-tr-ru="Поиск обычным языком" data-tr-en="Natural-language discovery">Oddiy tilda qidirish</h3>
+        <p data-tr-uz="Masalan: «O'zbekiston tog'larida yashaydigan yirtqichlarni ko'rsating»." data-tr-ru="Например: «Покажите хищников горных экосистем Узбекистана»." data-tr-en="Ask: “Show me predators in mountain ecosystems of Uzbekistan.”">Masalan: «O'zbekiston tog'larida yashaydigan yirtqichlarni ko'rsating».</p>
+        <a href="/assistant.html" class="btn-ghost" data-tr-uz="AI yordamchini ochish" data-tr-ru="Открыть AI-помощника" data-tr-en="Open AI assistant">AI yordamchini ochish</a>
+      </article>
+      <article class="intel-card">
+        <span class="card-label" data-tr-uz="TURLARNI SOLISHTIRISH" data-tr-ru="СРАВНЕНИЕ ВИДОВ" data-tr-en="COMPARE SPECIES">TURLARNI SOLISHTIRISH</span>
+        <h3 data-tr-uz="Ilmiy solishtirish" data-tr-ru="Научное сравнение" data-tr-en="Scientific comparison">Ilmiy solishtirish</h3>
+        <p data-tr-uz="Yashash muhiti, oziqlanishi, xavflar, populyatsiya tendensiyasi va ekologik rolini yonma-yon solishtiring." data-tr-ru="Сравнивайте среду обитания, питание, угрозы, динамику популяции и экологическую роль." data-tr-en="Compare habitat, diet, threat, population trend and ecological role side by side.">Yashash muhiti, oziqlanishi, xavflar, populyatsiya tendensiyasi va ekologik rolini yonma-yon solishtiring.</p>
+        <a href="/compare" class="btn-ghost" data-tr-uz="Solishtirishni ochish" data-tr-ru="Открыть сравнение" data-tr-en="Open compare">Solishtirishni ochish</a>
+      </article>
+      <article class="intel-card">
+        <span class="card-label" data-tr-uz="AQLLI SAVOL-JAVOB" data-tr-ru="УМНЫЕ ОТВЕТЫ" data-tr-en="SMART QA">AQLLI SAVOL-JAVOB</span>
+        <h3 data-tr-uz="Murakkab ekologik tushunchalarni izohlash" data-tr-ru="Объяснение сложных экологических понятий" data-tr-en="Explain complex ecology">Murakkab ekologik tushunchalarni izohlash</h3>
+        <p data-tr-uz="Oziq zanjirining yuqori pog'onasidagi yirtqich, migratsiya yo'lagi, yashash muhitining parchalanishi va muhofaza holati kabi tushunchalarni anglang." data-tr-ru="Разберитесь в понятиях «хищник высшего уровня», «миграционный коридор», «фрагментация среды обитания» и «статус охраны»." data-tr-en="Understand terms such as apex predator, migration corridor, habitat fragmentation and conservation status.">Oziq zanjirining yuqori pog'onasidagi yirtqich, migratsiya yo'lagi, yashash muhitining parchalanishi va muhofaza holati kabi tushunchalarni anglang.</p>
+        <a href="/species" class="btn-ghost" data-tr-uz="Turlarni ko'rish" data-tr-ru="Каталог видов" data-tr-en="Browse species">Turlarni ko'rish</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="premium-section alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker" data-tr-uz="AQLLI QR EKOTIZIMI" data-tr-ru="ЭКОСИСТЕМА SMART QR" data-tr-en="SMART QR ECOSYSTEM">AQLLI QR EKOTIZIMI</span>
+      <h2 data-tr-uz="Turni skanerlang, o'rganing va ma'lumotini tekshiring" data-tr-ru="Сканируйте QR-код, изучайте и проверяйте сведения о виде" data-tr-en="Scan, learn, and verify the species record">Turni skanerlang, o'rganing va ma'lumotini tekshiring</h2>
+      <p data-tr-uz="Har bir tur profili, yashash muhiti xaritasi, audio, video, ilmiy qaydlar va muhofaza holatini jamlagan noyob raqamli identifikatorga ega bo'lishi mumkin." data-tr-ru="У каждого вида может быть уникальный цифровой идентификатор с профилем, картой среды обитания, аудио, видео, научными заметками и статусом охраны." data-tr-en="Each species can carry a unique digital identity with profile data, habitat map, audio, video, scientific notes and conservation status.">Har bir tur profili, yashash muhiti xaritasi, audio, video, ilmiy qaydlar va muhofaza holatini jamlagan noyob raqamli identifikatorga ega bo'lishi mumkin.</p>
+    </div>
+
+    <div class="qr-shell">
+      <div class="qr-card qr-preview">
+        <div class="qr-box" aria-label="QR kod namunasi" data-tr-aria-uz="QR kod namunasi" data-tr-aria-ru="Образец QR-кода" data-tr-aria-en="QR code mockup">
+          <span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <div>
+          <span class="card-label" data-tr-uz="NOYOB QR ID" data-tr-ru="УНИКАЛЬНЫЙ QR-ID" data-tr-en="UNIQUE QR ID">NOYOB QR ID</span>
+          <h3 data-tr-uz="Qor qoplon / SL-024" data-tr-ru="Снежный барс / SL-024" data-tr-en="Snow Leopard / SL-024">Qor qoplon / SL-024</h3>
+          <p data-tr-uz="Bu tur 1 284 marta skanerlangan." data-tr-ru="Этот вид сканировали 1 284 раза." data-tr-en="This species was scanned 1,284 times.">Bu tur 1 284 marta skanerlangan.</p>
+        </div>
+      </div>
+      <div class="qr-card qr-copy">
+        <ul>
+          <li data-tr-uz="Tur profili" data-tr-ru="Профиль вида" data-tr-en="Species profile">Tur profili</li>
+          <li data-tr-uz="Audio va video" data-tr-ru="Аудио и видео" data-tr-en="Audio and video">Audio va video</li>
+          <li data-tr-uz="Ilmiy ma'lumotlar va xarita" data-tr-ru="Научные данные и карта" data-tr-en="Scientific data and map">Ilmiy ma'lumotlar va xarita</li>
+          <li data-tr-uz="Tabiat DNKsi va holati" data-tr-ru="ДНК природы и статус" data-tr-en="Nature DNA and status">Tabiat DNKsi va holati</li>
+        </ul>
+        <a href="./animals.html" class="btn-gold" data-tr-uz="Hayvonlar sahifasini ochish" data-tr-ru="Открыть страницу животных" data-tr-en="Explore profile">Explore profile</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="region-explorer" id="hududlar">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker" data-tr-uz="Hudud bo'yicha tanlang" data-tr-ru="Выберите регион" data-tr-en="Choose a region">Hudud bo'yicha tanlang</span>
+      <h2 data-tr-uz="O'zbekiston yoki Global" data-tr-ru="Узбекистан или Глобальный" data-tr-en="Uzbekistan or Global">O'zbekiston yoki Global</h2>
+      <p data-tr-uz="Hududni tanlang: yo'qolib borayotgan hayvonlar, qushlar, baliqlar va o'simliklar haqida ma'lumotlarni ko'ring." data-tr-ru="Выберите регион: смотрите информацию об исчезающих животных, птицах, рыбах и растениях." data-tr-en="Choose a region: browse information about endangered animals, birds, fish and plants.">Hududni tanlang: yo'qolib borayotgan hayvonlar, qushlar, baliqlar va o'simliklar haqida ma'lumotlarni ko'ring.</p>
+
+      <div class="region-switch" role="tablist" aria-label="Hudud tanlash" data-tr-aria-uz="Hudud tanlash" data-tr-aria-ru="Выбор региона" data-tr-aria-en="Choose region">
+        <button class="region-btn" data-region="uzbekistan" role="tab" aria-selected="false">🇺🇿 O'zbekiston</button>
+        <button class="region-btn active" data-region="global" role="tab" aria-selected="true">🌍 Global</button>
+      </div>
+    </div>
+
+    <div class="region-meta">
+      <div>
+        <h2 class="region-title">Global</h2>
+        <p class="region-subtitle" data-tr-uz="Butun dunyodagi yo'qolib borayotgan hayvonlar, qushlar, baliqlar va o'simliklar." data-tr-ru="Исчезающие животные, птицы, рыбы и растения со всего мира." data-tr-en="Endangered animals, birds, fish and plants from around the world.">Butun dunyodagi yo'qolib borayotgan hayvonlar, qushlar, baliqlar va o'simliklar.</p>
+      </div>
+      <span class="region-count">—</span>
+    </div>
+
+    <div class="region-grid" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="home-block" id="regions-sec" hidden><div class="container"><div class="section-head"><span class="kicker" data-tr-uz="O'zbekiston" data-tr-ru="Узбекистан" data-tr-en="Uzbekistan">O'zbekiston</span><h2 data-tr-uz="Viloyatlar bo'yicha turlar" data-tr-ru="Виды по регионам" data-tr-en="Species by region">Viloyatlar bo'yicha turlar</h2></div><div class="pill-row" id="homeRegions"></div><p class="sp-loc" data-tr-uz="Faqat viloyati kiritilgan turlar hisoblanadi." data-tr-ru="Учитываются только виды с указанным регионом." data-tr-en="Only species with an assigned region are counted.">Faqat viloyati kiritilgan turlar hisoblanadi.</p></div></section>
+<section class="home-block" id="featured-sec"><div class="container"><div class="section-head"><span class="kicker" data-tr-uz="Tanlangan turlar" data-tr-ru="Избранные виды" data-tr-en="Featured species">Tanlangan turlar</span><h2 data-tr-uz="Xavf ostidagi turlar" data-tr-ru="Виды под угрозой" data-tr-en="Endangered species">Xavf ostidagi turlar</h2></div><div class="sp-grid" id="homeFeatured"></div><p style="margin-top:26px"><a class="btn-ghost" href="/species" data-tr-uz="Barchasini ko'rish" data-tr-ru="Смотреть все" data-tr-en="View all">Barchasini ko'rish</a></p></div></section>
+<section class="home-block alt" id="rb-sec"><div class="container"><div class="section-head"><span class="kicker" data-tr-uz="Qizil Kitob" data-tr-ru="Красная книга" data-tr-en="Red Book">Qizil Kitob</span><h2 data-tr-uz="Qizil Kitob toifalari" data-tr-ru="Категории Красной книги" data-tr-en="Red Book categories">Qizil Kitob toifalari</h2></div><p class="note-box" data-tr-uz="Qizil Kitob holati (0–4) va IUCN kategoriyasi alohida tizimlar. Sonlar bazadagi turlardan hisoblanadi." data-tr-ru="Статус Красной книги (0–4) и категория МСОП — разные системы. Числа считаются по видам в базе." data-tr-en="Red Book status (0–4) and the IUCN category are separate systems. Counts come from species in the database.">Qizil Kitob holati (0–4) va IUCN kategoriyasi alohida tizimlar. Sonlar bazadagi turlardan hisoblanadi.</p><div class="rb-grid" id="homeRb"></div></div></section>
+<section class="section" id="xarita">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker" data-tr-uz="Dunyo bo'ylab" data-tr-ru="По всему миру" data-tr-en="Across the world">Dunyo bo'ylab</span>
+      <h2 data-tr-uz="Turlar xaritada" data-tr-ru="Виды на карте" data-tr-en="Species on the map">Turlar xaritada</h2>
+      <p data-tr-uz="Har bir nuqta — bitta noyob tur qayerda yashashini bildiradi. Bosib, batafsil ma'lumot bilan tanishing." data-tr-ru="Каждая точка — место обитания одного редкого вида. Нажмите, чтобы узнать подробнее." data-tr-en="Each point marks where one rare species lives. Click to learn more.">Har bir nuqta — bitta noyob tur qayerda yashashini bildiradi. Bosib, batafsil ma'lumot bilan tanishing.</p>
+    </div>
+    <div id="speciesMap" class="species-map"></div>
+    <p style="margin-top:16px"><a class="btn-ghost" href="/map" data-tr-uz="To'liq xaritani ochish" data-tr-ru="Открыть полную карту" data-tr-en="Open the full map">To'liq xaritani ochish</a></p>
+  </div>
+</section>
+
+<section class="section" id="bolimlar">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker" data-tr-uz="To'rt olam, bitta ekotizim" data-tr-ru="Четыре мира, одна экосистема" data-tr-en="Four worlds, one ecosystem">To'rt olam, bitta ekotizim</span>
+      <h2 data-tr-uz="O'zingizni qiziqtirgan bo'limni tanlang" data-tr-ru="Выберите интересующий раздел" data-tr-en="Choose the section that interests you">O'zingizni qiziqtirgan bo'limni tanlang</h2>
+      <p data-tr-uz="Har bir bo'limda haqiqiy tur ma'lumotlari, populyatsiya soni va muhofaza holati bilan tanishasiz." data-tr-ru="В каждом разделе вы найдёте реальные данные о видах, их численности и статусе охраны." data-tr-en="In each section you'll find real data on species, population numbers and conservation status.">Har bir bo'limda haqiqiy tur ma'lumotlari, populyatsiya soni va muhofaza holati bilan tanishasiz.</p>
+    </div>
+
+    <div class="specimen-grid">
+      <div class="tilt-wrap reveal">
+        <a href="nature.html" class="specimen-card" style="text-decoration:none;">
+          <div class="specimen-media">
+            <img src="./img/osimlik.jpg" alt="Kamyob o'simliklar">
+            <div class="specimen-glare"></div>
+          </div>
+          <div class="specimen-body">
+            <span class="latin">Flora rara</span>
+            <h3 data-tr-uz="O'simliklar" data-tr-ru="Растения" data-tr-en="Plants">O'simliklar</h3>
+            <p data-tr-uz="Rafflesiya, arvoh orkideyasi va boshqa yer yuzidagi eng g'aroyib gullar." data-tr-ru="Раффлезия, призрачная орхидея и другие удивительные цветы планеты." data-tr-en="Rafflesia, the Ghost Orchid and other of the world's most astonishing flowers.">Rafflesiya, arvoh orkideyasi va boshqa yer yuzidagi eng g'aroyib gullar.</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="tilt-wrap reveal">
+        <a href="animals.html" class="specimen-card" style="text-decoration:none;">
+          <div class="specimen-media">
+            <img src="./img/lion.jpg" alt="Kamyob hayvonlar">
+            <div class="specimen-glare"></div>
+          </div>
+          <div class="specimen-body">
+            <span class="latin">Fauna terrestris</span>
+            <h3 data-tr-uz="Hayvonlar" data-tr-ru="Животные" data-tr-en="Animals">Hayvonlar</h3>
+            <p data-tr-uz="Qor qoplon, amur yo'lbarsi va yo'qolib borayotgan quruqlik yirtqichlari." data-tr-ru="Снежный барс, амурский тигр и другие исчезающие хищники суши." data-tr-en="Snow leopards, Amur tigers and other endangered land predators.">Qor qoplon, amur yo'lbarsi va yo'qolib borayotgan quruqlik yirtqichlari.</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="tilt-wrap reveal">
+        <a href="underwater.html" class="specimen-card" style="text-decoration:none;">
+          <div class="specimen-media">
+            <img src="./img/dolphin.jpg" alt="Suv osti hayvonlari">
+            <div class="specimen-glare"></div>
+          </div>
+          <div class="specimen-body">
+            <span class="latin">Fauna marina</span>
+            <h3 data-tr-uz="Suv osti jonzotlari" data-tr-ru="Обитатели водного мира" data-tr-en="Underwater creatures">Suv osti jonzotlari</h3>
+            <p data-tr-uz="Vakita, katta oq akula va okeanning kamdan-kam ko'rinadigan sokinlari." data-tr-ru="Вакита, большая белая акула и другие редко встречающиеся обитатели океана." data-tr-en="The vaquita, great white shark and other rarely seen inhabitants of the ocean.">Vakita, katta oq akula va okeanning kamdan-kam ko'rinadigan sokinlari.</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="tilt-wrap reveal">
+        <a href="birds.html" class="specimen-card" style="text-decoration:none;">
+          <div class="specimen-media">
+            <img src="./img/eagle.jpg" alt="Kamyob qushlar">
+            <div class="specimen-glare"></div>
+          </div>
+          <div class="specimen-body">
+            <span class="latin">Aves rarae</span>
+            <h3 data-tr-uz="Qushlar" data-tr-ru="Птицы" data-tr-en="Birds">Qushlar</h3>
+            <p data-tr-uz="Kaliforniya kondori, filippin burguti va osmonning nodir egalari." data-tr-ru="Калифорнийский кондор, филиппинский орёл и другие редкие хозяева неба." data-tr-en="The California condor, Philippine eagle and other rare rulers of the sky.">Kaliforniya kondori, filippin burguti va osmonning nodir egalari.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="maqsad">
+  <div class="container split">
+    <div class="split-media">
+      <img src="./img/nature-1.jpg" alt="Tabiat manzarasi">
+      <div class="tag">
+        <strong data-stat="species">—</strong>
+        <span data-tr-uz="ta tur bazada — ular bilan tanishing" data-tr-ru="видов в базе — познакомьтесь с ними" data-tr-en="species in the database — discover them">ta tur bazada — ular bilan tanishing</span>
+      </div>
+    </div>
+
+    <div class="split-body">
+      <span class="kicker" data-tr-uz="Bizning maqsadimiz" data-tr-ru="Наша цель" data-tr-en="Our mission">Bizning maqsadimiz</span>
+      <h2 data-tr-uz="Ma'lumot orqali tabiatni asrash" data-tr-ru="Защита природы через знания" data-tr-en="Protecting nature through knowledge">Ma'lumot orqali tabiatni asrash</h2>
+      <p data-tr-uz="&quot;Kamyob Tabiat&quot; — dunyodagi eng noyob o'simliklar, hayvonlar, qushlar va suv osti jonzotlari haqida ishonchli va tekshirilgan ma'lumotlar beruvchi manba. Har bir tur ortida haqiqiy son, hudud va xavf bor." data-tr-ru="«Kamyob Tabiat» — надёжный и проверенный источник информации о самых редких растениях, животных, птицах и обитателях водного мира планеты. За каждым видом стоят реальные цифры, регион и угроза." data-tr-en="&quot;Kamyob Tabiat&quot; is a reliable, fact-checked source of information about the world's rarest plants, animals, birds and underwater creatures. Behind every species are real numbers, a region, and a risk.">
+        "Kamyob Tabiat" — dunyodagi eng noyob o'simliklar, hayvonlar, qushlar
+        va suv osti jonzotlari haqida ishonchli va tekshirilgan ma'lumotlar
+        beruvchi manba. Har bir tur ortida haqiqiy son, hudud va xavf bor.
+      </p>
+      <p data-tr-uz="Bizning vazifamiz — yo'qolib borayotgan turlar haqida bilimni oshirish va odamlarni ularni asrash yo'lida bir qadam yaqinlashtirish." data-tr-ru="Наша миссия — повышать осведомлённость об исчезающих видах и приближать людей на шаг ближе к их защите." data-tr-en="Our mission is to raise awareness about endangered species and bring people one step closer to protecting them.">
+        Bizning vazifamiz — yo'qolib borayotgan turlar haqida bilimni
+        oshirish va odamlarni ularni asrash yo'lida bir qadam yaqinlashtirish.
+      </p>
+
+      <div class="pillars">
+        <div class="pillar">
+          <div class="glyph">🌿</div>
+          <p data-tr-uz="O'simliklar tabiat muvozanatini saqlaydi" data-tr-ru="Растения поддерживают баланс природы" data-tr-en="Plants maintain nature's balance">O'simliklar tabiat muvozanatini saqlaydi</p>
+        </div>
+        <div class="pillar">
+          <div class="glyph">🦁</div>
+          <p data-tr-uz="Har bir hayvon ekotizimning ajralmas qismi" data-tr-ru="Каждое животное — неотъемлемая часть экосистемы" data-tr-en="Every animal is an integral part of the ecosystem">Har bir hayvon ekotizimning ajralmas qismi</p>
+        </div>
+        <div class="pillar">
+          <div class="glyph">🌊</div>
+          <p data-tr-uz="Okean jonzotlari Yer hayotining manbai" data-tr-ru="Обитатели океана — источник жизни на Земле" data-tr-en="Ocean creatures are a source of life on Earth">Okean jonzotlari Yer hayotining manbai</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="home-block" id="areas-sec"><div class="container"><div class="section-head"><span class="kicker" data-tr-uz="Muhofaza" data-tr-ru="Охрана" data-tr-en="Protection">Muhofaza</span><h2 data-tr-uz="Muhofaza etiladigan hududlar" data-tr-ru="Охраняемые территории" data-tr-en="Protected areas">Muhofaza etiladigan hududlar</h2></div><div class="area-grid" id="homeAreas"></div><p style="margin-top:26px"><a class="btn-ghost" href="/protected-areas" data-tr-uz="Barchasini ko'rish" data-tr-ru="Смотреть все" data-tr-en="View all">Barchasini ko'rish</a></p></div></section>
+<section class="home-block alt" id="articles-sec"><div class="container"><div class="section-head"><span class="kicker" data-tr-uz="Yangiliklar" data-tr-ru="Новости" data-tr-en="News">Yangiliklar</span><h2 data-tr-uz="Oxirgi maqolalar" data-tr-ru="Последние статьи" data-tr-en="Latest articles">Oxirgi maqolalar</h2></div><div class="art-grid" id="homeArticles"></div><p style="margin-top:26px"><a class="btn-ghost" href="/articles" data-tr-uz="Barchasini ko'rish" data-tr-ru="Смотреть все" data-tr-en="View all">Barchasini ko'rish</a></p></div></section>
+<section class="home-block" id="projects-sec"><div class="container"><div class="section-head"><span class="kicker" data-tr-uz="Harakat" data-tr-ru="Действие" data-tr-en="Action">Harakat</span><h2 data-tr-uz="Muhofaza loyihalari" data-tr-ru="Природоохранные проекты" data-tr-en="Conservation projects">Muhofaza loyihalari</h2></div><div class="art-grid" id="homeProjects"></div><p style="margin-top:26px"><a class="btn-ghost" href="/articles?category=conservation" data-tr-uz="Barchasini ko'rish" data-tr-ru="Смотреть все" data-tr-en="View all">Barchasini ko'rish</a></p></div></section>
+<section class="home-block alt" id="edu-sec"><div class="container"><div class="cta-band"><div><span class="kicker" data-tr-uz="Ta'lim" data-tr-ru="Образование" data-tr-en="Education">Ta'lim</span><h2 data-tr-uz="Ekologik viktorina va biodiversity faktlari" data-tr-ru="Экологическая викторина и факты о биоразнообразии" data-tr-en="Ecology quiz and biodiversity facts">Ekologik viktorina va biodiversity faktlari</h2><p data-tr-uz="Savollar bazadagi haqiqiy ma'lumotlardan tuziladi, har bir javobga tushuntirish beriladi." data-tr-ru="Вопросы составляются из реальных данных базы, к каждому ответу есть пояснение." data-tr-en="Questions are built from real database records, with an explanation for each answer.">Savollar bazadagi haqiqiy ma'lumotlardan tuziladi, har bir javobga tushuntirish beriladi.</p></div><div class="actions"><a href="/education" class="btn-gold" data-tr-uz="Viktorinani boshlash" data-tr-ru="Начать викторину" data-tr-en="Start the quiz">Viktorinani boshlash</a><a href="/statistics" class="btn-ghost" data-tr-uz="Statistika" data-tr-ru="Статистика" data-tr-en="Statistics">Statistika</a></div></div></div></section>
+<section class="stats-strip" id="liveStats" aria-label="Statistika">
+  <div class="container stats-row" style="flex-wrap:wrap">
+    <div class="stat"><div class="num" data-stat="species">—</div><div class="lbl" data-tr-uz="Bazadagi jami turlar" data-tr-ru="Всего видов в базе" data-tr-en="Total species in the database">Bazadagi jami turlar</div></div>
+    <div class="stat"><div class="num" data-stat="uzbekistan_species">—</div><div class="lbl" data-tr-uz="O'zbekiston turlari" data-tr-ru="Виды Узбекистана" data-tr-en="Uzbekistan species">O'zbekiston turlari</div></div>
+    <div class="stat"><div class="num" data-stat="animals">—</div><div class="lbl" data-tr-uz="Hayvonlar" data-tr-ru="Животные" data-tr-en="Animals">Hayvonlar</div></div>
+    <div class="stat"><div class="num" data-stat="birds">—</div><div class="lbl" data-tr-uz="Qushlar" data-tr-ru="Птицы" data-tr-en="Birds">Qushlar</div></div>
+    <div class="stat"><div class="num" data-stat="plants">—</div><div class="lbl" data-tr-uz="O'simliklar" data-tr-ru="Растения" data-tr-en="Plants">O'simliklar</div></div>
+    <div class="stat"><div class="num" data-stat="fish">—</div><div class="lbl" data-tr-uz="Baliqlar" data-tr-ru="Рыбы" data-tr-en="Fish">Baliqlar</div></div>
+    <div class="stat"><div class="num" data-stat="underwater">—</div><div class="lbl" data-tr-uz="Suv osti turlari" data-tr-ru="Подводные виды" data-tr-en="Underwater species">Suv osti turlari</div></div>
+    <div class="stat"><div class="num" data-stat="pa">—</div><div class="lbl" data-tr-uz="Muhofaza hududlari" data-tr-ru="Охраняемые территории" data-tr-en="Protected areas">Muhofaza hududlari</div></div>
+    <div class="stat"><div class="num" data-stat="rb">—</div><div class="lbl" data-tr-uz="Qizil Kitob turlari" data-tr-ru="Виды Красной книги" data-tr-en="Red Book species">Qizil Kitob turlari</div></div>
+  </div>
+  <p class="container" style="text-align:center;font-size:12.5px;color:var(--muted);margin-top:14px" data-tr-uz="Raqamlar PostgreSQL bazasidan real vaqtda hisoblanadi." data-tr-ru="Цифры считаются из базы PostgreSQL в реальном времени." data-tr-en="Figures are computed from the PostgreSQL database in real time.">Raqamlar PostgreSQL bazasidan real vaqtda hisoblanadi.</p>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2 data-tr-uz="Tabiatni asrashda o'z hissangizni qo'shing" data-tr-ru="Внесите свой вклад в защиту природы" data-tr-en="Add your contribution to protecting nature">Tabiatni asrashda o'z hissangizni qo'shing</h2>
+        <p data-tr-uz="Savol yoki taklifingiz bo'lsa, biz bilan bog'lanishdan tortinmang — har bir xabar biz uchun muhim." data-tr-ru="Если у вас есть вопрос или предложение, не стесняйтесь связаться с нами — каждое сообщение важно для нас." data-tr-en="If you have a question or suggestion, don't hesitate to reach out — every message matters to us.">Savol yoki taklifingiz bo'lsa, biz bilan bog'lanishdan tortinmang — har bir xabar biz uchun muhim.</p>
+      </div>
+      <div class="actions">
+        <a href="contact.html" class="btn-gold" data-tr-uz="Bog'lanish" data-tr-ru="Связаться" data-tr-en="Contact">Bog'lanish</a>
+        <a href="/api/donate/click?amount=10000" class="btn-ghost" data-donate-btn hidden data-tr-uz="Xayriya qiling" data-tr-ru="Пожертвовать" data-tr-en="Donate">Xayriya qiling</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="home.html" class="brand">
+        <img src="./img/logo.png" alt="">
+        <span class="brand-word">Kamyob <b>Tabiat</b></span>
+      </a>
+      <p data-tr-uz="Dunyodagi eng kamyob o'simliklar, hayvonlar, qushlar va suv osti jonzotlari haqida ma'lumotlar manbai." data-tr-ru="Источник информации о самых редких растениях, животных, птицах и обитателях водного мира планеты." data-tr-en="A source of information about the world's rarest plants, animals, birds and underwater creatures.">Dunyodagi eng kamyob o'simliklar, hayvonlar, qushlar va suv osti jonzotlari haqida ma'lumotlar manbai.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-tr-uz="Bo'limlar" data-tr-ru="Разделы" data-tr-en="Sections">Bo'limlar</h4>
+      <a href="home.html" data-tr-uz="Bosh sahifa" data-tr-ru="Главная" data-tr-en="Home">Bosh sahifa</a>
+      <a href="nature.html" data-tr-uz="O'simliklar" data-tr-ru="Растения" data-tr-en="Plants">O'simliklar</a>
+      <a href="animals.html" data-tr-uz="Hayvonlar" data-tr-ru="Животные" data-tr-en="Animals">Hayvonlar</a>
+      <a href="underwater.html" data-tr-uz="Suv osti" data-tr-ru="Подводный мир" data-tr-en="Underwater">Suv osti</a>
+      <a href="birds.html" data-tr-uz="Qushlar" data-tr-ru="Птицы" data-tr-en="Birds">Qushlar</a>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-tr-uz="Sayt" data-tr-ru="Сайт" data-tr-en="Site">Sayt</h4>
+      <a href="contact.html" data-tr-uz="Bog'lanish" data-tr-ru="Связаться" data-tr-en="Contact">Bog'lanish</a>
+      <a href="index.html" data-tr-uz="Kirish sahifasi" data-tr-ru="Страница входа" data-tr-en="Login page">Kirish sahifasi</a>
+      <a href="admin.html" id="adminLink" hidden data-tr-uz="Boshqaruv paneli" data-tr-ru="Панель управления" data-tr-en="Admin panel">Boshqaruv paneli</a>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-tr-uz="Aloqa" data-tr-ru="Контакты" data-tr-en="Contacts">Aloqa</h4>
+      <p>info@kamyobtabiat.uz</p>
+      <p>+998 93 234 23 73</p>
+      <p data-tr-uz="Toshkent, O'zbekiston" data-tr-ru="Ташкент, Узбекистан" data-tr-en="Tashkent, Uzbekistan">Toshkent, O'zbekiston</p>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <span data-tr-uz="© 2026 Kamyob Tabiat. Barcha huquqlar himoyalangan." data-tr-ru="© 2026 Kamyob Tabiat. Все права защищены." data-tr-en="© 2026 Kamyob Tabiat. All rights reserved.">© 2026 Kamyob Tabiat. Barcha huquqlar himoyalangan.</span>
+    <span data-tr-uz="Tabiat bilan uyg'unlikda yaratilgan" data-tr-ru="Создано в гармонии с природой" data-tr-en="Created in harmony with nature">Tabiat bilan uyg'unlikda yaratilgan</span>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="/js/csrf.js"></script>
+<script src="./js/site.js"></script>
+<script src="/js/platform.js"></script>
+<script src="/js/media.js"></script>
+<script src="./js/map.js"></script>
+</body>
+</html>

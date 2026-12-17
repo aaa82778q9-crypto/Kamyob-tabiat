@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{{HEAD}}
+<link rel="icon" href="/img/logo.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0b120c">
+<link rel="apple-touch-icon" href="/img/logo.png">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/platform.css">
+
+
+</head>
+<body {{BODY_ATTRS}}>
+{{HEADER}}
+<main id="main" tabindex="-1">
+<div class="container p-main"><div class="container p-head"><span class="kicker" data-tr-uz="Muhofaza" data-tr-ru="Охрана" data-tr-en="Protection">Muhofaza</span><h1 data-tr-uz="Muhofaza etiladigan hududlar" data-tr-ru="Охраняемые территории" data-tr-en="Protected areas">Muhofaza etiladigan hududlar</h1><p data-tr-uz="Qo'riqxonalar, milliy bog'lar va biosfera rezervatlari." data-tr-ru="Заповедники, национальные парки и биосферные резерваты." data-tr-en="Reserves, national parks and biosphere reserves.">Qo'riqxonalar, milliy bog'lar va biosfera rezervatlari.</p></div><form class="filters" id="areaFilters"></form><div class="area-grid" id="areaGrid"></div><div class="pager" id="areaPager"></div></div>
+</main>
+{{FOOTER}}
+
+<script src="/js/csrf.js"></script>
+<script src="/js/site.js"></script>
+<script src="/js/platform.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+.env
+node_modules/
+*.log
+.DS_Store
+data/users.json
+data/donations.json
+data/content.json
+data/imgcache/
+*.db
+*.zaxira*
+.env.*
+check-db.js
+check-tables.js
+data/sessions.json
+__pycache__/
+*.pyc

@@ -1,0 +1,3408 @@
+[
+ {
+  "id": 1,
+  "location": {
+   "lat": -0.5,
+   "lng": 101.3
+  },
+  "category": "plants",
+  "image": "flovers.jpg",
+  "video": "https://youtu.be/0cGRujABwuQ?si=51-QL_CpE44Zopnc",
+  "aliases": "rafflesiya, rafflesia, раффлезия, murda guli, corpse flower, трупный цветок",
+  "name": {
+   "uz": "Rafflesiya",
+   "ru": "Раффлезия",
+   "en": "Rafflesia"
+  },
+  "status": {
+   "uz": "Yo'qolib ketish xavfi ostida",
+   "ru": "Под угрозой исчезновения",
+   "en": "Threatened with extinction"
+  },
+  "description": {
+   "uz": "Rafflesiya, \"Murda guli\" (Corpse Flower) — yo'qolib ketish xavfi ostidagi noyob o'simlik. Asosan Indoneziya (Sumatra va Borneo orollari), shuningdek Janubi-Sharqiy Osiyoning ayrim tropik o'rmonlarida uchraydi. Dunyodagi eng katta yakka gul hisoblanadi. Guli diametri 1 metrgacha, vazni esa 10-11 kg gacha yetishi mumkin. Ildizi, poyasi va bargi deyarli bo'lmaydi, boshqa o'simlik tanasida parazit bo'lib yashaydi. Chirigan go'shtga o'xshash hid chiqaradi — bu hid changlatuvchi pashshalarni jalb qiladi. Guli atigi 5-7 kun ochilib turadi.",
+   "ru": "Раффлезия, «Трупный цветок» — редкое растение, находящееся под угрозой исчезновения. В основном встречается в Индонезии (острова Суматра и Калимантан), а также в некоторых тропических лесах Юго-Восточной Азии. Считается самым большим одиночным цветком в мире — диаметр до 1 метра, вес 10-11 кг. У растения почти нет корней, стебля и листьев — оно паразитирует на других растениях. Издаёт запах гниющего мяса, привлекающий мух-опылителей. Цветок раскрыт всего 5-7 дней.",
+   "en": "Rafflesia, the \"Corpse Flower\", is a rare plant threatened with extinction. It mainly grows in Indonesia (Sumatra and Borneo), as well as some tropical forests of Southeast Asia. It is considered the largest single flower in the world, reaching up to 1 meter in diameter and 10-11 kg in weight. It has almost no roots, stem, or leaves, living as a parasite on other plants. It emits a smell of rotting meat to attract pollinating flies. The flower stays open for only 5-7 days."
+  }
+ },
+ {
+  "id": 2,
+  "location": {
+   "lat": 26,
+   "lng": -81.4
+  },
+  "category": "plants",
+  "image": "img3.jpg",
+  "video": "https://www.youtube.com/watch?v=ZhlL4BPm3Rk",
+  "aliases": "arvoh orkideyasi, ghost orchid, призрачная орхидея, dendrophylax",
+  "name": {
+   "uz": "Arvoh orkideyasi",
+   "ru": "Призрачная орхидея",
+   "en": "Ghost Orchid"
+  },
+  "status": {
+   "uz": "Yo'qolib borayotgan",
+   "ru": "Исчезающий вид",
+   "en": "Endangered"
+  },
+  "description": {
+   "uz": "Arvoh orkideyasi (Dendrophylax lindenii) — dunyodagi eng noyob va yo'qolib borayotgan orkide turlaridan biri. AQShning Florida shtati, Kuba va Bagama orollaridagi nam va botqoqli o'rmonlarda o'sadi. Deyarli barglari bo'lmaydi, daraxt tanasiga yopishib o'sadi va oziqa moddalarini ildizlari orqali oladi. Oq-tus rangli, nafis gullari tufayli unga \"Arvoh orkideyasi\" nomi berilgan. Ko'plab mamlakatlarda qonun bilan muhofaza qilinadi.",
+   "ru": "Призрачная орхидея (Dendrophylax lindenii) — один из самых редких и исчезающих видов орхидей в мире. Растёт во влажных болотистых лесах Флориды (США), Кубы и Багамских островов. У растения почти нет листьев — оно прикрепляется к стволу дерева и получает питательные вещества через корни. Благодаря нежным белым цветкам получила название «Призрачная орхидея». Во многих странах охраняется законом.",
+   "en": "The Ghost Orchid (Dendrophylax lindenii) is one of the rarest and most endangered orchid species in the world. It grows in the humid, swampy forests of Florida (USA), Cuba, and the Bahamas. The plant has almost no leaves — it clings to tree trunks and absorbs nutrients through its roots. Its delicate white flowers give it the name \"Ghost Orchid.\" It is protected by law in many countries."
+  }
+ },
+ {
+  "id": 3,
+  "location": {
+   "lat": -0.9,
+   "lng": 101.4
+  },
+  "category": "plants",
+  "image": "flover.jpg",
+  "video": "https://www.youtube.com/watch?v=xPnpXmQagR0",
+  "aliases": "titan arum, титан арум, ulkan gul",
+  "name": {
+   "uz": "Titan Arum",
+   "ru": "Титан арум",
+   "en": "Titan Arum"
+  },
+  "status": {
+   "uz": "Yo'qolib ketish arafasida (Qizil kitobda)",
+   "ru": "На грани исчезновения (в Красной книге)",
+   "en": "On the verge of extinction (Red List)"
+  },
+  "description": {
+   "uz": "Bu o'simlik dunyodagi eng yirik shoxlanmagan to'pgulga ega — bo'yi 3 metrgacha, og'irligi 100 kilogrammgacha yetishi mumkin. Gul ochilganda chiriyotgan go'sht yoki baliq hidini eslatuvchi o'tkir hid taratadi. Nihoyatda kam gullaydi (har 7-10 yilda bir marta), gullash jarayoni 24-48 soat davom etadi. Vatani — Indoneziyaning Sumatra oroli. O'rmonlarning kesilishi oqibatida yo'qolib ketish arafasida va Xalqaro Qizil kitobga kiritilgan.",
+   "ru": "Это растение обладает крупнейшим неразветвлённым соцветием в мире — высотой до 3 метров и весом до 100 кг. При раскрытии цветок источает резкий запах гниющего мяса или рыбы. Цветёт очень редко (раз в 7-10 лет), а само цветение длится всего 24-48 часов. Родина — остров Суматра в Индонезии. Из-за вырубки лесов находится на грани исчезновения и внесено в Международную Красную книгу.",
+   "en": "This plant has the largest unbranched inflorescence in the world — up to 3 meters tall and weighing up to 100 kg. When it blooms, it emits a pungent smell of rotting meat or fish. It flowers very rarely (once every 7-10 years), and blooming lasts only 24-48 hours. Native to Sumatra, Indonesia. Due to deforestation, it is on the verge of extinction and listed in the International Red Book."
+  }
+ },
+ {
+  "id": 4,
+  "location": {
+   "lat": 14.6,
+   "lng": 121
+  },
+  "category": "plants",
+  "image": "fruit.jpg",
+  "video": "https://www.youtube.com/watch?v=m923Tg4luxg",
+  "aliases": "jade vine, нефритовая лиана, nefrit liana",
+  "name": {
+   "uz": "Jade Vine",
+   "ru": "Нефритовая лиана",
+   "en": "Jade Vine"
+  },
+  "status": {
+   "uz": "Yo'qolib ketish arafasida",
+   "ru": "На грани исчезновения",
+   "en": "On the verge of extinction"
+  },
+  "description": {
+   "uz": "Gullari juda kam uchraydigan och yashil-ko'k (firuza) rangga ega, xuddi mumdan yasalgan to'tiqush tumshug'ini eslatadi. Ulkan liana bo'lib, bo'yi 18-20 metrgacha cho'ziladi. Tunda yorqin firuza rangida jilolanib, shirin sharbat ajratadi — bu sharbat ko'rshapalaklarni jalb qiladi. Vatani — Filippin orollari. Tropik o'rmonlarning kesilishi sababli yovvoyi tabiatda yo'qolib ketish arafasida.",
+   "ru": "Цветы этого растения имеют редчайший бирюзовый оттенок, напоминающий восковой клюв попугая. Это гигантская лиана длиной до 18-20 метров. Ночью цветы светятся бирюзовым и выделяют сладкий нектар, привлекающий летучих мышей-опылителей. Родина — Филиппинские острова. Из-за вырубки лесов вид находится на грани исчезновения в дикой природе.",
+   "en": "The flowers of this plant have a rare turquoise color resembling a waxy parrot's beak. It is a giant vine reaching 18-20 meters in length. At night the flowers glow turquoise and release sweet nectar that attracts pollinating bats. Native to the Philippine Islands. Due to deforestation, the species is on the verge of extinction in the wild."
+  }
+ },
+ {
+  "id": 5,
+  "location": {
+   "lat": 38.5,
+   "lng": 75
+  },
+  "category": "animals",
+  "image": "qor-qoplon.jpg",
+  "video": "https://www.youtube.com/watch?v=y0gD-wDs04c",
+  "aliases": "qor qoplon, snow leopard, снежный барс, ирбис, qor barsi",
+  "name": {
+   "uz": "Qor qoplon",
+   "ru": "Снежный барс",
+   "en": "Snow Leopard"
+  },
+  "status": {
+   "uz": "Zaif (vulnerable)",
+   "ru": "Уязвимый вид",
+   "en": "Vulnerable"
+  },
+  "description": {
+   "uz": "Qor qoplon (Panthera uncia) — mushuksimonlar oilasiga mansub yirik yirtqich hayvon, Markaziy va Janubiy Osiyoning baland tog'li hududlarida yashaydi. Uzunligi 75-150 sm, vazni 22-55 kg. Terisi och kulrang, qora dog'lar bilan qoplangan. Asosan tog' echkilari, arxarlar bilan oziqlanadi, bir sakrashda 15 metrgacha masofani bosib o'tadi. Dunyoda taxminan 4000-6500 ta qor qoplon qolgan.",
+   "ru": "Снежный барс (Panthera uncia) — крупный хищник из семейства кошачьих, обитающий в высокогорных районах Центральной и Южной Азии. Длина тела 75-150 см, вес 22-55 кг. Шерсть светло-серая с чёрными пятнами. Питается горными козлами, архарами, способен прыгать на расстояние до 15 метров. В мире осталось около 4000-6500 особей.",
+   "en": "The Snow Leopard (Panthera uncia) is a large feline predator living in the high mountain regions of Central and South Asia. Body length 75-150 cm, weight 22-55 kg. Its light-gray coat has black spots. It preys on mountain goats and argali sheep, and can leap up to 15 meters. About 4,000-6,500 individuals remain in the wild."
+  }
+ },
+ {
+  "id": 6,
+  "location": {
+   "lat": 45,
+   "lng": 136
+  },
+  "category": "animals",
+  "image": "tiger.jpg",
+  "video": "https://www.youtube.com/watch?v=MQyH2HtGUgI",
+  "aliases": "amur yolbarsi, amur tiger, амурский тигр, сибирский тигр, siberian tiger",
+  "name": {
+   "uz": "Amur yo'lbarsi",
+   "ru": "Амурский тигр",
+   "en": "Amur Tiger"
+  },
+  "status": {
+   "uz": "Xavf ostida (endangered)",
+   "ru": "Под угрозой исчезновения",
+   "en": "Endangered"
+  },
+  "description": {
+   "uz": "Amur yo'lbarsi (Panthera tigris altaica), Sibir yo'lbarsi nomi bilan ham mashhur — yo'lbarslarning eng yirik kenja turi. Rossiyaning Uzoq Sharqida, Xitoy va Shimoliy Koreya chegaradosh hududlarida yashaydi. Bug'u, yovvoyi cho'chqa bilan oziqlanadi. Tabiatda taxminan 500-600 ta Amur yo'lbarsi qolgan.",
+   "ru": "Амурский тигр (Panthera tigris altaica), также известный как сибирский тигр, — крупнейший подвид тигра. Обитает на Дальнем Востоке России, в приграничных районах Китая и Северной Кореи. Питается оленями, дикими кабанами. В дикой природе осталось около 500-600 особей.",
+   "en": "The Amur Tiger (Panthera tigris altaica), also known as the Siberian tiger, is the largest tiger subspecies. It lives in Russia's Far East and border areas of China and North Korea. It preys on deer and wild boar. About 500-600 individuals remain in the wild."
+  }
+ },
+ {
+  "id": 7,
+  "location": {
+   "lat": -2,
+   "lng": 35
+  },
+  "category": "animals",
+  "image": "karkidon.jpeg",
+  "video": "https://www.youtube.com/watch?v=-S9qDz55arM",
+  "aliases": "qora karkidon, black rhino, чёрный носорог",
+  "name": {
+   "uz": "Qora karkidon",
+   "ru": "Чёрный носорог",
+   "en": "Black Rhino"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Qora karkidon (Diceros bicornis) — Afrikaning sharqiy va janubiy hududlarida yashovchi yirik sut emizuvchi hayvon. Vazni 800-1400 kg, boshida ikkita shox mavjud. XX asr boshida soni yuz minglab bo'lgan, hozirda atigi 5000-6000 ta qolgan.",
+   "ru": "Чёрный носорог (Diceros bicornis) — крупное млекопитающее, обитающее в восточных и южных регионах Африки. Вес 800-1400 кг, на морде два рога. В начале XX века их было сотни тысяч, сейчас осталось всего 5000-6000 особей.",
+   "en": "The Black Rhinoceros (Diceros bicornis) is a large mammal living in eastern and southern Africa. It weighs 800-1400 kg and has two horns. In the early 20th century there were hundreds of thousands; now only 5,000-6,000 remain."
+  }
+ },
+ {
+  "id": 8,
+  "location": {
+   "lat": 30.7,
+   "lng": 103
+  },
+  "category": "animals",
+  "image": "panda.jpg",
+  "video": "https://www.youtube.com/watch?v=GPY1T7XGEvY",
+  "aliases": "panda, giant panda, большая панда, бамбуковый медведь",
+  "name": {
+   "uz": "Katta panda",
+   "ru": "Большая панда",
+   "en": "Giant Panda"
+  },
+  "status": {
+   "uz": "Zaif (vulnerable)",
+   "ru": "Уязвимый вид",
+   "en": "Vulnerable"
+  },
+  "description": {
+   "uz": "Katta panda (Ailuropoda melanoleuca) — Xitoyning markaziy hududlaridagi tog'li bambukzorlarda yashovchi noyob hayvon. Vazni 70-125 kg. Ovqatining 99 foizini bambuk tashkil qiladi. Hozirda tabiatda taxminan 1800 ta panda mavjud.",
+   "ru": "Большая панда (Ailuropoda melanoleuca) — редкое животное, обитающее в горных бамбуковых лесах центральных регионов Китая. Вес 70-125 кг. 99% рациона составляет бамбук. Сейчас в дикой природе около 1800 особей.",
+   "en": "The Giant Panda (Ailuropoda melanoleuca) is a rare animal living in the mountain bamboo forests of central China. It weighs 70-125 kg, and bamboo makes up 99% of its diet. About 1,800 pandas now live in the wild."
+  }
+ },
+ {
+  "id": 9,
+  "location": {
+   "lat": 30.5,
+   "lng": -114.5
+  },
+  "category": "underwater",
+  "image": "vakita.jpg",
+  "video": "https://www.youtube.com/watch?v=IgiofflGelY",
+  "aliases": "vakita, vaquita, вакита",
+  "name": {
+   "uz": "Vakita",
+   "ru": "Вакита",
+   "en": "Vaquita"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Vakita (Phocoena sinus) — dunyodagi eng kichik va eng kam qolgan delfinsimon hayvon, faqat Meksikaning Kaliforniya ko'rfazida yashaydi. Uzunligi 1,2-1,5 metr. Baliq ovlash to'rlariga ilinib nobud bo'lishi asosiy sabab. Hozirda atigi 10 tadan kam vakita qolgan.",
+   "ru": "Вакита (Phocoena sinus) — самое маленькое и редкое морское млекопитающее семейства дельфиновых, обитающее только в Калифорнийском заливе Мексики. Длина 1,2-1,5 м. Основная причина гибели — попадание в рыболовные сети. Сейчас осталось менее 10 особей.",
+   "en": "The Vaquita (Phocoena sinus) is the smallest and rarest marine mammal of the porpoise family, found only in the Gulf of California, Mexico. Length 1.2-1.5 m. The main cause of death is entanglement in fishing nets. Fewer than 10 individuals remain today."
+  }
+ },
+ {
+  "id": 10,
+  "location": {
+   "lat": 25,
+   "lng": -80.3
+  },
+  "category": "underwater",
+  "image": "tosh-baqa.jpg",
+  "video": "https://www.youtube.com/watch?v=aAnCDmyktSA",
+  "aliases": "tosh baqa, loggerhead, логгерхед, головастая черепаха",
+  "name": {
+   "uz": "Logerhed toshbaqasi",
+   "ru": "Логгерхед (головастая черепаха)",
+   "en": "Loggerhead Turtle"
+  },
+  "status": {
+   "uz": "Xavf ostida",
+   "ru": "Под угрозой",
+   "en": "Threatened"
+  },
+  "description": {
+   "uz": "Logerhed toshbaqasi (Caretta caretta) — Atlantika, Tinch va Hind okeanlarida yashovchi yirik dengiz toshbaqasi turi. Qobig'i uzunligi o'rtacha 90 sm. Xavf omillari: baliq ovlash asboblariga ilinib nobud bo'lishi, plyajlarning yo'qolishi, plastik chiqindilar, iqlim o'zgarishi.",
+   "ru": "Логгерхед (Caretta caretta) — крупный вид морских черепах, обитающий во многих океанах мира. Длина панциря в среднем до 90 см. Угрозы: рыболовные снасти, утрата пляжей для кладки яиц, пластиковый мусор, изменение климата.",
+   "en": "The Loggerhead Sea Turtle (Caretta caretta) is a large sea turtle found in many of the world's oceans. Its shell averages up to 90 cm. Threats: fishing gear entanglement, loss of nesting beaches, plastic waste, and climate change."
+  }
+ },
+ {
+  "id": 11,
+  "location": {
+   "lat": -34,
+   "lng": 19
+  },
+  "category": "underwater",
+  "image": "akula.jpg",
+  "video": "https://www.youtube.com/watch?v=xfDNIwnAeJ4",
+  "aliases": "oq akula, great white shark, белая акула, большая белая акула",
+  "name": {
+   "uz": "Katta oq akula",
+   "ru": "Большая белая акула",
+   "en": "Great White Shark"
+  },
+  "status": {
+   "uz": "Xavf ostida",
+   "ru": "Под угрозой",
+   "en": "Threatened"
+  },
+  "description": {
+   "uz": "Katta oq akula (Carcharodon carcharias) — dunyodagi eng yirik yirtqich baliqlardan biri. Uzunligi 4-6 metrgacha, vazni 680-1100 kg. Xavf omillari: sport va tijorat maqsadida ovlanishi, akula suzgichlari uchun noqonuniy ovlash, baliq ovlash to'rlariga ilinib nobud bo'lishi.",
+   "ru": "Большая белая акула (Carcharodon carcharias) — одна из крупнейших хищных рыб в мире. Длина достигает 4-6 метров, вес — 680-1100 кг. Угрозы: спортивный и коммерческий промысел, незаконная добыча плавников, попадание в сети.",
+   "en": "The Great White Shark (Carcharodon carcharias) is one of the largest predatory fish in the world. It reaches 4-6 meters in length and 680-1100 kg in weight. Threats: sport and commercial fishing, illegal shark finning, net entanglement."
+  }
+ },
+ {
+  "id": 12,
+  "location": {
+   "lat": 27.5,
+   "lng": -81.5
+  },
+  "category": "underwater",
+  "image": "manati.webp",
+  "video": "https://www.youtube.com/watch?v=jcp7Mo8LkLU",
+  "aliases": "manati, manatee, ламантин",
+  "name": {
+   "uz": "Manati",
+   "ru": "Ламантин",
+   "en": "Manatee"
+  },
+  "status": {
+   "uz": "Xavf ostida",
+   "ru": "Под угрозой",
+   "en": "Threatened"
+  },
+  "description": {
+   "uz": "Manati (Trichechus) — issiq suvli qirg'oq bo'ylarida yashovchi yirik, tinch sut emizuvchi hayvon. Uzunligi 2,5-4 metr, vazni 400-590 kg. Xavf omillari: qayiq va kemalar bilan to'qnashuvlar, yashash muhitining ifloslanishi, sovuq stress.",
+   "ru": "Ламантин (Trichechus) — крупное, спокойное морское млекопитающее, обитающее у тёплых побережий. Длина 2,5-4 метра, вес 400-590 кг. Угрозы: столкновения с судами, загрязнение среды обитания, стресс от холода.",
+   "en": "The Manatee (Trichechus) is a large, gentle marine mammal living along warm coastlines. It measures 2.5-4 meters and weighs 400-590 kg. Threats: boat collisions, habitat pollution, and cold stress."
+  }
+ },
+ {
+  "id": 13,
+  "location": {
+   "lat": 36,
+   "lng": -119
+  },
+  "category": "birds",
+  "image": "kalhat.webp",
+  "video": "https://www.youtube.com/watch?v=zhtbuJebJnw",
+  "aliases": "kalhat, california condor, калифорнийский кондор",
+  "name": {
+   "uz": "Kaliforniya kondori",
+   "ru": "Калифорнийский кондор",
+   "en": "California Condor"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Kaliforniya kondori (Gymnogyps californianus) — Shimoliy Amerikaning eng yirik uchar qushi. Qanotlari yozilganda 2,7-3 metrgacha yetadi. 1980-yillarda tabiatda atigi 27 ta qolgan edi. Hozirda dunyoda taxminan 500 ga yaqin qush mavjud.",
+   "ru": "Калифорнийский кондор (Gymnogyps californianus) — самая крупная летающая птица Северной Америки. Размах крыльев достигает 2,7-3 метров. В 1980-х годах оставалось всего 27 особей. Сейчас в мире около 500 птиц.",
+   "en": "The California Condor (Gymnogyps californianus) is the largest flying bird in North America. Its wingspan reaches 2.7-3 meters. In the 1980s only 27 individuals remained. About 500 birds exist today."
+  }
+ },
+ {
+  "id": 14,
+  "location": {
+   "lat": 7.5,
+   "lng": 125
+  },
+  "category": "birds",
+  "image": "bird-3.jpg",
+  "video": "https://www.youtube.com/watch?v=-JP-zoBLyWE",
+  "aliases": "filippin burguti, philippine eagle, филиппинский орёл",
+  "name": {
+   "uz": "Filippin burguti",
+   "ru": "Филиппинский орёл",
+   "en": "Philippine Eagle"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Filippin burguti (Pithecophaga jefferyi) — dunyodagi eng yirik va kuchli burgutlardan biri, faqat Filippin orollarining tropik o'rmonlarida yashaydi. Qanotlari yozilganda 2 metrgacha. Hozirda tabiatda taxminan 400 tadan kam qolgan.",
+   "ru": "Филиппинский орёл (Pithecophaga jefferyi) — один из крупнейших и сильнейших орлов в мире, обитающий только на Филиппинах. Размах крыльев до 2 метров. Сейчас в дикой природе осталось менее 400 особей.",
+   "en": "The Philippine Eagle (Pithecophaga jefferyi) is one of the largest and most powerful eagles in the world, found only in the Philippines. Wingspan up to 2 meters. Fewer than 400 individuals remain in the wild today."
+  }
+ },
+ {
+  "id": 15,
+  "location": {
+   "lat": 26,
+   "lng": 91
+  },
+  "category": "birds",
+  "image": "birds-4.jpg",
+  "video": "https://www.youtube.com/watch?v=lQI1A_fns6s",
+  "aliases": "laylak, greater adjutant, марабу, большой индийский марабу",
+  "name": {
+   "uz": "Oq boshli tumshuq laylak",
+   "ru": "Большой индийский марабу",
+   "en": "Greater Adjutant"
+  },
+  "status": {
+   "uz": "Xavf ostida (endangered)",
+   "ru": "Под угрозой исчезновения",
+   "en": "Endangered"
+  },
+  "description": {
+   "uz": "Oq boshli tumshuq laylak (Leptoptilos dubius) — Janubiy va Janubi-Sharqiy Osiyoning botqoqli hududlarida yashovchi yirik qush turi. Bo'yi 1,2-1,5 metr. Hozirda tabiatda taxminan 1200 tadan kam qush qolgan.",
+   "ru": "Большой индийский марабу (Leptoptilos dubius) — крупная птица, обитающая в болотистых районах Южной и Юго-Восточной Азии. Рост 1,2-1,5 метра. Сейчас в природе осталось менее 1200 особей.",
+   "en": "The Greater Adjutant (Leptoptilos dubius) is a large bird living in the marshy regions of South and Southeast Asia. It stands 1.2-1.5 meters tall. Fewer than 1,200 individuals remain in the wild today."
+  }
+ },
+ {
+  "id": 16,
+  "location": {
+   "lat": -41,
+   "lng": 174
+  },
+  "category": "birds",
+  "image": "birds-5.jpg",
+  "video": "https://www.youtube.com/watch?v=ixxVbL5n19A",
+  "aliases": "kakapo, какапо",
+  "name": {
+   "uz": "Kakapo",
+   "ru": "Какапо",
+   "en": "Kakapo"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Kakapo (Strigops habroptilus) — Yangi Zelandiyaga xos, dunyodagi yagona uchmaydigan tovuqqush turi. Vazni 2-4 kg. XX asrda deyarli butunlay yo'qolish arafasiga kelgan, hozirda tabiatda atigi 250 tadan biroz ko'proq kakapo mavjud.",
+   "ru": "Какапо (Strigops habroptilus) — эндемичный вид Новой Зеландии, единственный в мире нелетающий попугай. Вес 2-4 кг. В XX веке вид почти исчез, сейчас в природе живёт чуть более 250 особей.",
+   "en": "The Kakapo (Strigops habroptilus) is a species endemic to New Zealand and the world's only flightless parrot. It weighs 2-4 kg. The species nearly disappeared in the 20th century; just over 250 individuals now live in the wild."
+  }
+ },
+ {
+  "id": 17,
+  "location": {
+   "lat": -33.5,
+   "lng": 150.3
+  },
+  "category": "plants",
+  "image": "wollemi-pine.jpg",
+  "video": "https://www.youtube.com/results?search_query=Wollemi+Pine+documentary",
+  "aliases": "vollemi archasi, wollemi pine, волемия, tirik fosil",
+  "name": {
+   "uz": "Vollemi archasi",
+   "ru": "Волемия благородная",
+   "en": "Wollemi Pine"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Vollemi archasi (Wollemia nobilis) — 1994-yilda Avstraliyaning Vollemi milliy bog'ida tasodifan topilgan \"tirik fosil\" o'simlik, ilgari faqat qazilma holida ma'lum bo'lgan. Yovvoyi tabiatda atigi bir nechta kichik populyatsiyada, jami 100 dan kam voyaga yetgan daraxt saqlanib qolgan. Aniq joylashuvi maxfiy saqlanadi.",
+   "ru": "Волемия благородная (Wollemia nobilis) — «живое ископаемое», обнаруженное случайно в 1994 году в Национальном парке Волеми в Австралии, ранее известное только по окаменелостям. В дикой природе сохранилось лишь несколько небольших популяций — менее 100 взрослых деревьев. Точное расположение держится в секрете.",
+   "en": "The Wollemi Pine (Wollemia nobilis) is a \"living fossil\" plant discovered by chance in 1994 in Wollemi National Park, Australia, previously known only from fossils. Fewer than 100 mature trees survive in a few small wild populations. Its exact location is kept secret."
+  }
+ },
+ {
+  "id": 18,
+  "location": {
+   "lat": 32,
+   "lng": -81.5
+  },
+  "category": "plants",
+  "image": "franklin-tree.jpg",
+  "video": "https://www.youtube.com/results?search_query=Franklinia+alatamaha+documentary",
+  "aliases": "franklin daraxti, franklin tree, франклиния",
+  "name": {
+   "uz": "Franklin daraxti",
+   "ru": "Франклиния алатамаха",
+   "en": "Franklin Tree"
+  },
+  "status": {
+   "uz": "Yovvoyi tabiatda yo'q bo'lib ketgan",
+   "ru": "Исчез в дикой природе",
+   "en": "Extinct in the Wild"
+  },
+  "description": {
+   "uz": "Franklin daraxti (Franklinia alatamaha) — AQShning Jorjiya shtatida XVIII asrda topilgan, ammo 1803-yildan beri yovvoyi tabiatda umuman uchramaydigan o'simlik. Bugungi barcha nusxalar o'sha davrda yig'ilgan urug'lardan ko'paytirilgan daraxtlarning avlodidir. Yo'qolish sababi hali ham noma'lum.",
+   "ru": "Франклиния алатамаха (Franklinia alatamaha) была обнаружена в XVIII веке в Джорджии, США, но с 1803 года ни разу не встречалась в дикой природе. Все деревья сегодня — потомки культивируемых экземпляров, выращенных из собранных тогда семян. Причина исчезновения неизвестна.",
+   "en": "The Franklin Tree (Franklinia alatamaha) was discovered in 18th-century Georgia, USA, but has not been seen in the wild since 1803. Every tree alive today descends from seeds collected at that time. The exact cause of its disappearance remains unknown."
+  }
+ },
+ {
+  "id": 19,
+  "location": {
+   "lat": 34.2,
+   "lng": -78
+  },
+  "category": "plants",
+  "image": "venus-flytrap.jpg",
+  "video": "https://www.youtube.com/results?search_query=Venus+Flytrap+documentary",
+  "aliases": "venera pashshaxo'ri, venus flytrap, венерина мухоловка",
+  "name": {
+   "uz": "Venera pashshaxo'ri",
+   "ru": "Венерина мухоловка",
+   "en": "Venus Flytrap"
+  },
+  "status": {
+   "uz": "Zaif (vulnerable)",
+   "ru": "Уязвимый вид",
+   "en": "Vulnerable"
+  },
+  "description": {
+   "uz": "Venera pashshaxo'ri (Dionaea muscipula) — dunyoda faqat AQShning Shimoliy va Janubiy Karolina shtatlaridagi botqoqli hududlarda tabiiy holda o'sadigan yirtqich o'simlik. Barglari tuzoq kabi yopilib, hasharotlarni tutadi. Yashash muhitining yo'qolishi va noqonuniy qazib olish soni kamayishiga sabab bo'lmoqda.",
+   "ru": "Венерина мухоловка (Dionaea muscipula) в природе растёт только на болотах Северной и Южной Каролины, США. Её листья захлопываются как капкан, ловя насекомых. Утрата местообитаний и незаконный сбор резко сокращают её численность.",
+   "en": "The Venus Flytrap (Dionaea muscipula) grows naturally only in the wetlands of North and South Carolina, USA. Its leaves snap shut like a trap to catch insects. Habitat loss and illegal poaching have sharply reduced its numbers."
+  }
+ },
+ {
+  "id": 20,
+  "location": {
+   "lat": -22.5,
+   "lng": 15.5
+  },
+  "category": "plants",
+  "image": "welwitschia.jpg",
+  "video": "https://www.youtube.com/results?search_query=Welwitschia+mirabilis+documentary",
+  "aliases": "velvichiya, welwitschia, вельвичия",
+  "name": {
+   "uz": "Velvichiya",
+   "ru": "Вельвичия удивительная",
+   "en": "Welwitschia"
+  },
+  "status": {
+   "uz": "Yaqin xavf ostida",
+   "ru": "Близка к уязвимому положению",
+   "en": "Near Threatened"
+  },
+  "description": {
+   "uz": "Velvichiya (Welwitschia mirabilis) — Namibiya va Angolaning Namib cho'lida o'sadigan, bir umrga atigi ikkita bargga ega bo'lgan g'ayrioddiy o'simlik. Ayrim nusxalari 1000-2000 yoshgacha yashaydi deb hisoblanadi. Iqlim o'zgarishi va yashash muhitining buzilishi uni tahdid ostiga qo'ymoqda.",
+   "ru": "Вельвичия удивительная (Welwitschia mirabilis) — необычное растение пустыни Намиб, за всю жизнь образующее всего два листа. Отдельные экземпляры живут, по оценкам, 1000-2000 лет. Изменение климата и разрушение среды обитания угрожают её существованию.",
+   "en": "Welwitschia mirabilis is an extraordinary plant of the Namib Desert that grows just two leaves in its entire lifetime. Some individuals are estimated to live 1,000-2,000 years. Climate change and habitat disruption now threaten it."
+  }
+ },
+ {
+  "id": 21,
+  "location": {
+   "lat": -20.3,
+   "lng": 44.4
+  },
+  "category": "plants",
+  "image": "baobab-avenue.jpg",
+  "video": "https://www.youtube.com/results?search_query=Adansonia+grandidieri+baobab+documentary",
+  "aliases": "grandide baobobi, baobab, баобаб гранди",
+  "name": {
+   "uz": "Grandide baobobi",
+   "ru": "Баобаб Грандидье",
+   "en": "Grandidier's Baobab"
+  },
+  "status": {
+   "uz": "Xavf ostida (endangered)",
+   "ru": "Под угрозой исчезновения",
+   "en": "Endangered"
+  },
+  "description": {
+   "uz": "Grandide baobobi (Adansonia grandidieri) — faqat Madagaskarning janubi-g'arbiy qismida o'sadigan, baland va yo'g'on tanali afsonaviy daraxt. Yerlarning tozalanishi uning tabiiy o'rmonlarini deyarli yo'q qilib yubordi. \"Baobablar xiyoboni\" Madagaskarning mashhur muhofaza etiladigan yodgorligiga aylangan.",
+   "ru": "Баобаб Грандидье (Adansonia grandidieri) — легендарное дерево с толстым стволом, растущее только на юго-западе Мадагаскара. Расчистка земель почти уничтожила его природные леса. «Аллея баобабов» стала знаменитым охраняемым памятником Мадагаскара.",
+   "en": "Grandidier's Baobab (Adansonia grandidieri) is a legendary tree with a tall, thick trunk found only in southwestern Madagascar. Land clearing has nearly wiped out its natural forests. The \"Avenue of the Baobabs\" is now a famous protected landmark."
+  }
+ },
+ {
+  "id": 22,
+  "location": {
+   "lat": -28.5,
+   "lng": 31.9
+  },
+  "category": "plants",
+  "image": "woods-cycad.jpg",
+  "video": "https://www.youtube.com/results?search_query=Encephalartos+woodii+documentary",
+  "aliases": "vud sikadasi, wood's cycad, цикас вуда",
+  "name": {
+   "uz": "Vud sikadasi",
+   "ru": "Цикас Вуда",
+   "en": "Wood's Cycad"
+  },
+  "status": {
+   "uz": "Yovvoyi tabiatda yo'q bo'lib ketgan",
+   "ru": "Исчез в дикой природе",
+   "en": "Extinct in the Wild"
+  },
+  "description": {
+   "uz": "Vud sikadasi (Encephalartos woodii) — 1895-yilda Janubiy Afrikada topilgan, yovvoyi tabiatda mutlaqo yo'q bo'lib ketgan o'simlik. Topilgan yagona nusxa erkak bo'lgani sababli, dunyodagi barcha nusxalar shu bitta o'simlikning klonlaridir va hech qachon urug' bermaydi.",
+   "ru": "Цикас Вуда (Encephalartos woodii), найденный в Южной Африке в 1895 году, полностью исчез в дикой природе. Единственный найденный экземпляр оказался мужским, поэтому все растения сегодня — клоны того самого экземпляра и никогда не дают семян.",
+   "en": "Wood's Cycad (Encephalartos woodii), found in South Africa in 1895, is completely extinct in the wild. Because the single specimen ever found was male, every plant alive today is a clone of that one individual and can never produce seeds."
+  }
+ },
+ {
+  "id": 23,
+  "location": {
+   "lat": 9.8,
+   "lng": 118.7
+  },
+  "category": "plants",
+  "image": "attenborough-pitcher.jpg",
+  "video": "https://www.youtube.com/results?search_query=Nepenthes+attenboroughii+documentary",
+  "aliases": "attenboro qopqongul o'simligi, pitcher plant, непентес аттенборо",
+  "name": {
+   "uz": "Attenboro qopqongul o'simligi",
+   "ru": "Непентес Аттенборо",
+   "en": "Attenborough's Pitcher Plant"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Attenboro qopqongul o'simligi (Nepenthes attenboroughii) — Filippinning Palavan orolidagi tog'da 2007-yilda kashf etilgan yirik yirtqich o'simlik. Uning katta ko'zachasimon barglari hasharotlar, hatto mayda kemiruvchilarni ham tutishi mumkin. Tor tarqalish maydoni uni jiddiy xavf ostiga qo'ymoqda.",
+   "ru": "Непентес Аттенборо (Nepenthes attenboroughii) — крупное хищное растение, обнаруженное в 2007 году на горе на филиппинском острове Палаван. Его кувшинчатые листья способны ловить насекомых и даже мелких грызунов. Узкий ареал ставит вид под серьёзную угрозу.",
+   "en": "Nepenthes attenboroughii is a large carnivorous plant discovered in 2007 on a mountain on the Philippine island of Palawan. Its large pitcher-shaped leaves can trap insects and even small rodents. Its extremely narrow range puts it at serious risk."
+  }
+ },
+ {
+  "id": 24,
+  "location": {
+   "lat": -33,
+   "lng": -71
+  },
+  "category": "plants",
+  "image": "chilean-wine-palm.jpg",
+  "video": "https://www.youtube.com/results?search_query=Jubaea+chilensis+documentary",
+  "aliases": "chili vino palmasi, chilean wine palm, чилийская винная пальма",
+  "name": {
+   "uz": "Chili vino palmasi",
+   "ru": "Чилийская винная пальма",
+   "en": "Chilean Wine Palm"
+  },
+  "status": {
+   "uz": "Zaif (vulnerable)",
+   "ru": "Уязвимый вид",
+   "en": "Vulnerable"
+  },
+  "description": {
+   "uz": "Chili vino palmasi (Jubaea chilensis) — Chilining markaziy qismiga xos, dunyodagi eng yo'g'on tanali palma turi. Tarixan shirasi uchun ommaviy kesilgani sababli tabiiy o'rmonlari 90% dan ortiq qisqargan. Daraxt pishib yetilishi uchun o'nlab yillar kerak.",
+   "ru": "Чилийская винная пальма (Jubaea chilensis), произрастающая в центральном Чили, обладает самым толстым стволом среди пальм в мире. Из-за вырубки ради сока её леса сократились более чем на 90%. Дереву требуются десятилетия для созревания.",
+   "en": "The Chilean Wine Palm (Jubaea chilensis), native to central Chile, has the thickest trunk of any palm species. Historic felling for its sweet sap has reduced its natural forests by more than 90%. A single tree takes decades to mature."
+  }
+ },
+ {
+  "id": 25,
+  "location": {
+   "lat": 27.9,
+   "lng": 119.2
+  },
+  "category": "plants",
+  "image": "baishanzu-fir.jpg",
+  "video": "https://www.youtube.com/results?search_query=Abies+beshanzuensis+documentary",
+  "aliases": "boyshanzu archasi, baishanzu fir, пихта байшаньцзу",
+  "name": {
+   "uz": "Boyshanzu archasi",
+   "ru": "Пихта байшаньцзу",
+   "en": "Baishanzu Fir"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Boyshanzu archasi (Abies beshanzuensis) — Xitoyning Chjetszyan provinsiyasida joylashgan, dunyodagi eng kamyob archa turlaridan biri. Yovvoyi tabiatda atigi bir nechta voyaga yetgan daraxt qolgan. Urug'lardan tabiiy ko'payish deyarli kuzatilmaydi.",
+   "ru": "Пихта байшаньцзу (Abies beshanzuensis) из провинции Чжэцзян в Китае — один из самых редких видов пихты в мире. В дикой природе сохранилось лишь несколько взрослых деревьев. Естественное возобновление из семян почти не наблюдается.",
+   "en": "The Baishanzu Fir (Abies beshanzuensis) from Zhejiang Province, China, is one of the rarest fir species on Earth. Only a handful of mature trees survive in the wild. Natural regeneration from seed is almost never observed."
+  }
+ },
+ {
+  "id": 26,
+  "location": {
+   "lat": -6.75,
+   "lng": 105.4
+  },
+  "category": "animals",
+  "image": "javan-rhino.jpg",
+  "video": "https://www.youtube.com/results?search_query=Javan+Rhino+documentary",
+  "aliases": "yava karkidoni, javan rhino, яванский носорог",
+  "name": {
+   "uz": "Yava karkidoni",
+   "ru": "Яванский носорог",
+   "en": "Javan Rhino"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Yava karkidoni (Rhinoceros sondaicus) — dunyodagi eng kamyob yirik sutemizuvchilardan biri, faqat Indoneziyaning Yava orolidagi Ujung Kulon milliy bog'ida yashaydi. Yagona populyatsiyaning bir joyda to'planganligi uni tabiiy ofatlarga nihoyatda zaif qiladi. Hozirda atigi 76 ta atrofida qolgan.",
+   "ru": "Яванский носорог (Rhinoceros sondaicus) — один из самых редких крупных млекопитающих, обитающий только в парке Уджунг-Кулон на острове Ява. Сосредоточенность всей популяции в одном месте делает вид крайне уязвимым. Сейчас насчитывается около 76 особей.",
+   "en": "The Javan Rhino (Rhinoceros sondaicus) is one of the rarest large mammals on Earth, found only in Ujung Kulon National Park on Java, Indonesia. Having its entire population in one place makes it extremely vulnerable to disasters. About 76 individuals remain today."
+  }
+ },
+ {
+  "id": 27,
+  "location": {
+   "lat": 43,
+   "lng": 131.5
+  },
+  "category": "animals",
+  "image": "amur-leopard.jpg",
+  "video": "https://www.youtube.com/results?search_query=Amur+Leopard+documentary",
+  "aliases": "amur leopardi, amur leopard, дальневосточный леопард",
+  "name": {
+   "uz": "Amur leopardi",
+   "ru": "Дальневосточный леопард",
+   "en": "Amur Leopard"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Amur leopardi (Panthera pardus orientalis) — dunyodagi eng kamyob yirik mushuksimon hayvon, Rossiyaning Uzoq Sharqi va Xitoy chegaradosh hududlarida yashaydi. Noqonuniy ov va yashash muhitining parchalanishi sonini keskin kamaytirgan — yovvoyi tabiatda atigi 100 ga yaqin qolgan.",
+   "ru": "Дальневосточный леопард (Panthera pardus orientalis) — самая редкая крупная кошка в мире, обитающая на Дальнем Востоке России и в приграничных районах Китая. Браконьерство и фрагментация среды обитания резко сократили численность — осталось около 100 особей.",
+   "en": "The Amur Leopard (Panthera pardus orientalis) is the rarest big cat in the world, living in Russia's Far East and neighboring China. Poaching and habitat fragmentation have sharply reduced its numbers — only around 100 remain in the wild."
+  }
+ },
+ {
+  "id": 28,
+  "location": {
+   "lat": 6,
+   "lng": 9
+  },
+  "category": "animals",
+  "image": "cross-river-gorilla.jpg",
+  "video": "https://www.youtube.com/results?search_query=Cross+River+Gorilla+documentary",
+  "aliases": "kross-river gorillasi, cross river gorilla, кросс-риверская горилла",
+  "name": {
+   "uz": "Kross-River gorillasi",
+   "ru": "Кросс-риверская горилла",
+   "en": "Cross River Gorilla"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Kross-River gorillasi (Gorilla gorilla diehli) — Nigeriya va Kamerun chegarasidagi tog'li o'rmonlarda yashovchi, gorillalarning eng kamyob kenja turi. Yashash muhitining yo'qolishi va ovlanish tufayli hozirda atigi 200-300 ta atrofida qolgan.",
+   "ru": "Кросс-риверская горилла (Gorilla gorilla diehli) — самый редкий подвид гориллы, обитающий в горах на границе Нигерии и Камеруна. Из-за утраты среды обитания и охоты сегодня насчитывается лишь около 200-300 особей.",
+   "en": "The Cross River Gorilla (Gorilla gorilla diehli) is the rarest gorilla subspecies, living in the mountain forests on the Nigeria-Cameroon border. Habitat loss and hunting have left only about 200-300 individuals today."
+  }
+ },
+ {
+  "id": 29,
+  "location": {
+   "lat": 17.5,
+   "lng": 106
+  },
+  "category": "animals",
+  "image": "saola.jpg",
+  "video": "https://www.youtube.com/results?search_query=Saola+Asian+unicorn+documentary",
+  "aliases": "saola, asian unicorn, сола",
+  "name": {
+   "uz": "Saola",
+   "ru": "Сола",
+   "en": "Saola"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Saola (Pseudoryx nghetinhensis) — 1992-yilda Vetnam va Laos chegarasidagi Annam tog'larida kashf etilgan, \"Osiyo yakkashoxi\" laqabini olgan sirli sutemizuvchi. Shundan beri yovvoyi tabiatda juda kam marta ko'rilgan, hatto aniq soni ham noma'lum.",
+   "ru": "Сола (Pseudoryx nghetinhensis) — загадочное млекопитающее, открытое в 1992 году в горах Аннам на границе Вьетнама и Лаоса, получившее прозвище «азиатский единорог». С тех пор его крайне редко видели в дикой природе, точная численность неизвестна.",
+   "en": "The Saola (Pseudoryx nghetinhensis) is a mysterious mammal discovered in 1992 in the Annamite Mountains on the Vietnam-Laos border, nicknamed the \"Asian unicorn.\" It has rarely been seen in the wild since, and its exact population remains unknown."
+  }
+ },
+ {
+  "id": 30,
+  "location": {
+   "lat": 0.5,
+   "lng": 101.5
+  },
+  "category": "animals",
+  "image": "sumatran-elephant.jpg",
+  "video": "https://www.youtube.com/results?search_query=Sumatran+Elephant+documentary",
+  "aliases": "sumatra fili, sumatran elephant, суматранский слон",
+  "name": {
+   "uz": "Sumatra fili",
+   "ru": "Суматранский слон",
+   "en": "Sumatran Elephant"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Sumatra fili (Elephas maximus sumatranus) — Indoneziyaning Sumatra oroliga xos, Osiyo filining eng kichik kenja turi. Palma yog'i plantatsiyalari uchun o'rmonlarning kesilishi yashash muhitining yarmidan ko'pini yo'q qilgan. Hozirda 2400-2800 ta atrofida qolgan.",
+   "ru": "Суматранский слон (Elephas maximus sumatranus) — самый мелкий подвид азиатского слона, обитающий на Суматре. Вырубка лесов под плантации пальмового масла уничтожила более половины его среды обитания. Осталось около 2400-2800 особей.",
+   "en": "The Sumatran Elephant (Elephas maximus sumatranus) is the smallest subspecies of Asian elephant, native to Sumatra, Indonesia. Deforestation for palm oil plantations has destroyed more than half of its habitat. About 2,400-2,800 individuals remain today."
+  }
+ },
+ {
+  "id": 31,
+  "location": {
+   "lat": 38,
+   "lng": -4
+  },
+  "category": "animals",
+  "image": "iberian-lynx.jpg",
+  "video": "https://www.youtube.com/results?search_query=Iberian+Lynx+documentary",
+  "aliases": "iberiya silovsini, iberian lynx, пиренейская рысь",
+  "name": {
+   "uz": "Iberiya silovsini",
+   "ru": "Пиренейская рысь",
+   "en": "Iberian Lynx"
+  },
+  "status": {
+   "uz": "Xavf ostida (endangered)",
+   "ru": "Под угрозой исчезновения",
+   "en": "Endangered"
+  },
+  "description": {
+   "uz": "Iberiya silovsini (Lynx pardinus) — Ispaniya va Portugaliyaga xos, dunyodagi eng kamyob mushuksimon turlaridan biri bo'lgan. 2002-yilda soni 100 tadan kamayib ketgan edi, biroq muhofaza dasturlari tufayli soni sezilarli tiklandi.",
+   "ru": "Пиренейская рысь (Lynx pardinus), обитающая в Испании и Португалии, была одним из самых редких видов кошачьих в мире. В 2002 году её численность упала ниже 100 особей, но благодаря программам охраны популяция значительно восстановилась.",
+   "en": "The Iberian Lynx (Lynx pardinus), native to Spain and Portugal, was once one of the rarest cat species in the world. Its population fell below 100 in 2002, but conservation programs have since driven a significant recovery."
+  }
+ },
+ {
+  "id": 32,
+  "location": {
+   "lat": 3,
+   "lng": 102
+  },
+  "category": "animals",
+  "image": "sunda-pangolin.jpg",
+  "video": "https://www.youtube.com/results?search_query=Sunda+Pangolin+documentary",
+  "aliases": "sunda qipiqxo'ri, pangolin, яванский панголин",
+  "name": {
+   "uz": "Sunda qipiqxo'ri",
+   "ru": "Яванский панголин",
+   "en": "Sunda Pangolin"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Sunda qipiqxo'ri (Manis javanica) — Janubi-Sharqiy Osiyoga xos, tanasi himoya qipiqlari bilan qoplangan yagona sutemizuvchi. Go'shti va qipiqlari uchun dunyodagi eng ko'p noqonuniy savdo qilinadigan sutemizuvchi hisoblanadi.",
+   "ru": "Яванский панголин (Manis javanica), обитающий в Юго-Восточной Азии, — единственное семейство млекопитающих с защитными чешуйками. Считается самым нелегально продаваемым млекопитающим в мире из-за мяса и чешуи.",
+   "en": "The Sunda Pangolin (Manis javanica), native to Southeast Asia, belongs to the only mammal family covered in protective scales. It is considered the most illegally trafficked mammal in the world, prized for its meat and scales."
+  }
+ },
+ {
+  "id": 33,
+  "location": {
+   "lat": 27.7,
+   "lng": 86.9
+  },
+  "category": "animals",
+  "image": "red-panda.jpg",
+  "video": "https://www.youtube.com/results?search_query=Red+Panda+documentary",
+  "aliases": "qizil panda, red panda, красная панда",
+  "name": {
+   "uz": "Qizil panda",
+   "ru": "Красная панда",
+   "en": "Red Panda"
+  },
+  "status": {
+   "uz": "Xavf ostida (endangered)",
+   "ru": "Под угрозой исчезновения",
+   "en": "Endangered"
+  },
+  "description": {
+   "uz": "Qizil panda (Ailurus fulgens) — Himolay va Xitoyning janubi-g'arbiy tog'li o'rmonlarida yashovchi, bambuk bilan oziqlanuvchi noyob hayvon. Nomiga qaramay, katta pandaga genetik jihatdan unchalik yaqin emas. O'rmonlarning kesilishi soni 10,000 dan kamayishiga sabab bo'lgan.",
+   "ru": "Красная панда (Ailurus fulgens) — небольшое животное, питающееся бамбуком, обитающее в горных лесах Гималаев и юго-западного Китая. Несмотря на название, генетически не близка большой панде. Вырубка лесов сократила её численность до менее чем 10 000 особей.",
+   "en": "The Red Panda (Ailurus fulgens) is a bamboo-eating animal living in the mountain forests of the Himalayas and southwestern China. Despite its name, it is not closely related to the giant panda genetically. Deforestation has left fewer than 10,000 in the wild."
+  }
+ },
+ {
+  "id": 34,
+  "location": {
+   "lat": -1.5,
+   "lng": 29.5
+  },
+  "category": "animals",
+  "image": "mountain-gorilla.jpg",
+  "video": "https://www.youtube.com/results?search_query=Mountain+Gorilla+documentary",
+  "aliases": "tog' gorillasi, mountain gorilla, горная горилла",
+  "name": {
+   "uz": "Tog' gorillasi",
+   "ru": "Горная горилла",
+   "en": "Mountain Gorilla"
+  },
+  "status": {
+   "uz": "Xavf ostida (endangered)",
+   "ru": "Под угрозой исчезновения",
+   "en": "Endangered"
+  },
+  "description": {
+   "uz": "Tog' gorillasi (Gorilla beringei beringei) — Markaziy Afrikaning Virunga tog' tizmasida yashovchi, gorillaning eng yirik kenja turi. Ekoturizm va qat'iy muhofaza dasturlari tufayli soni oxirgi o'n yilliklarda 1000 dan oshdi — bu tabiatni asrashning kamdan-kam muvaffaqiyat hikoyalaridan biri.",
+   "ru": "Горная горилла (Gorilla beringei beringei) — самый крупный подвид гориллы, обитающий в горах Вирунга в Центральной Африке. Благодаря экотуризму и охране её численность превысила 1000 особей — редкая история успеха в сохранении природы.",
+   "en": "The Mountain Gorilla (Gorilla beringei beringei) is the largest gorilla subspecies, living in the Virunga Mountains of Central Africa. Ecotourism and strict conservation have pushed its numbers above 1,000 — a rare conservation success story."
+  }
+ },
+ {
+  "id": 35,
+  "location": {
+   "lat": -18,
+   "lng": 147
+  },
+  "category": "underwater",
+  "image": "hawksbill-turtle.jpg",
+  "video": "https://www.youtube.com/results?search_query=Hawksbill+Turtle+documentary",
+  "aliases": "yastrebtumshuq toshbaqasi, hawksbill turtle, бисса",
+  "name": {
+   "uz": "Yastrebtumshuq dengiz toshbaqasi",
+   "ru": "Бисса",
+   "en": "Hawksbill Sea Turtle"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Yastrebtumshuq dengiz toshbaqasi (Eretmochelys imbricata) — dunyo okeanlarining tropik korall riflarida yashovchi, chiroyli naqshli qobig'i tufayli asrlar davomida ovlangan tur. Qobiq savdosi taqiqlangan bo'lsa-da, noqonuniy ovlash hamon davom etmoqda.",
+   "ru": "Бисса (Eretmochelys imbricata) — морская черепаха тропических коралловых рифов, веками добывавшаяся из-за узорчатого панциря. Хотя торговля панцирем запрещена, незаконная охота продолжается.",
+   "en": "The Hawksbill Sea Turtle (Eretmochelys imbricata) lives in tropical coral reefs and has been hunted for centuries for its patterned shell. Though the shell trade is now banned, illegal hunting continues."
+  }
+ },
+ {
+  "id": 36,
+  "location": {
+   "lat": 35,
+   "lng": -140
+  },
+  "category": "underwater",
+  "image": "blue-whale.jpg",
+  "video": "https://www.youtube.com/results?search_query=Blue+Whale+documentary",
+  "aliases": "ko'k kit, blue whale, синий кит",
+  "name": {
+   "uz": "Ko'k kit",
+   "ru": "Синий кит",
+   "en": "Blue Whale"
+  },
+  "status": {
+   "uz": "Xavf ostida (endangered)",
+   "ru": "Под угрозой исчезновения",
+   "en": "Endangered"
+  },
+  "description": {
+   "uz": "Ko'k kit (Balaenoptera musculus) — Yer yuzida yashagan eng katta hayvon, uzunligi 30 metrgacha yetishi mumkin. XX asrda sanoat kitboyligi tufayli soni 99% ga qisqargan. Kemalar bilan to'qnashuv va shovqin ifloslanishi hamon jiddiy xavf tug'diradi.",
+   "ru": "Синий кит (Balaenoptera musculus) — самое крупное животное на Земле, достигающее 30 метров в длину. В XX веке китобойный промысел сократил его численность на 99%. Столкновения с судами остаются серьёзной угрозой.",
+   "en": "The Blue Whale (Balaenoptera musculus) is the largest animal ever to have lived on Earth, reaching up to 30 meters. Industrial whaling cut its numbers by 99% in the 20th century. Ship strikes remain a serious threat today."
+  }
+ },
+ {
+  "id": 37,
+  "location": {
+   "lat": 42,
+   "lng": -68
+  },
+  "category": "underwater",
+  "image": "right-whale.jpg",
+  "video": "https://www.youtube.com/results?search_query=North+Atlantic+Right+Whale+documentary",
+  "aliases": "shimoliy atlantika sili kiti, right whale, гладкий кит",
+  "name": {
+   "uz": "Shimoliy Atlantika sili kiti",
+   "ru": "Северный гладкий кит",
+   "en": "North Atlantic Right Whale"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Shimoliy Atlantika sili kiti (Eubalaena glacialis) — dunyodagi eng xavf ostidagi yirik kit turlaridan biri. Kemalar bilan to'qnashuv va baliq ovlash asboblariga chalinib qolish asosiy o'lim sabablaridir. Hozirda dunyoda atigi 350 ta atrofida qolgan.",
+   "ru": "Северный гладкий кит (Eubalaena glacialis) — один из самых угрожаемых крупных китов в мире. Столкновения с судами и запутывание в снастях — главные причины гибели. Осталось около 350 особей.",
+   "en": "The North Atlantic Right Whale (Eubalaena glacialis) is one of the most endangered large whale species. Ship strikes and entanglement in fishing gear are its leading causes of death. Only about 350 remain worldwide."
+  }
+ },
+ {
+  "id": 38,
+  "location": {
+   "lat": -8,
+   "lng": 119
+  },
+  "category": "underwater",
+  "image": "giant-manta-ray.jpg",
+  "video": "https://www.youtube.com/results?search_query=Giant+Manta+Ray+documentary",
+  "aliases": "ulkan manta skati, manta ray, морской дьявол",
+  "name": {
+   "uz": "Ulkan manta skati",
+   "ru": "Гигантский морской дьявол",
+   "en": "Giant Manta Ray"
+  },
+  "status": {
+   "uz": "Xavf ostida (endangered)",
+   "ru": "Под угрозой исчезновения",
+   "en": "Endangered"
+  },
+  "description": {
+   "uz": "Ulkan manta skati (Mobula birostris) — qanotlari 7 metrgacha yetadigan, dunyodagi eng yirik skat turi. Juda sekin ko'payadi. Baliq ovlash to'rlariga tasodifan ilinishi va ovlanishi soni kamayishiga sabab bo'lmoqda.",
+   "ru": "Гигантский морской дьявол (Mobula birostris) — крупнейший скат в мире, размах «крыльев» до 7 метров. Размножается очень медленно. Случайный вылов сетями сокращает его численность.",
+   "en": "The Giant Manta Ray (Mobula birostris) is the largest ray species in the world, with a wingspan up to 7 meters. It reproduces very slowly. Accidental capture in fishing nets is driving its decline."
+  }
+ },
+ {
+  "id": 39,
+  "location": {
+   "lat": 50,
+   "lng": 4
+  },
+  "category": "underwater",
+  "image": "european-eel.jpg",
+  "video": "https://www.youtube.com/results?search_query=European+Eel+documentary",
+  "aliases": "yevropa ilonbalig'i, european eel, европейский угорь",
+  "name": {
+   "uz": "Yevropa ilonbalig'i",
+   "ru": "Европейский угорь",
+   "en": "European Eel"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Yevropa ilonbalig'i (Anguilla anguilla) — hayoti davomida Sargasso dengizidan Yevropa daryolarigacha minglab kilometr suzib o'tadigan baliq. So'nggi qirq yil ichida soni 90% dan ortiq kamaygan — to'g'onlar va noqonuniy savdo asosiy sabab.",
+   "ru": "Европейский угорь (Anguilla anguilla) преодолевает тысячи километров от Саргассова моря до европейских рек. За сорок лет его численность сократилась более чем на 90% из-за плотин и незаконной торговли.",
+   "en": "The European Eel (Anguilla anguilla) migrates thousands of kilometers from the Sargasso Sea to European rivers. Its population has fallen by more than 90% over forty years, driven by dams and illegal trade."
+  }
+ },
+ {
+  "id": 40,
+  "location": {
+   "lat": 20,
+   "lng": -75
+  },
+  "category": "underwater",
+  "image": "nassau-grouper.jpg",
+  "video": "https://www.youtube.com/results?search_query=Nassau+Grouper+documentary",
+  "aliases": "nasau garuperi, nassau grouper, групер нассау",
+  "name": {
+   "uz": "Nasau garuperi",
+   "ru": "Групер Нассау",
+   "en": "Nassau Grouper"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Nasau garuperi (Epinephelus striatus) — Karib dengizi korall riflarida yashovchi yirik baliq, urchish davrida minglab baliq bir joyga to'planadi. Bu to'planish joylaridagi ortiqcha ovlash soni keskin kamaytirgan.",
+   "ru": "Групер Нассау (Epinephelus striatus) — крупная рыба Карибских рифов, собирающаяся тысячами особей во время нереста. Перелов на местах нереста резко сократил популяцию.",
+   "en": "The Nassau Grouper (Epinephelus striatus) is a large Caribbean reef fish that gathers by the thousands at spawning sites. Overfishing at these aggregations has sharply reduced the population."
+  }
+ },
+ {
+  "id": 41,
+  "location": {
+   "lat": -10,
+   "lng": 150
+  },
+  "category": "underwater",
+  "image": "humphead-wrasse.jpg",
+  "video": "https://www.youtube.com/results?search_query=Humphead+Wrasse+Napoleon+fish+documentary",
+  "aliases": "napoleon baliq, humphead wrasse, наполеон рыба",
+  "name": {
+   "uz": "Napoleon baliq",
+   "ru": "Наполеон (губан Маори)",
+   "en": "Humphead Wrasse"
+  },
+  "status": {
+   "uz": "Xavf ostida (endangered)",
+   "ru": "Под угрозой исчезновения",
+   "en": "Endangered"
+  },
+  "description": {
+   "uz": "Napoleon baliq (Cheilinus undulatus) — Hind va Tinch okeanlaridagi korall riflarda yashovchi, boshida do'mboqqa ega yirik baliq. Restoranlarda qimmatbaho taom sifatida talabi yuqori bo'lgani sababli ortiqcha ovlanmoqda, ba'zan portlovchi moddalar bilan.",
+   "ru": "Наполеон, или губан Маори (Cheilinus undulatus) — крупная рыба рифов Индийского и Тихого океанов с выпуклостью на голове. Спрос как на деликатес приводит к перелову, включая незаконный лов взрывчаткой.",
+   "en": "The Humphead Wrasse (Cheilinus undulatus) is a large reef fish with a distinctive head bump. High demand as a restaurant delicacy drives overfishing, including illegal fishing with explosives."
+  }
+ },
+ {
+  "id": 42,
+  "location": {
+   "lat": -20,
+   "lng": 149
+  },
+  "category": "underwater",
+  "image": "dugong.jpg",
+  "video": "https://www.youtube.com/results?search_query=Dugong+documentary",
+  "aliases": "dyugon, dugong, дюгонь",
+  "name": {
+   "uz": "Dyugon",
+   "ru": "Дюгонь",
+   "en": "Dugong"
+  },
+  "status": {
+   "uz": "Zaif (vulnerable)",
+   "ru": "Уязвимый вид",
+   "en": "Vulnerable"
+  },
+  "description": {
+   "uz": "Dyugon (Dugong dugon) — Hind okeani va Tinch okeanining g'arbiy qismidagi issiq qirg'oq suvlarida yashovchi, dengiz o'tlari bilan oziqlanuvchi yirik sutemizuvchi. Dengiz o'tlari maydonlarining yo'qolishi soniga jiddiy ta'sir qilmoqda.",
+   "ru": "Дюгонь (Dugong dugon) — крупное морское млекопитающее, питающееся морскими травами, в тёплых водах Индийского и западной части Тихого океана. Утрата полей морских трав серьёзно влияет на его численность.",
+   "en": "The Dugong (Dugong dugon) is a large seagrass-eating marine mammal in the warm waters of the Indian Ocean and western Pacific. Loss of seagrass meadows is seriously affecting its numbers."
+  }
+ },
+ {
+  "id": 43,
+  "location": {
+   "lat": -9,
+   "lng": -41
+  },
+  "category": "birds",
+  "image": "spixs-macaw.jpg",
+  "video": "https://www.youtube.com/results?search_query=Spix%27s+Macaw+documentary",
+  "aliases": "spiks arasi, spix's macaw, ара спикса",
+  "name": {
+   "uz": "Spiks arasi",
+   "ru": "Ара Спикса",
+   "en": "Spix's Macaw"
+  },
+  "status": {
+   "uz": "Yovvoyi tabiatda yo'q bo'lib ketgan",
+   "ru": "Исчез в дикой природе",
+   "en": "Extinct in the Wild"
+  },
+  "description": {
+   "uz": "Spiks arasi (Cyanopsitta spixii) — Braziliyaning shimoli-sharqidagi Kaatinga o'rmonlarida yashagan, yorqin ko'k patli tutiqush. 2000-yilda yovvoyi tabiatda so'nggi nusxasi ko'rilgandan so'ng, tur yo'q bo'lib ketgan deb e'lon qilingan. 2022-yildan qayta joylashtirilmoqda.",
+   "ru": "Ара Спикса (Cyanopsitta spixii) — ярко-голубой попугай лесов Каатинга на северо-востоке Бразилии. После 2000 года вид объявлен исчезнувшим в природе. С 2022 года птиц возвращают в естественную среду.",
+   "en": "Spix's Macaw (Cyanopsitta spixii) is a vividly blue parrot that once lived in the Caatinga forests of Brazil. Declared extinct in the wild after 2000, captive-bred birds have been reintroduced since 2022."
+  }
+ },
+ {
+  "id": 44,
+  "location": {
+   "lat": -39,
+   "lng": 175.5
+  },
+  "category": "birds",
+  "image": "brown-kiwi.jpg",
+  "video": "https://www.youtube.com/results?search_query=Brown+Kiwi+documentary",
+  "aliases": "jigarrang kivi, kiwi bird, киви",
+  "name": {
+   "uz": "Jigarrang kivi",
+   "ru": "Северный бурый киви",
+   "en": "Brown Kiwi"
+  },
+  "status": {
+   "uz": "Zaif (vulnerable)",
+   "ru": "Уязвимый вид",
+   "en": "Vulnerable"
+  },
+  "description": {
+   "uz": "Jigarrang kivi (Apteryx mantelli) — Yangi Zelandiyaga xos, uchmaydigan, tunda faol qush, mamlakatning milliy ramzi. Yevropaliklar olib kelgan mushuk va sichqonlarga o'xshash yirtqichlar tuxum va jo'jalarini yo'q qilib, sonini kamaytirgan.",
+   "ru": "Северный бурый киви (Apteryx mantelli) — нелетающая ночная птица, эндемик Новой Зеландии и национальный символ страны. Завезённые хищники уничтожают яйца и птенцов, сокращая численность.",
+   "en": "The Brown Kiwi (Apteryx mantelli) is a flightless, nocturnal bird endemic to New Zealand and a national symbol. Predators introduced by Europeans destroy eggs and chicks, reducing its numbers."
+  }
+ },
+ {
+  "id": 45,
+  "location": {
+   "lat": 28.5,
+   "lng": -96.5
+  },
+  "category": "birds",
+  "image": "whooping-crane.jpg",
+  "video": "https://www.youtube.com/results?search_query=Whooping+Crane+documentary",
+  "aliases": "qichqiruvchi turna, whooping crane, американский журавль",
+  "name": {
+   "uz": "Qichqiruvchi turna",
+   "ru": "Американский журавль",
+   "en": "Whooping Crane"
+  },
+  "status": {
+   "uz": "Xavf ostida (endangered)",
+   "ru": "Под угрозой исчезновения",
+   "en": "Endangered"
+  },
+  "description": {
+   "uz": "Qichqiruvchi turna (Grus americana) — Shimoliy Amerikaning eng baland qushi. 1940-yillarda soni atigi 21 taga tushib qolgan edi, ammo muhofaza dasturlari tufayli hozirda 800 dan ortiq qush mavjud — bu tabiatni asrashning eng muvaffaqiyatli hikoyalaridan biri.",
+   "ru": "Американский журавль (Grus americana) — самая высокая птица Северной Америки. В 1940-х его численность упала до 21 особи, но благодаря охране сегодня их более 800 — одна из успешных историй сохранения природы.",
+   "en": "The Whooping Crane (Grus americana) is the tallest bird in North America. Its population fell to just 21 in the 1940s, but conservation has brought it above 800 today — one of conservation's great success stories."
+  }
+ },
+ {
+  "id": 46,
+  "location": {
+   "lat": 26.5,
+   "lng": 71.5
+  },
+  "category": "birds",
+  "image": "great-indian-bustard.jpg",
+  "video": "https://www.youtube.com/results?search_query=Great+Indian+Bustard+documentary",
+  "aliases": "katta hindiston drofasi, great indian bustard, дрофа",
+  "name": {
+   "uz": "Katta Hindiston drofasi",
+   "ru": "Большая индийская дрофа",
+   "en": "Great Indian Bustard"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Katta Hindiston drofasi (Ardeotis nigriceps) — Hindiston va Pokistonning quruq o'tloqlarida yashovchi, dunyodagi eng og'ir uchar qushlardan biri. Elektr liniyalari bilan to'qnashuvi soniga katta zarar yetkazgan. Hozirda atigi 150 ga yaqin qush qolgan.",
+   "ru": "Большая индийская дрофа (Ardeotis nigriceps) — одна из самых тяжёлых летающих птиц, обитающая на лугах Индии и Пакистана. Столкновения с ЛЭП нанесли серьёзный удар. Осталось около 150 птиц.",
+   "en": "The Great Indian Bustard (Ardeotis nigriceps) is one of the heaviest flying birds, living in the grasslands of India and Pakistan. Collisions with power lines have taken a heavy toll. Only about 150 remain today."
+  }
+ },
+ {
+  "id": 47,
+  "location": {
+   "lat": -33,
+   "lng": 149
+  },
+  "category": "birds",
+  "image": "regent-honeyeater.jpg",
+  "video": "https://www.youtube.com/results?search_query=Regent+Honeyeater+documentary",
+  "aliases": "regent asalxo'ri, regent honeyeater, регент медосос",
+  "name": {
+   "uz": "Regent asalxo'ri",
+   "ru": "Регент-медосос",
+   "en": "Regent Honeyeater"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Regent asalxo'ri (Anthochaera phrygia) — Avstraliyaning janubi-sharqidagi eukalipt o'rmonlarida yashovchi kichik qush. Yashash muhitining 90% dan ortig'i yo'qolishi soni keskin qisqarishiga olib kelgan — atigi bir necha yuz qush qolgan.",
+   "ru": "Регент-медосос (Anthochaera phrygia) — небольшая птица эвкалиптовых лесов юго-востока Австралии. Утрата более 90% среды обитания резко сократила его численность — осталось лишь несколько сотен птиц.",
+   "en": "The Regent Honeyeater (Anthochaera phrygia) is a small bird of southeastern Australia's eucalypt forests. Loss of over 90% of its habitat has driven a sharp decline, leaving only a few hundred birds."
+  }
+ },
+ {
+  "id": 48,
+  "location": {
+   "lat": -8.2,
+   "lng": 114.9
+  },
+  "category": "birds",
+  "image": "bali-myna.jpg",
+  "video": "https://www.youtube.com/results?search_query=Bali+Myna+documentary",
+  "aliases": "bali mynasi, bali myna, балийская майна",
+  "name": {
+   "uz": "Bali mynasi",
+   "ru": "Балийская майна",
+   "en": "Bali Myna"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida (critically endangered)",
+   "ru": "В критической опасности",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Bali mynasi (Leucopsar rothschildi) — faqat Indoneziyaning Bali orolida yashovchi, oppoq patli qush. Uy qushi sifatida saqlash uchun noqonuniy tutilishi tabiiy populyatsiyasini deyarli yo'q qilib yuborgan. Hozirda yovvoyi tabiatda 100 dan kam qolgan.",
+   "ru": "Балийская майна (Leucopsar rothschildi) обитает только на Бали, отличается белым оперением. Незаконный отлов для продажи почти уничтожил природную популяцию. В дикой природе осталось менее 100 особей.",
+   "en": "The Bali Myna (Leucopsar rothschildi) lives only on Bali and is known for its pure white plumage. Illegal capture for the pet trade has nearly wiped out its natural population. Fewer than 100 remain in the wild."
+  }
+ },
+ {
+  "id": 49,
+  "location": {
+   "lat": -3,
+   "lng": -60
+  },
+  "category": "birds",
+  "image": "harpy-eagle.jpg",
+  "video": "https://www.youtube.com/results?search_query=Harpy+Eagle+documentary",
+  "aliases": "garpiya burguti, harpy eagle, гарпия",
+  "name": {
+   "uz": "Garpiya burguti",
+   "ru": "Гарпия",
+   "en": "Harpy Eagle"
+  },
+  "status": {
+   "uz": "Yaqin xavf ostida",
+   "ru": "Близка к уязвимому положению",
+   "en": "Near Threatened"
+  },
+  "description": {
+   "uz": "Garpiya burguti (Harpia harpyja) — Markaziy va Janubiy Amerika tropik o'rmonlarida yashovchi, dunyodagi eng kuchli burgutlardan biri. Uning panjalari ayiq panjasidan ham kattaroq. Amazoniya o'rmonlarining kesilishi sonini asta-sekin kamaytirmoqda.",
+   "ru": "Гарпия (Harpia harpyja) — один из самых мощных орлов, обитающий в тропических лесах Центральной и Южной Америки. Её когти крупнее медвежьих. Вырубка лесов Амазонии сокращает её численность.",
+   "en": "The Harpy Eagle (Harpia harpyja) is one of the most powerful eagles, living in the tropical forests of Central and South America. Its talons are larger than a bear's claws. Amazon deforestation is steadily reducing its numbers."
+  }
+ },
+ {
+  "id": 50,
+  "location": {
+   "lat": 70,
+   "lng": -100
+  },
+  "category": "birds",
+  "image": "snowy-owl.jpg",
+  "video": "https://www.youtube.com/results?search_query=Snowy+Owl+documentary",
+  "aliases": "qorbo'ron boyqushi, snowy owl, белая сова",
+  "name": {
+   "uz": "Qorbo'ron boyqushi",
+   "ru": "Белая сова",
+   "en": "Snowy Owl"
+  },
+  "status": {
+   "uz": "Zaif (vulnerable)",
+   "ru": "Уязвимый вид",
+   "en": "Vulnerable"
+  },
+  "description": {
+   "uz": "Qorbo'ron boyqushi (Bubo scandiacus) — Arktikaning tundra hududlariga xos, oq patli yirik boyqush turi. Kunduzi ham faol bo'lib ov qiladi. Tundraning erishi va lemmingi sonining beqarorligi uning kelajagiga tahdid solmoqda.",
+   "ru": "Белая сова (Bubo scandiacus) — крупная сова тундры Арктики с белым оперением. Активно охотится и днём. Таяние тундры и нестабильность численности леммингов угрожают её будущему.",
+   "en": "The Snowy Owl (Bubo scandiacus) is a large owl of the Arctic tundra with white plumage. It actively hunts during daylight too. Melting tundra and unstable lemming populations threaten its future."
+  }
+ },
+ {
+  "id": 51,
+  "location": {
+   "lat": 41,
+   "lng": 61
+  },
+  "category": "animals",
+  "image": "bukhara-deer.jpg",
+  "video": "",
+  "aliases": "buxoro bug'usi, bukhara deer, бухарский олень",
+  "name": {
+   "uz": "Buxoro bug'usi",
+   "ru": "Бухарский олень",
+   "en": "Bukhara Deer"
+  },
+  "status": {
+   "uz": "Yo'qolib ketish xavfi ostida",
+   "ru": "Под угрозой исчезновения",
+   "en": "Endangered"
+  },
+  "description": {
+   "uz": "Buxoro bug'usi Markaziy Osiyodagi Amudaryo bo'yi to'qayzorlarining noyob turi. O'zbekistonda uning yashash muhiti to'qayzorlarning qisqarishi va suv rejimining o'zgarishi sabab muhofazaga muhtoj.",
+   "ru": "Бухарский олень — редкий вид тугайных лесов Центральной Азии. В Узбекистане он нуждается в охране из-за сокращения тугайных местообитаний и изменения водного режима.",
+   "en": "The Bukhara deer is a rare species of Central Asian tugai forests. In Uzbekistan it needs protection because of habitat loss and changes in river water regimes."
+  }
+ },
+ {
+  "id": 52,
+  "location": {
+   "lat": 40,
+   "lng": 63
+  },
+  "category": "animals",
+  "image": "goitered-gazelle.jpg",
+  "video": "",
+  "aliases": "jayron, goitered gazelle, джейран",
+  "name": {
+   "uz": "Jayron",
+   "ru": "Джейран",
+   "en": "Goitered Gazelle"
+  },
+  "status": {
+   "uz": "Zaif va muhofazaga muhtoj",
+   "ru": "Уязимый вид",
+   "en": "Vulnerable"
+  },
+  "description": {
+   "uz": "Jayron O'zbekiston cho'l va yarim cho'llarida uchraydigan noyob tuyoqli hayvon. Yashash joylarining bo'linishi, noqonuniy ov va suv manbalarining kamayishi uning asosiy xavflaridir.",
+   "ru": "Джейран — редкое копытное пустынь и полупустынь Узбекистана. Основные угрозы — фрагментация местообитаний, браконьерство и сокращение водных ресурсов.",
+   "en": "The goitered gazelle is a rare ungulate of Uzbekistan's deserts and semi-deserts. Habitat fragmentation, poaching and reduced water availability are major threats."
+  }
+ },
+ {
+  "id": 53,
+  "location": {
+   "lat": 41,
+   "lng": 64
+  },
+  "category": "birds",
+  "image": "saker-falcon.jpg",
+  "video": "",
+  "aliases": "lochin, saker falcon, балобан",
+  "name": {
+   "uz": "Baloban lochini",
+   "ru": "Балобан",
+   "en": "Saker Falcon"
+  },
+  "status": {
+   "uz": "Yo'qolib ketish xavfi ostida",
+   "ru": "Под угрозой исчезновения",
+   "en": "Endangered"
+  },
+  "description": {
+   "uz": "Baloban lochini O'zbekiston hududidan migratsiya qiluvchi va ayrim joylarda uchraydigan yirtqich qush. Noqonuniy tutish, yashash joylarining o'zgarishi va o'lja bazasining kamayishi xavf tug'diradi.",
+   "ru": "Балобан мигрирует через территорию Узбекистана и встречается в отдельных районах. Ему угрожают незаконный отлов, изменение местообитаний и сокращение кормовой базы.",
+   "en": "The Saker Falcon migrates through Uzbekistan and occurs in some areas. Illegal trapping, habitat change and reduced prey availability threaten the species."
+  }
+ },
+ {
+  "id": 54,
+  "location": {
+   "lat": 40.5,
+   "lng": 65
+  },
+  "category": "birds",
+  "image": "little-bustard.jpg",
+  "video": "",
+  "aliases": "yo'rg'a tuvaloq, houbara, дрофа",
+  "name": {
+   "uz": "Yo'rg'a tuvaloq",
+   "ru": "Стрепет",
+   "en": "Little Bustard"
+  },
+  "status": {
+   "uz": "Yo'qolib borayotgan",
+   "ru": "Исчезающий",
+   "en": "Threatened"
+  },
+  "description": {
+   "uz": "Yo'rg'a tuvaloq O'zbekistonning ochiq dasht va cho'l landshaftlarida uchrashi mumkin bo'lgan noyob qushlardan. Migratsiya yo'llaridagi bezovtalik, yashash joylarining o'zgarishi va ov bosimi xavf tug'diradi.",
+   "ru": "Стрепет — редкая птица открытых степных и пустынных ландшафтов, встречающаяся в регионе Узбекистана. Угрозы включают нарушение миграционных путей, изменение местообитаний и охотничье давление.",
+   "en": "The Little Bustard is a rare bird of open steppe and desert landscapes in the Uzbekistan region. Disturbance along migration routes, habitat change and hunting pressure are threats."
+  }
+ },
+ {
+  "id": 55,
+  "location": {
+   "lat": 41.5,
+   "lng": 60.5
+  },
+  "category": "underwater",
+  "image": "amu-darya-shovelnose.jpg",
+  "video": "",
+  "aliases": "amudaryo ship, amu darya shovelnose, псефурс",
+  "name": {
+   "uz": "Amudaryo kurakburuni",
+   "ru": "Амударьинский лопатонос",
+   "en": "Amu Darya Shovelnose"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida",
+   "ru": "На грани исчезновения",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Amudaryo kurakburunlari Amudaryo havzasining endemik baliqlaridir. Daryo oqimining o'zgarishi, suv olish, ifloslanish va yashash joylarining buzilishi sabab juda katta xavf ostida.",
+   "ru": "Лопатоносы Амударьи — эндемичные рыбы бассейна Амударьи. Они находятся под сильной угрозой из-за изменения стока, водозабора, загрязнения и разрушения местообитаний.",
+   "en": "The Amu Darya shovelnose is an endemic fish of the Amu Darya basin. Altered river flow, water extraction, pollution and habitat degradation pose severe threats."
+  }
+ },
+ {
+  "id": 56,
+  "location": {
+   "lat": 41.3,
+   "lng": 60.8
+  },
+  "category": "underwater",
+  "image": "small-amu-darya-shovelnose.jpg",
+  "video": "",
+  "aliases": "small amu darya shovelnose, kichik kurakburun",
+  "name": {
+   "uz": "Kichik Amudaryo kurakburuni",
+   "ru": "Малый амударьинский лопатонос",
+   "en": "Small Amu Darya Shovelnose"
+  },
+  "status": {
+   "uz": "Jiddiy xavf ostida",
+   "ru": "Критическая опасность",
+   "en": "Critically Endangered"
+  },
+  "description": {
+   "uz": "Bu Amudaryo havzasiga xos juda noyob baliq. Daryolarning tabiiy oqimi buzilishi va suv ekotizimining o'zgarishi uning saqlanib qolishiga jiddiy ta'sir qiladi.",
+   "ru": "Это крайне редкая рыба бассейна Амударьи. Нарушение естественного стока и изменение водной экосистемы серьёзно влияют на её выживание.",
+   "en": "This is an extremely rare fish of the Amu Darya basin. Disruption of natural river flow and changes to aquatic ecosystems seriously affect its survival."
+  }
+ },
+ {
+  "id": 57,
+  "location": {
+   "lat": 40,
+   "lng": 67
+  },
+  "category": "plants",
+  "image": "rare-tulip.jpg",
+  "video": "",
+  "aliases": "piyoz, tulip, lola, тюльпан",
+  "name": {
+   "uz": "Noyob lola turlari",
+   "ru": "Редкие виды тюльпанов",
+   "en": "Rare Tulip Species"
+  },
+  "status": {
+   "uz": "Mintaqada muhofazaga muhtoj",
+   "ru": "Нуждаются в охране",
+   "en": "Conservation concern"
+  },
+  "description": {
+   "uz": "O'zbekiston tog'lari va dashtlarida uchraydigan ayrim yovvoyi lola turlari yashash muhitining buzilishi va nazoratsiz terib ketilishi sabab muhofazaga muhtoj.",
+   "ru": "Некоторые дикие виды тюльпанов гор и степей Узбекистана нуждаются в охране из-за разрушения местообитаний и неконтролируемого сбора.",
+   "en": "Some wild tulip species of Uzbekistan's mountains and steppes need protection because of habitat degradation and uncontrolled collection."
+  }
+ },
+ {
+  "id": 58,
+  "location": {
+   "lat": 39.5,
+   "lng": 68
+  },
+  "category": "plants",
+  "image": "zeravshan-juniper.jpg",
+  "video": "",
+  "aliases": "archa, juniper, можжевельник",
+  "name": {
+   "uz": "Zarafshon archasi",
+   "ru": "Зеравшанский можжевельник",
+   "en": "Zeravshan Juniper"
+  },
+  "status": {
+   "uz": "Muhayyo muhitni saqlash zarur",
+   "ru": "Требует охраны местообитаний",
+   "en": "Habitat conservation needed"
+  },
+  "description": {
+   "uz": "Zarafshon archasi O'zbekiston tog' ekotizimlarining muhim daraxtlaridan. Tog' yonbag'irlaridagi eroziya, kesish va iqlim bosimi tabiiy populyatsiyalarga zarar yetkazishi mumkin.",
+   "ru": "Зеравшанский можжевельник — важное дерево горных экосистем Узбекистана. Эрозия склонов, вырубка и климатические факторы могут вредить природным популяциям.",
+   "en": "Zeravshan juniper is an important tree of Uzbekistan's mountain ecosystems. Slope erosion, cutting and climate pressures can harm natural populations."
+  }
+ },
+ {
+  "id": 59,
+  "location": {
+   "lat": 41,
+   "lng": 70
+  },
+  "category": "animals",
+  "image": "argali.jpg",
+  "video": "",
+  "aliases": "argali, arxar, архар",
+  "name": {
+   "uz": "Arxar",
+   "ru": "Архар",
+   "en": "Argali"
+  },
+  "status": {
+   "uz": "Mintaqada xavf ostida",
+   "ru": "Региональная угроза",
+   "en": "Regionally threatened"
+  },
+  "description": {
+   "uz": "Arxar O'zbekistonning tog'li hududlarida uchraydigan yirik yovvoyi qo'y. Noqonuniy ov, yaylov bosimi va yashash muhitining bo'linishi xavf tug'diradi.",
+   "ru": "Архар — крупный дикий баран горных районов Узбекистана. Ему угрожают браконьерство, нагрузка на пастбища и фрагментация местообитаний.",
+   "en": "Argali is a large wild sheep of Uzbekistan's mountain regions. Poaching, grazing pressure and habitat fragmentation are threats."
+  }
+ },
+ {
+  "id": 60,
+  "location": {
+   "lat": 41.3,
+   "lng": 69.3
+  },
+  "category": "birds",
+  "image": "black-stork.jpg",
+  "video": "",
+  "aliases": "qora laylak, black stork, черный аист",
+  "name": {
+   "uz": "Qora laylak",
+   "ru": "Чёрный аист",
+   "en": "Black Stork"
+  },
+  "status": {
+   "uz": "Muhofazaga muhtoj",
+   "ru": "Нуждается в охране",
+   "en": "Conservation concern"
+  },
+  "description": {
+   "uz": "Qora laylak O'zbekistonning tog' vodiylari va suv bo'ylarida uchraydigan kamyob qush. Daryo bo'yidagi yashash joylarining buzilishi va bezovtalik asosiy xavflardan.",
+   "ru": "Чёрный аист — редкая птица горных долин и водоёмов Узбекистана. Основные угрозы — разрушение прибрежных местообитаний и беспокойство.",
+   "en": "The Black Stork is a rare bird of Uzbekistan's mountain valleys and wetlands. Habitat disturbance and degradation of riverside areas are major threats."
+  }
+ },
+ {
+  "id": 61,
+  "location": {
+   "lat": 40,
+   "lng": 67.5
+  },
+  "category": "underwater",
+  "image": "aral-trout.jpg",
+  "video": "",
+  "aliases": "aral trout, forel, форель",
+  "name": {
+   "uz": "Amudaryo tog' foreli",
+   "ru": "Амударьинская форель",
+   "en": "Amu Darya Trout"
+  },
+  "status": {
+   "uz": "Mahalliy populyatsiyalari xavf ostida",
+   "ru": "Региональная угроза",
+   "en": "Regionally threatened"
+  },
+  "description": {
+   "uz": "Tog' daryolaridagi ayrim forel populyatsiyalari suv rejimining o'zgarishi, ifloslanish va daryo yashash muhitining buzilishidan zarar ko'radi.",
+   "ru": "Некоторые популяции форели горных рек страдают от изменения водного режима, загрязнения и деградации речных местообитаний.",
+   "en": "Some trout populations in mountain rivers are affected by altered water regimes, pollution and degradation of river habitats."
+  }
+ },
+ {
+  "id": 62,
+  "location": {
+   "lat": 41.6,
+   "lng": 70.4
+  },
+  "category": "animals",
+  "image": "tian-shan-brown-bear.jpg",
+  "video": "",
+  "aliases": "qo'ng'ir ayiq, tyanshan qo'ng'ir ayig'i, ayiq, brown bear, tian shan brown bear, бурый медведь, тяньшанский бурый медведь, медведь",
+  "name": {
+   "uz": "Qo'ng'ir ayiq (Tyanshan qo'ng'ir ayig'i)",
+   "ru": "Бурый медведь (тяньшанский)",
+   "en": "Brown Bear (Tian Shan)"
+  },
+  "status": {
+   "uz": "Xavotir tug'dirmaydi (IUCN: LC) — tur darajasida; Tyanshan populyatsiyasi alohida baholanmagan",
+   "ru": "Наименьшая озабоченность (IUCN: LC) — на уровне вида; тяньшанская популяция отдельно не оценивалась",
+   "en": "Least Concern (IUCN: LC) — species level; the Tian Shan population is not assessed separately"
+  },
+  "description": {
+   "uz": "Qo'ng'ir ayiq Yevroosiyo va Shimoliy Amerikada keng tarqalgan yirik hamma narsa bilan oziqlanuvchi yirtqich. O'zbekistonda uning Tyanshan populyatsiyasi g'arbiy Tyan-Shan tog' o'rmonlari va subalp o'tloqlarida uchraydi. Asosiy xavflar — yashash joylarining qisqarishi va noqonuniy ov.",
+   "ru": "Бурый медведь — крупный всеядный хищник, широко распространённый в Евразии и Северной Америке. В Узбекистане тяньшанская популяция встречается в горных лесах и субальпийских лугах западного Тянь-Шаня. Основные угрозы — сокращение мест обитания и незаконная охота.",
+   "en": "The brown bear is a large omnivorous carnivore widespread across Eurasia and North America. In Uzbekistan the Tian Shan population occurs in the mountain forests and subalpine meadows of the western Tian Shan. The main threats are habitat loss and illegal hunting."
+  }
+ },
+ {
+  "id": 63,
+  "location": {
+   "lat": 41.8,
+   "lng": 70.2
+  },
+  "category": "animals",
+  "image": "menzbier-marmot.jpg",
+  "video": "",
+  "aliases": "menzbir sug'uri, sug'ur, menzbier's marmot, menzbieri marmot, сурок мензбира, сурок",
+  "name": {
+   "uz": "Menzbir sug'uri",
+   "ru": "Сурок Мензбира",
+   "en": "Menzbier's Marmot"
+  },
+  "status": {
+   "uz": "Zaif (IUCN: VU)",
+   "ru": "Уязвимый (IUCN: VU)",
+   "en": "Vulnerable (IUCN: VU)"
+  },
+  "description": {
+   "uz": "Menzbir sug'uri g'arbiy Tyan-Shan tog'larining endemik kemiruvchisi bo'lib, alp va subalp o'tloqlarida yashaydi, qishda uyquga ketadi. Soniga yaylov chorvachiligi bosimi, ov va yashash joylarining buzilishi ta'sir qiladi. O'zbekiston Qizil kitobining 2019-yilgi nashriga kiritilgan.",
+   "ru": "Сурок Мензбира — эндемик западного Тянь-Шаня, обитает на альпийских и субальпийских лугах, зимой впадает в спячку. На численность влияют выпас скота, охота и деградация мест обитания. Внесён в Красную книгу Узбекистана (издание 2019 г.).",
+   "en": "Menzbier's marmot is an endemic rodent of the western Tian Shan, living in alpine and subalpine meadows and hibernating in winter. Its numbers are affected by livestock grazing, hunting and habitat degradation. It is listed in the Red Data Book of Uzbekistan (2019 edition)."
+  }
+ },
+ {
+  "id": 64,
+  "location": {
+   "lat": 41.2,
+   "lng": 70
+  },
+  "category": "animals",
+  "image": "turkestan-lynx.jpg",
+  "video": "",
+  "aliases": "turkiston silovsini, silovsin, turkestan lynx, central asian lynx, туркестанская рысь, рысь",
+  "name": {
+   "uz": "Turkiston silovsini",
+   "ru": "Туркестанская рысь",
+   "en": "Turkestan Lynx"
+  },
+  "status": {
+   "uz": "Xavotir tug'dirmaydi (IUCN: LC) — tur darajasida (Lynx lynx); kenja tur alohida baholanmagan",
+   "ru": "Наименьшая озабоченность (IUCN: LC) — на уровне вида (Lynx lynx); подвид отдельно не оценивался",
+   "en": "Least Concern (IUCN: LC) — species level (Lynx lynx); the subspecies is not assessed separately"
+  },
+  "description": {
+   "uz": "Turkiston silovsini Yevroosiyo silovsinining Markaziy Osiyo tog'larida yashovchi kenja turi. Tog' o'rmonlari va toshloq yonbag'irlarda yolg'iz yashaydi; asosan quyonlar, kemiruvchilar va yosh tuyoqlilar bilan oziqlanadi. Yashash joylarining buzilishi va ov xavf tug'diradi.",
+   "ru": "Туркестанская рысь — подвид обыкновенной рыси, обитающий в горах Центральной Азии. Ведёт одиночный образ жизни в горных лесах и на каменистых склонах; питается зайцами, грызунами и молодыми копытными. Угрозы — деградация мест обитания и охота.",
+   "en": "The Turkestan lynx is a subspecies of the Eurasian lynx living in the mountains of Central Asia. It lives alone in mountain forests and rocky slopes, feeding on hares, rodents and young ungulates. Habitat degradation and hunting are the main threats."
+  }
+ },
+ {
+  "id": 65,
+  "location": {
+   "lat": 37.9,
+   "lng": 67.5
+  },
+  "category": "animals",
+  "image": "markhor.jpg",
+  "video": "",
+  "aliases": "morxo'r, markhur, markhor, винторогий козёл, мархур, горный козёл",
+  "name": {
+   "uz": "Morxo'r",
+   "ru": "Винторогий козёл (мархур)",
+   "en": "Markhor"
+  },
+  "status": {
+   "uz": "Tahdidga yaqin (IUCN: NT)",
+   "ru": "Близкий к угрожаемому (IUCN: NT)",
+   "en": "Near Threatened (IUCN: NT)"
+  },
+  "description": {
+   "uz": "Morxo'r — spiral shaklda burama shoxli yirik yovvoyi echki, Pokistonning milliy hayvoni. Tog'li hududlarda (Pokiston, Afg'oniston, Tojikiston, Turkmaniston) tarqalgan. Asosiy xavflar — brakonyerlik va chorva bilan yaylov uchun raqobat.",
+   "ru": "Винторогий козёл (мархур) — крупный дикий козёл со спирально закрученными рогами, национальное животное Пакистана. Распространён в горных районах Пакистана, Афганистана, Таджикистана и Туркменистана. Основные угрозы — браконьерство и конкуренция со скотом за пастбища.",
+   "en": "The markhor is a large wild goat with spiral-twisted horns and the national animal of Pakistan. It occurs in mountain areas of Pakistan, Afghanistan, Tajikistan and Turkmenistan. Poaching and competition with livestock for pasture are the main threats."
+  }
+ },
+ {
+  "id": 66,
+  "location": {
+   "lat": 35.6,
+   "lng": 61.9
+  },
+  "category": "animals",
+  "image": "turkmenian-kulan.jpg",
+  "video": "",
+  "aliases": "turkman quloni, kulan, turkmenian kulan, asiatic wild ass, туркменский кулан, кулан, дикий осёл",
+  "name": {
+   "uz": "Turkman quloni",
+   "ru": "Туркменский кулан",
+   "en": "Turkmenian Kulan"
+  },
+  "status": {
+   "uz": "Tahdidga yaqin (IUCN: NT) — tur darajasida (Equus hemionus); kenja tur alohida baholanmagan",
+   "ru": "Близкий к угрожаемому (IUCN: NT) — на уровне вида (Equus hemionus); подвид отдельно не оценивался",
+   "en": "Near Threatened (IUCN: NT) — species level (Equus hemionus); the subspecies is not assessed separately"
+  },
+  "description": {
+   "uz": "Kulan Markaziy Osiyo cho'llari va yarim cho'llarining yovvoyi otsimon hayvoni. Turkmanistonda (Badxiz) eng yirik populyatsiyasi saqlangan; tarixan O'zbekiston cho'llarida ham tarqalgan, ammo XIX asr oxiri – XX asr boshlarida bu hududdan yo'qolgan; so'nggi yillarda Turkmanistondan o'tib kirib qolish holatlari qayd etilgan. Xavflar — ov, suv manbalarining yo'qolishi va yashash joylarining parchalanishi.",
+   "ru": "Кулан — дикий представитель семейства лошадиных пустынь и полупустынь Центральной Азии. Крупнейшая популяция сохранилась в Туркменистане (Бадхыз); исторически вид обитал и в пустынях Узбекистана, но исчез с её территории в конце XIX — начале XX века; в последние годы фиксируются заходы животных. Угрозы — охота, исчезновение водопоев и фрагментация мест обитания.",
+   "en": "The kulan is a wild equid of the deserts and semi-deserts of Central Asia. The largest population survives in Turkmenistan (Badkhyz); historically the species also lived in the deserts of Uzbekistan but disappeared from its territory in the late 19th–early 20th century; occasional incursions have been recorded in recent years. Threats are hunting, loss of water sources and habitat fragmentation."
+  }
+ },
+ {
+  "id": 67,
+  "location": {
+   "lat": 43.5,
+   "lng": 56.5
+  },
+  "category": "animals",
+  "image": "saiga-antelope.jpg",
+  "video": "",
+  "aliases": "sayg'oq, saygak, saiga, saiga antelope, сайгак, сайга",
+  "name": {
+   "uz": "Sayg'oq",
+   "ru": "Сайгак",
+   "en": "Saiga Antelope"
+  },
+  "status": {
+   "uz": "Tahdidga yaqin (IUCN: NT)",
+   "ru": "Близкий к угрожаемому (IUCN: NT)",
+   "en": "Near Threatened (IUCN: NT)"
+  },
+  "description": {
+   "uz": "Sayg'oq — shishgan, xartumsimon burni bilan ajraladigan dasht va cho'l antilopasi. O'zbekistonda Ustyurt platosida va Orol bo'yida uchraydi (Ustyurt populyatsiyasi Qozog'iston bilan umumiy); O'zbekiston Qizil kitobiga kiritilgan. 2015-yilda Qozog'istonda yuqumli kasallikdan ommaviy qirilish yuz bergan; hozir IUCN bo'yicha «Tahdidga yaqin» (NT) maqomida.",
+   "ru": "Сайгак — антилопа степей и полупустынь с характерным вздутым хоботообразным носом. В Узбекистане встречается на Устюрте и в Приаралье (устюртская популяция общая с Казахстаном); внесён в Красную книгу Узбекистана. В 2015 году в Казахстане произошёл массовый падёж от инфекции; сейчас вид имеет статус МСОП «Близкий к угрожаемому» (NT).",
+   "en": "The saiga is a steppe and semi-desert antelope with a distinctive swollen, trunk-like nose. In Uzbekistan it occurs on Ustyurt and in the Aral region (the Ustyurt population is shared with Kazakhstan) and is listed in the Red Data Book of Uzbekistan. A mass die-off from infection occurred in Kazakhstan in 2015; the species is now assessed as Near Threatened (NT) by IUCN."
+  }
+ },
+ {
+  "id": 68,
+  "location": {
+   "lat": 41.5,
+   "lng": 63.5
+  },
+  "category": "animals",
+  "image": "sand-cat.jpg",
+  "video": "",
+  "aliases": "qum mushugi, barxan mushugi, sand cat, sand dune cat, барханный кот, песчаный кот",
+  "name": {
+   "uz": "Qum mushugi (Barxan mushugi)",
+   "ru": "Барханный кот",
+   "en": "Sand Cat"
+  },
+  "status": {
+   "uz": "Xavotir tug'dirmaydi (IUCN: LC)",
+   "ru": "Наименьшая озабоченность (IUCN: LC)",
+   "en": "Least Concern (IUCN: LC)"
+  },
+  "description": {
+   "uz": "Qum mushugi asosan cho'llarda yashaydigan yagona mushuk turi: oyoq tagidagi qalin tuklar uni qaynoq qumda yurishga moslashtirgan. O'zbekistonda Qizilqum va Ustyurt cho'llarida uchraydi; kemiruvchilar, kaltakesaklar va ilonlar bilan oziqlanadi. O'zbekiston Qizil kitobining 2019-yilgi nashriga kiritilgan.",
+   "ru": "Барханный кот — единственный вид кошачьих, обитающий преимущественно в настоящих пустынях; густое опушение лап помогает ему ходить по раскалённому песку. В Узбекистане встречается в Кызылкуме и на Устюрте; питается грызунами, ящерицами и змеями. Внесён в Красную книгу Узбекистана (издание 2019 г.).",
+   "en": "The sand cat is the only felid living mainly in true deserts; thick fur on its paws lets it walk on hot sand. In Uzbekistan it occurs in the Kyzylkum and Ustyurt deserts, feeding on rodents, lizards and snakes. It is listed in the Red Data Book of Uzbekistan (2019 edition)."
+  }
+ },
+ {
+  "id": 69,
+  "location": {
+   "lat": 43,
+   "lng": 56.8
+  },
+  "category": "animals",
+  "image": "caracal.jpg",
+  "video": "",
+  "aliases": "qoraquloq, turkman qoraqulog'i, caracal, asiatic caracal, desert lynx, каракал, степная рысь",
+  "name": {
+   "uz": "Qoraquloq (Turkman qoraqulog'i)",
+   "ru": "Каракал (туркменский)",
+   "en": "Caracal (Asiatic)"
+  },
+  "status": {
+   "uz": "Xavotir tug'dirmaydi (IUCN: LC) — tur darajasida (Caracal caracal)",
+   "ru": "Наименьшая озабоченность (IUCN: LC) — на уровне вида (Caracal caracal)",
+   "en": "Least Concern (IUCN: LC) — species level (Caracal caracal)"
+  },
+  "description": {
+   "uz": "Qoraquloq uzun, qora tutamli quloqlari bilan ajraladigan o'rta kattalikdagi mushuk. O'zbekistonda Ustyurt platosi va Quyi Amudaryo atrofidagi cho'l hududlarda uchraydi (turkman kenja turi); qushlar, kemiruvchilar va quyonlar bilan oziqlanadi. O'zbekiston Qizil kitobining 2019-yilgi nashriga kiritilgan.",
+   "ru": "Каракал — кошка средних размеров с длинными ушами и чёрными кисточками на них. В Узбекистане встречается на плато Устюрт и в пустынях нижнего течения Амударьи (туркменский подвид); питается птицами, грызунами и зайцами. Внесён в Красную книгу Узбекистана (издание 2019 г.).",
+   "en": "The caracal is a medium-sized cat with long ears tipped by black tufts. In Uzbekistan it occurs on the Ustyurt plateau and in the deserts of the lower Amu Darya (Turkmenian subspecies), hunting birds, rodents and hares. It is listed in the Red Data Book of Uzbekistan (2019 edition)."
+  }
+ },
+ {
+  "id": 70,
+  "location": {
+   "lat": 40,
+   "lng": 66.5
+  },
+  "category": "animals",
+  "image": "eurasian-otter.jpg",
+  "video": "",
+  "aliases": "suvsar, daryo suvsari, eurasian otter, european otter, otter, выдра, речная выдра, среднеазиатская выдра",
+  "name": {
+   "uz": "Suvsar (daryo suvsari)",
+   "ru": "Выдра (речная)",
+   "en": "Eurasian Otter"
+  },
+  "status": {
+   "uz": "Tahdidga yaqin (IUCN: NT)",
+   "ru": "Близкий к угрожаемому (IUCN: NT)",
+   "en": "Near Threatened (IUCN: NT)"
+  },
+  "description": {
+   "uz": "Daryo suvsari toza oqar suvlar va ko'llar bo'yida yashaydi, asosan baliq bilan oziqlanadi. Suv ifloslanishi, daryo sohillarining o'zgarishi va ov uning sonini kamaytirgan. IUCN bo'yicha «Tahdidga yaqin» (NT) maqomida.",
+   "ru": "Речная выдра обитает по берегам чистых проточных рек и озёр и питается в основном рыбой. Загрязнение воды, изменение речных берегов и охота сократили её численность. Имеет статус МСОП «Близкий к угрожаемому» (NT).",
+   "en": "The Eurasian otter lives along clean rivers and lakes and feeds mainly on fish. Water pollution, changes to riverbanks and hunting have reduced its numbers. It is assessed as Near Threatened (NT) by IUCN."
+  }
+ },
+ {
+  "id": 71,
+  "location": {
+   "lat": 41,
+   "lng": 64.5
+  },
+  "category": "animals",
+  "image": "marbled-polecat.jpg",
+  "video": "",
+  "aliases": "ola sassiqko'zan, perevyazka, marbled polecat, перевязка, пятнистый хорёк",
+  "name": {
+   "uz": "Ola sassiqko'zan",
+   "ru": "Перевязка",
+   "en": "Marbled Polecat"
+  },
+  "status": {
+   "uz": "Zaif (IUCN: VU)",
+   "ru": "Уязвимый (IUCN: VU)",
+   "en": "Vulnerable (IUCN: VU)"
+  },
+  "description": {
+   "uz": "Ola sassiqko'zan — orqasi sariq-oq va qo'ng'ir dog'lar bilan qoplangan kichik yirtqich. Cho'l va dasht hududlarida kemiruvchilar hamda kaltakesaklar bilan oziqlanadi, ularning inlaridan foydalanadi. O'zbekiston Qizil kitobining 2019-yilgi nashriga qayta kiritilgan; IUCN bo'yicha «Zaif» (VU).",
+   "ru": "Перевязка — небольшой хищник с пёстрой окраской спины из жёлто-белых и бурых пятен. В пустынях и степях питается грызунами и ящерицами, использует их норы. Вновь включена в Красную книгу Узбекистана (издание 2019 г.); статус МСОП — «Уязвимый» (VU).",
+   "en": "The marbled polecat is a small carnivore with a mottled back of yellowish-white and brown patches. In deserts and steppes it feeds on rodents and lizards and uses their burrows. It was re-included in the Red Data Book of Uzbekistan (2019 edition) and is Vulnerable (VU) on the IUCN Red List."
+  }
+ },
+ {
+  "id": 72,
+  "location": {
+   "lat": 41.5,
+   "lng": 70
+  },
+  "category": "animals",
+  "image": "pallas-cat.jpg",
+  "video": "",
+  "aliases": "manul, pallas mushugi, cho'l mushugi, pallas's cat, manul cat, манул, палласов кот",
+  "name": {
+   "uz": "Manul (Pallas mushugi)",
+   "ru": "Манул",
+   "en": "Pallas's Cat (Manul)"
+  },
+  "status": {
+   "uz": "Xavotir tug'dirmaydi (IUCN: LC)",
+   "ru": "Наименьшая озабоченность (IUCN: LC)",
+   "en": "Least Concern (IUCN: LC)"
+  },
+  "description": {
+   "uz": "Manul — zich uzun mo'ynali, yuzi yassi va kichik quloqli yovvoyi mushuk; tog'li dasht va toshloq hududlarda yashaydi, asosan pikalar va kemiruvchilar bilan oziqlanadi. O'zbekistonda juda kam uchraydi, tarqalishi yetarlicha o'rganilmagan. O'zbekiston Qizil kitobining 2019-yilgi nashriga kiritilgan; IUCN: LC (2020).",
+   "ru": "Манул — дикая кошка с густым длинным мехом, плоским лицом и небольшими ушами; обитает в горных степях и на каменистых участках, питается в основном пищухами и грызунами. В Узбекистане встречается очень редко, распространение изучено недостаточно. Внесён в Красную книгу Узбекистана (издание 2019 г.); МСОП: LC (2020).",
+   "en": "Pallas's cat is a wild cat with dense long fur, a flat face and small ears; it lives in mountain steppe and rocky terrain, feeding mainly on pikas and rodents. In Uzbekistan it is very rare and its distribution is poorly known. It is listed in the Red Data Book of Uzbekistan (2019 edition); IUCN: LC (2020)."
+  }
+ },
+ {
+  "id": 73,
+  "location": {
+   "lat": 37.9,
+   "lng": 67
+  },
+  "category": "animals",
+  "image": "striped-hyena.jpg",
+  "video": "",
+  "aliases": "sirtlon, chiziqli sirtlon, striped hyena, hyena, полосатая гиена, гиена",
+  "name": {
+   "uz": "Sirtlon",
+   "ru": "Полосатая гиена",
+   "en": "Striped Hyena"
+  },
+  "status": {
+   "uz": "Tahdidga yaqin (IUCN: NT)",
+   "ru": "Близкий к угрожаемому (IUCN: NT)",
+   "en": "Near Threatened (IUCN: NT)"
+  },
+  "description": {
+   "uz": "Sirtlon — yo'l-yo'l tanali yirik tungi hayvon bo'lib, asosan o'laksa va qoldiqlar bilan oziqlanadi. O'zbekistonda Surxondaryo viloyatidagi Kugitang tog'larida va uning atrofida juda kam uchraydi. O'zbekiston Qizil kitobining 2019-yilgi nashriga kiritilgan; IUCN: NT.",
+   "ru": "Полосатая гиена — крупный ночной зверь с полосатой окраской, питается главным образом падалью. В Узбекистане очень редка, встречается в горах Кугитанга и прилегающих районах Сурхандарьинской области. Внесена в Красную книгу Узбекистана (издание 2019 г.); МСОП: NT.",
+   "en": "The striped hyena is a large nocturnal animal with a striped coat that feeds mainly on carrion. In Uzbekistan it is very rare, occurring in the Kugitang mountains and nearby areas of Surkhandarya region. It is listed in the Red Data Book of Uzbekistan (2019 edition); IUCN: NT."
+  }
+ },
+ {
+  "id": 74,
+  "location": {
+   "lat": -0.8,
+   "lng": 11.6
+  },
+  "category": "animals",
+  "image": "african-forest-elephant.jpg",
+  "video": "",
+  "aliases": "afrika o'rmon fili, o'rmon fili, african forest elephant, forest elephant, африканский лесной слон, лесной слон",
+  "name": {
+   "uz": "Afrika o'rmon fili",
+   "ru": "Африканский лесной слон",
+   "en": "African Forest Elephant"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Afrika o'rmon fili Markaziy Afrikaning tropik o'rmonlarida yashaydi va savanna filidan kichikroq, bivnlari to'g'riroq. U urug'larni tarqatib, o'rmon qayta tiklanishida muhim rol o'ynaydi. Asosiy xavflar — fil suyagi uchun brakonyerlik va o'rmonlarning kesilishi.",
+   "ru": "Африканский лесной слон обитает во влажных тропических лесах Центральной Африки; он меньше саванного слона, бивни у него более прямые. Распространяя семена, он играет важную роль в возобновлении леса. Основные угрозы — браконьерство ради слоновой кости и вырубка лесов.",
+   "en": "The African forest elephant lives in the tropical rainforests of Central Africa; it is smaller than the savanna elephant and has straighter tusks. By dispersing seeds it plays an important role in forest regeneration. The main threats are ivory poaching and deforestation."
+  }
+ },
+ {
+  "id": 75,
+  "location": {
+   "lat": 3.8,
+   "lng": 97.4
+  },
+  "category": "animals",
+  "image": "sumatran-rhino.jpg",
+  "video": "",
+  "aliases": "sumatra karkidoni, sumatran rhino, hairy rhino, суматранский носорог, волосатый носорог",
+  "name": {
+   "uz": "Sumatra karkidoni",
+   "ru": "Суматранский носорог",
+   "en": "Sumatran Rhino"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Sumatra karkidoni — karkidonlar orasida eng kichigi va tanasi tuk bilan qoplangan yagona turi, ikkita shoxi bor. Indoneziya o'rmonlarida yashaydi, dunyoda atigi bir necha o'nlab individ qolgan. Asosiy xavflar — brakonyerlik va yashash joylarining yo'qolishi hamda populyatsiyalarning ajralib qolishi.",
+   "ru": "Суматранский носорог — самый маленький из носорогов и единственный с волосатым телом, у него два рога. Обитает в лесах Индонезии, в мире осталось лишь несколько десятков особей. Основные угрозы — браконьерство, потеря мест обитания и изоляция популяций.",
+   "en": "The Sumatran rhino is the smallest rhinoceros and the only hairy one, with two horns. It lives in the forests of Indonesia and only a few dozen individuals remain in the world. The main threats are poaching, habitat loss and the isolation of populations."
+  }
+ },
+ {
+  "id": 76,
+  "location": {
+   "lat": 1.5,
+   "lng": 28.6
+  },
+  "category": "animals",
+  "image": "okapi.jpg",
+  "video": "",
+  "aliases": "okapi, okapia, forest giraffe, окапи, лесной жираф",
+  "name": {
+   "uz": "Okapi",
+   "ru": "Окапи",
+   "en": "Okapi"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Okapi — jirafa qarindoshi, oyoqlaridagi zebraga o'xshash yo'llari bilan ajraladi. Faqat Kongo Demokratik Respublikasining zich yomg'ir o'rmonlarida yashaydi va juda sirli hayot kechiradi. Xavflar — o'rmonlarning kesilishi, konchilik va noqonuniy ov.",
+   "ru": "Окапи — родственник жирафа с зебровидными полосами на ногах. Обитает только в густых дождевых лесах ДР Конго и ведёт очень скрытный образ жизни. Угрозы — вырубка лесов, добыча полезных ископаемых и незаконная охота.",
+   "en": "The okapi is a relative of the giraffe, recognisable by zebra-like stripes on its legs. It lives only in the dense rainforests of the Democratic Republic of the Congo and is extremely elusive. Threats include deforestation, mining and illegal hunting."
+  }
+ },
+ {
+  "id": 77,
+  "location": {
+   "lat": 6.9,
+   "lng": 39.8
+  },
+  "category": "animals",
+  "image": "ethiopian-wolf.jpg",
+  "video": "",
+  "aliases": "efiopiya bo'risi, ethiopian wolf, simien jackal, abyssinian wolf, эфиопский волк, абиссинский шакал",
+  "name": {
+   "uz": "Efiopiya bo'risi",
+   "ru": "Эфиопский волк",
+   "en": "Ethiopian Wolf"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Efiopiya bo'risi — Afrikadagi eng xavf ostidagi yirtqich, faqat Efiopiya tog'larining baland (alp) o'tloqlarida yashaydi. Asosan kemiruvchilar bilan oziqlanadi. Xavflar — yaylovlarning kengayishi, uy itlaridan o'tadigan kasalliklar (quturish) va yashash joylarining parchalanishi.",
+   "ru": "Эфиопский волк — самый редкий хищник Африки, обитает только на высокогорных лугах Эфиопского нагорья. Питается преимущественно грызунами. Угрозы — расширение пастбищ, болезни от домашних собак (бешенство) и фрагментация мест обитания.",
+   "en": "The Ethiopian wolf is Africa's rarest carnivore, living only in the high-altitude grasslands of the Ethiopian highlands. It feeds mainly on rodents. Threats include expansion of farmland, diseases from domestic dogs (such as rabies) and habitat fragmentation."
+  }
+ },
+ {
+  "id": 78,
+  "location": {
+   "lat": 35.8,
+   "lng": -76
+  },
+  "category": "animals",
+  "image": "red-wolf.jpg",
+  "video": "",
+  "aliases": "qizil bo'ri, red wolf, american red wolf, рыжий волк, красный волк америка",
+  "name": {
+   "uz": "Qizil bo'ri",
+   "ru": "Рыжий волк",
+   "en": "Red Wolf"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Qizil bo'ri — AQShning janubi-sharqiga xos bo'lgan, sonining kamligi sababli tabiatda deyarli yo'qolib ketgan bo'ri turi. Hozirgi yovvoyi populyatsiya Shimoliy Karolinadagi qayta introduksiya hududida saqlanadi, qolganlari asirlikda. Asosiy xavflar — koyotlar bilan chatishish va avtohalokatlar.",
+   "ru": "Рыжий волк — эндемик юго-востока США, почти исчезнувший в природе. Современная дикая популяция сохраняется в районе реинтродукции в Северной Каролине, остальные особи содержатся в неволе. Основные угрозы — гибридизация с койотами и гибель на дорогах.",
+   "en": "The red wolf is a wolf species endemic to the south-eastern United States that has nearly disappeared from the wild. The remaining wild population survives in the reintroduction area in North Carolina, while the rest live in captivity. Main threats are hybridisation with coyotes and road mortality."
+  }
+ },
+ {
+  "id": 79,
+  "location": {
+   "lat": 9.1,
+   "lng": -81.6
+  },
+  "category": "animals",
+  "image": "pygmy-three-toed-sloth.jpg",
+  "video": "",
+  "aliases": "mitti uch barmoqli yalqov, pygmy sloth, pygmy three-toed sloth, dwarf sloth, карликовый ленивец, карликовый трёхпалый ленивец",
+  "name": {
+   "uz": "Mitti uch barmoqli yalqov",
+   "ru": "Карликовый трёхпалый ленивец",
+   "en": "Pygmy Three-toed Sloth"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Mitti uch barmoqli yalqov faqat Panamaning Eskudo-de-Veragas orolida mangr o'rmonlarida yashaydi va materikdagi qarindoshlaridan kichikroq. Daraxt tepasida juda sekin harakatlanadi. Xavflar — mangr o'rmonlarining kesilishi va orolning kichikligi.",
+   "ru": "Карликовый трёхпалый ленивец обитает только на острове Эскудо-де-Верагуас (Панама) в мангровых лесах и мельче своих материковых родственников. Он очень медленно передвигается по кронам деревьев. Угрозы — вырубка мангров и малая площадь острова.",
+   "en": "The pygmy three-toed sloth lives only on Escudo de Veraguas island in Panama, in mangrove forest, and is smaller than its mainland relatives. It moves very slowly through the tree canopy. Threats are mangrove clearance and the tiny size of its island home."
+  }
+ },
+ {
+  "id": 80,
+  "location": {
+   "lat": -2,
+   "lng": -78.3
+  },
+  "category": "animals",
+  "image": "mountain-tapir.jpg",
+  "video": "",
+  "aliases": "tog' tapiri, mountain tapir, woolly tapir, горный тапир, шерстистый тапир",
+  "name": {
+   "uz": "Tog' tapiri",
+   "ru": "Горный тапир",
+   "en": "Mountain Tapir"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Tog' tapiri Janubiy Amerikadagi And tog'larining bulutli o'rmonlari va baland tog' o'tloqlarida yashaydigan yagona tog' tapiri; qalin junli. U urug'larni tarqatib, ekotizimda muhim rol o'ynaydi. Xavflar — yashash joylarining qisqarishi va ov.",
+   "ru": "Горный тапир обитает в туманных лесах и высокогорных лугах Анд в Южной Америке и покрыт густой шерстью. Распространяя семена, он важен для экосистемы. Угрозы — сокращение мест обитания и охота.",
+   "en": "The mountain tapir lives in the cloud forests and high-altitude grasslands of the Andes in South America and has a thick woolly coat. By dispersing seeds it is important for its ecosystem. Threats are habitat loss and hunting."
+  }
+ },
+ {
+  "id": 81,
+  "location": {
+   "lat": 24,
+   "lng": 108
+  },
+  "category": "animals",
+  "image": "chinese-pangolin.jpg",
+  "video": "",
+  "aliases": "xitoy qipiqxo'ri, chinese pangolin, китайский панголин, панголин",
+  "name": {
+   "uz": "Xitoy qipiqxo'ri",
+   "ru": "Китайский панголин",
+   "en": "Chinese Pangolin"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Xitoy qipiqxo'ri tanasi qattiq qipiqlar bilan qoplangan, chumoli va termitlar bilan oziqlanuvchi sutemizuvchi. Qipiqlari va go'shti uchun noqonuniy savdo tufayli sonining keskin kamayishi kuzatilgan. Xavf ostidagi eng ko'p savdo qilinadigan yovvoyi sutemizuvchilardan biri.",
+   "ru": "Китайский панголин покрыт жёсткой чешуёй и питается муравьями и термитами. Из-за незаконной торговли чешуёй и мясом его численность резко сократилась. Это один из самых часто контрабандно перевозимых диких млекопитающих.",
+   "en": "The Chinese pangolin is covered in hard scales and feeds on ants and termites. Illegal trade in its scales and meat has caused a steep decline in its numbers. Pangolins are among the most heavily trafficked wild mammals."
+  }
+ },
+ {
+  "id": 82,
+  "location": {
+   "lat": 9.8,
+   "lng": 118.7
+  },
+  "category": "animals",
+  "image": "philippine-pangolin.jpg",
+  "video": "",
+  "aliases": "filippin qipiqxo'ri, philippine pangolin, palawan pangolin, филиппинский панголин, палаванский панголин",
+  "name": {
+   "uz": "Filippin qipiqxo'ri",
+   "ru": "Филиппинский панголин",
+   "en": "Philippine Pangolin"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Filippin qipiqxo'ri faqat Palavan orolida va unga yaqin orollarda yashaydi, chumoli va termitlar bilan oziqlanadi. Noqonuniy ov va savdo hamda yashash joylarining yo'qolishi uning sonini kamaytirmoqda.",
+   "ru": "Филиппинский панголин обитает только на острове Палаван и близлежащих островах и питается муравьями и термитами. Незаконная охота и торговля, а также потеря мест обитания сокращают его численность.",
+   "en": "The Philippine pangolin lives only on Palawan and nearby islands and feeds on ants and termites. Illegal hunting and trade, together with habitat loss, are reducing its numbers."
+  }
+ },
+ {
+  "id": 83,
+  "location": {
+   "lat": 43.7,
+   "lng": -102
+  },
+  "category": "animals",
+  "image": "black-footed-ferret.jpg",
+  "video": "",
+  "aliases": "qora oyoqli sassiqko'zan, black-footed ferret, american polecat, чёрноногий хорёк, американский хорёк",
+  "name": {
+   "uz": "Qora oyoqli sassiqko'zan",
+   "ru": "Чёрноногий хорёк",
+   "en": "Black-footed Ferret"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Qora oyoqli sassiqko'zan Shimoliy Amerika dashtlarining yirtqichi bo'lib, deyarli butunlay preriya itlari va ularning inlariga bog'liq. Bir paytlar yo'qolgan deb hisoblangan, asirlikda ko'paytirish va tabiatga qaytarish dasturlari tufayli saqlab qolindi. Xavflar — preriya itlarining kamayishi va kasalliklar.",
+   "ru": "Чёрноногий хорёк — хищник североамериканских прерий, почти полностью зависящий от луговых собачек и их нор. Считавшийся исчезнувшим, он был спасён благодаря программам разведения в неволе и выпуска в природу. Угрозы — сокращение численности луговых собачек и болезни.",
+   "en": "The black-footed ferret is a carnivore of the North American prairies that depends almost entirely on prairie dogs and their burrows. Once thought extinct, it was saved through captive breeding and release programmes. Threats are the decline of prairie dogs and disease."
+  }
+ },
+ {
+  "id": 84,
+  "location": {
+   "lat": 15.8,
+   "lng": 11.2
+  },
+  "category": "animals",
+  "image": "addax.jpg",
+  "video": "",
+  "aliases": "addaks, addax, white antelope, screwhorn antelope, аддакс, мендес, белая антилопа",
+  "name": {
+   "uz": "Addaks",
+   "ru": "Аддакс",
+   "en": "Addax"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Addaks — Saharaning oq rangli, burama shoxli antilopasi bo'lib, suvsiz uzoq vaqt yashay oladi. Ortiqcha ov va chorva bilan raqobat tufayli tabiatda deyarli yo'qolib ketgan; yagona kichik populyatsiya Nigerda saqlanib qolgan.",
+   "ru": "Аддакс — белая спиралерогая антилопа Сахары, способная долго обходиться без воды. Из-за чрезмерной охоты и конкуренции со скотом почти исчезла в природе; небольшая популяция сохраняется в Нигере.",
+   "en": "The addax is a white, spiral-horned antelope of the Sahara that can go long periods without drinking. Over-hunting and competition with livestock have nearly wiped it out in the wild; a small population survives in Niger."
+  }
+ },
+ {
+  "id": 85,
+  "location": {
+   "lat": 15.5,
+   "lng": 10
+  },
+  "category": "animals",
+  "image": "dama-gazelle.jpg",
+  "video": "",
+  "aliases": "dama jayroni, dama gazelle, addra gazelle, газель дама, дама",
+  "name": {
+   "uz": "Dama jayroni",
+   "ru": "Газель дама",
+   "en": "Dama Gazelle"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Dama jayroni — Saharaning eng yirik jayroni, bo'yni va yelkasi oq-qizg'ish rangda. Qurg'oqchil hududlarda yashaydi, ortiqcha ov va yashash joylarining yo'qolishi sababli tabiatda juda kam qolgan.",
+   "ru": "Газель дама — самая крупная газель Сахары, с белой шеей и рыжеватой спиной. Обитает в засушливых районах; из-за чрезмерной охоты и потери мест обитания в природе её осталось очень мало.",
+   "en": "The dama gazelle is the largest gazelle of the Sahara, with a white neck and reddish back. It lives in arid regions; over-hunting and habitat loss have left very few in the wild."
+  }
+ },
+ {
+  "id": 86,
+  "location": {
+   "lat": 0.1,
+   "lng": 40.5
+  },
+  "category": "animals",
+  "image": "hirola.jpg",
+  "video": "",
+  "aliases": "hirola, hunter's hartebeest, hunter's antelope, хирола, антилопа хантера",
+  "name": {
+   "uz": "Hirola",
+   "ru": "Хирола",
+   "en": "Hirola"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Hirola — Keniya va Somali chegarasi atrofida yashaydigan, oltin-qo'ng'ir rangli, ko'zlari atrofida oq «ko'zoynak» belgisi bor antilopa. Dunyodagi eng xavf ostidagi antilopalardan biri; kasalliklar, qurg'oqchilik va yashash joylarining o'zgarishi uning sonini keskin kamaytirgan.",
+   "ru": "Хирола — антилопа золотисто-бурого цвета с белыми «очками» вокруг глаз, обитающая на границе Кении и Сомали. Это одна из самых редких антилоп мира; болезни, засухи и изменение среды обитания резко сократили её численность.",
+   "en": "The hirola is a golden-brown antelope with white 'spectacle' markings around the eyes, found along the Kenya–Somalia border. It is one of the world's rarest antelopes; disease, drought and habitat change have sharply reduced its numbers."
+  }
+ },
+ {
+  "id": 87,
+  "location": {
+   "lat": 6.5,
+   "lng": -9.5
+  },
+  "category": "animals",
+  "image": "pygmy-hippopotamus.jpg",
+  "video": "",
+  "aliases": "mitti begemot, pygmy hippopotamus, pygmy hippo, карликовый бегемот",
+  "name": {
+   "uz": "Mitti begemot",
+   "ru": "Карликовый бегемот",
+   "en": "Pygmy Hippopotamus"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Mitti begemot oddiy begemotdan ancha kichik bo'lib, G'arbiy Afrikaning o'rmon va botqoqliklarida yolg'iz, asosan tunda yashaydi. Xavflar — o'rmonlarning kesilishi, ov va urushlar tufayli yashash joylarining buzilishi.",
+   "ru": "Карликовый бегемот намного меньше обыкновенного и обитает в лесах и болотах Западной Африки, ведя одиночный, преимущественно ночной образ жизни. Угрозы — вырубка лесов, охота и разрушение среды обитания.",
+   "en": "The pygmy hippopotamus is much smaller than the common hippo and lives in the forests and swamps of West Africa, mostly solitary and nocturnal. Threats are deforestation, hunting and habitat destruction."
+  }
+ },
+ {
+  "id": 88,
+  "location": {
+   "lat": 38.5,
+   "lng": 67.5
+  },
+  "category": "birds",
+  "image": "egyptian-vulture.jpg",
+  "video": "",
+  "aliases": "misr tasqarasi, tasqara, egyptian vulture, white scavenger vulture, стервятник, египетский гриф",
+  "name": {
+   "uz": "Misr tasqarasi",
+   "ru": "Стервятник (египетский гриф)",
+   "en": "Egyptian Vulture"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Misr tasqarasi — oq va sariq tusli kichik tasqara bo'lib, tuxum qobig'ini tosh bilan sindirish qobiliyati bilan mashhur. O'zbekistonda tog'li va cho'l hududlarda uchraydi. Xavflar — zaharlangan o'lja, elektr uzatish liniyalari va ov.",
+   "ru": "Стервятник — небольшой белый с жёлтым гриф, известный тем, что разбивает яйца камнями. В Узбекистане встречается в горных и пустынных районах. Угрозы — отравленные приманки, линии электропередачи и охота.",
+   "en": "The Egyptian vulture is a small white-and-yellow vulture known for using stones to break eggs. In Uzbekistan it occurs in mountain and desert areas. Threats are poisoned carcasses, power lines and hunting."
+  }
+ },
+ {
+  "id": 89,
+  "location": {
+   "lat": 40.5,
+   "lng": 69.5
+  },
+  "category": "birds",
+  "image": "bearded-vulture.jpg",
+  "video": "",
+  "aliases": "soqolli tasqara, bearded vulture, lammergeier, ossifrage, бородач, ягнятник",
+  "name": {
+   "uz": "Soqolli tasqara",
+   "ru": "Бородач (ягнятник)",
+   "en": "Bearded Vulture"
+  },
+  "status": {
+   "uz": "Tahdidga yaqin (IUCN: NT)",
+   "ru": "Близкий к угрожаемому (IUCN: NT)",
+   "en": "Near Threatened (IUCN: NT)"
+  },
+  "description": {
+   "uz": "Soqolli tasqara suyaklar bilan oziqlanadigan noyob yirik yirtqich qush: suyaklarni baland joydan tashlab sindiradi. Tog'larning qoyali yonbag'irlarida uyalaydi. Xavflar — zaharlanish, ta'qib qilish va yashash joylariga bezovtalik.",
+   "ru": "Бородач — крупная хищная птица, питающаяся костями: она сбрасывает их с высоты, чтобы разбить. Гнездится на скалах в горах. Угрозы — отравления, преследование и беспокойство в местах обитания.",
+   "en": "The bearded vulture is a large raptor that feeds on bones, dropping them from height to break them. It nests on rocky mountain cliffs. Threats are poisoning, persecution and disturbance at its habitats."
+  }
+ },
+ {
+  "id": 90,
+  "location": {
+   "lat": 41,
+   "lng": 66.5
+  },
+  "category": "birds",
+  "image": "steppe-eagle.jpg",
+  "video": "",
+  "aliases": "dasht burguti, steppe eagle, burgut, степной орёл",
+  "name": {
+   "uz": "Dasht burguti",
+   "ru": "Степной орёл",
+   "en": "Steppe Eagle"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Dasht burguti ochiq dasht va yarim cho'llarning yirik yirtqich qushi. O'zbekistonda ko'chish davrida uchraydi, ayrim individlar tartibsiz qishlaydi. Sonining kamayishiga elektr uzatish liniyalarida halok bo'lish, brakonyerlik va dasht yerlarining haydalishi sabab bo'ladi. O'zbekiston Qizil kitobiga kiritilgan.",
+   "ru": "Степной орёл — крупная хищная птица открытых степей и полупустынь. В Узбекистане встречается на пролёте, отдельные особи нерегулярно зимуют. Численность снижают гибель на ЛЭП, браконьерство и распашка степей. Внесён в Красную книгу Узбекистана.",
+   "en": "The steppe eagle is a large raptor of open steppe and semi-desert. In Uzbekistan it occurs on migration and some birds winter irregularly. Its decline is driven by deaths on power lines, poaching and the ploughing of steppe. It is included in the Red Data Book of Uzbekistan."
+  }
+ },
+ {
+  "id": 91,
+  "location": {
+   "lat": 40.8,
+   "lng": 66
+  },
+  "category": "birds",
+  "image": "eastern-imperial-eagle.jpg",
+  "video": "",
+  "aliases": "imperator burguti, eastern imperial eagle, imperial eagle, могильник, орёл-могильник",
+  "name": {
+   "uz": "Imperator burguti",
+   "ru": "Могильник",
+   "en": "Eastern Imperial Eagle"
+  },
+  "status": {
+   "uz": "Zaif (IUCN: VU)",
+   "ru": "Уязвимый (IUCN: VU)",
+   "en": "Vulnerable (IUCN: VU)"
+  },
+  "description": {
+   "uz": "Imperator burguti yirik, to'q rangli, yelkasida oq dog'lari bor burgut bo'lib, dasht va yarim cho'l hududlarida, daraxt va elektr ustunlarida uya quradi. Xavflar — elektr uzatish liniyalarida halok bo'lish, zaharlanish va dasht yashash joylarining qisqarishi.",
+   "ru": "Могильник — крупный тёмный орёл с белыми пятнами на плечах, гнездящийся в степях и полупустынях на деревьях и опорах. Угрозы — гибель на ЛЭП, отравления и сокращение степных местообитаний.",
+   "en": "The eastern imperial eagle is a large dark eagle with white shoulder patches, nesting in steppe and semi-desert on trees and pylons. Threats are electrocution, poisoning and loss of steppe habitat."
+  }
+ },
+ {
+  "id": 92,
+  "location": {
+   "lat": 41.5,
+   "lng": 63
+  },
+  "category": "birds",
+  "image": "sociable-lapwing.jpg",
+  "video": "",
+  "aliases": "cho'l loyxo'ragi, sociable lapwing, sociable plover, кречётка",
+  "name": {
+   "uz": "Cho'l loyxo'ragi",
+   "ru": "Кречётка",
+   "en": "Sociable Lapwing"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Cho'l loyxo'ragi Qozog'iston dashtlarida uyalaydigan, uzoq masofaga ko'chuvchi qush; qishlash uchun Yaqin Sharq va Hindiston tomon ko'chadi. Soni tez kamaygan: ko'chish yo'llaridagi ov, uyalash joylarining o'zgarishi asosiy xavflar hisoblanadi.",
+   "ru": "Кречётка гнездится в степях Казахстана и совершает дальние перелёты; зимует на Ближнем Востоке и в Индии. Численность быстро сократилась: главные угрозы — охота на путях миграции и изменение мест гнездования.",
+   "en": "The sociable lapwing breeds on the steppes of Kazakhstan and migrates long distances, wintering in the Middle East and India. Its numbers have fallen rapidly; hunting along migration routes and changes to breeding habitat are the main threats."
+  }
+ },
+ {
+  "id": 93,
+  "location": {
+   "lat": 40.8,
+   "lng": 67.5
+  },
+  "category": "birds",
+  "image": "white-headed-duck.jpg",
+  "video": "",
+  "aliases": "oq boshli o'rdak, white-headed duck, савка, белоголовая савка",
+  "name": {
+   "uz": "Oq boshli o'rdak",
+   "ru": "Савка",
+   "en": "White-headed Duck"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Oq boshli o'rdak dumi tikka turuvchi sho'ng'uvchi o'rdak; erkagining ko'k tumshug'i bor. Ko'llar va suv havzalarida yashaydi. Xavflar — ov, botqoqliklarning qurishi va suv havzalarining ifloslanishi.",
+   "ru": "Савка — нырковая утка с торчащим хвостом; у самца голубоватый клюв. Обитает на озёрах и водоёмах. Угрозы — охота, высыхание водоёмов и их загрязнение.",
+   "en": "The white-headed duck is a diving duck with a stiff upright tail; males have a bluish bill. It lives on lakes and wetlands. Threats are hunting, drying of wetlands and pollution of water bodies."
+  }
+ },
+ {
+  "id": 94,
+  "location": {
+   "lat": 41,
+   "lng": 62.5
+  },
+  "category": "birds",
+  "image": "asian-houbara-bustard.jpg",
+  "video": "",
+  "aliases": "yo'rg'a tuvaloq, houbara bustard, asian houbara, macqueen's bustard, джек, дрофа-красотка",
+  "name": {
+   "uz": "Yo'rg'a tuvaloq (Osiyo tuvalog'i)",
+   "ru": "Джек (азиатская дрофа-красотка)",
+   "en": "Asian Houbara Bustard"
+  },
+  "status": {
+   "uz": "Zaif (IUCN: VU)",
+   "ru": "Уязвимый (IUCN: VU)",
+   "en": "Vulnerable (IUCN: VU)"
+  },
+  "description": {
+   "uz": "Yo'rg'a tuvaloq cho'l va yarim cho'llarda yashaydigan, qum rangiga moslashgan qush; erkagi ajoyib namoyish raqsini ijro etadi. O'zbekistonda Ustyurt platosida (Qoraqalpog'iston) uchraydi va u O'zbekiston Qizil kitobiga kiritilgan; qushni qayta tabiatga qo'yib yuborish dasturlari mavjud. Xavflar — qirg'iychilik uchun noqonuniy ov va yashash joylarining buzilishi.",
+   "ru": "Джек — птица пустынь и полупустынь с песчаной защитной окраской; самцы исполняют эффектный брачный танец. В Узбекистане встречается на плато Устюрт (Каракалпакстан), внесён в Красную книгу Узбекистана; проводятся программы выпуска птиц в природу. Угрозы — незаконная охота для соколиной охоты и деградация мест обитания.",
+   "en": "The Asian houbara is a desert and semi-desert bird with sand-coloured camouflage; males perform a spectacular display. In Uzbekistan it occurs on the Ustyurt plateau (Karakalpakstan), is listed in the Red Data Book of Uzbekistan and is the subject of release programmes. Threats are illegal hunting for falconry and habitat degradation."
+  }
+ },
+ {
+  "id": 95,
+  "location": {
+   "lat": 43.8,
+   "lng": 59
+  },
+  "category": "birds",
+  "image": "siberian-crane.jpg",
+  "video": "",
+  "aliases": "sibir turnasi, oq turna, siberian crane, snow crane, стерх, белый журавль",
+  "name": {
+   "uz": "Sibir turnasi",
+   "ru": "Стерх (белый журавль)",
+   "en": "Siberian Crane"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Sibir turnasi qor-oq rangli, yuzi qizil, juda uzoq masofaga ko'chuvchi turna. Rossiya shimolida uyalaydi, Eron va Xitoyda qishlaydi. Asosiy xavflar — botqoqliklarning yo'qolishi va ko'chish yo'llaridagi ov.",
+   "ru": "Стерх — белый журавль с красным лицом, совершающий очень дальние перелёты. Гнездится на севере России, зимует в Иране и Китае. Основные угрозы — потеря водно-болотных угодий и охота на путях миграции.",
+   "en": "The Siberian crane is a snow-white crane with a red face that migrates very long distances. It breeds in northern Russia and winters in Iran and China. The main threats are loss of wetlands and hunting along migration routes."
+  }
+ },
+ {
+  "id": 96,
+  "location": {
+   "lat": 43.5,
+   "lng": 59.5
+  },
+  "category": "birds",
+  "image": "dalmatian-pelican.jpg",
+  "video": "",
+  "aliases": "jingalak saqoqush, dalmatian pelican, saqoqush, кудрявый пеликан, пеликан",
+  "name": {
+   "uz": "Jingalak saqoqush",
+   "ru": "Кудрявый пеликан",
+   "en": "Dalmatian Pelican"
+  },
+  "status": {
+   "uz": "Tahdidga yaqin (IUCN: NT)",
+   "ru": "Близкий к угрожаемому (IUCN: NT)",
+   "en": "Near Threatened (IUCN: NT)"
+  },
+  "description": {
+   "uz": "Jingalak saqoqush dunyodagi eng yirik saqoqush bo'lib, bo'yni va boshida jingalak patlari bor. Katta ko'l va daryo deltalarida baliq bilan oziqlanadi, O'zbekistonda Amudaryo va Orol bo'yi hududlarida uchraydi. Xavflar — suv havzalarining qurishi, bezovtalik va elektr uzatish liniyalari.",
+   "ru": "Кудрявый пеликан — самый крупный пеликан в мире, с курчавыми перьями на голове и шее. Питается рыбой на больших озёрах и в дельтах рек; в Узбекистане встречается в районе Амударьи и Приаралья. Угрозы — высыхание водоёмов, беспокойство и ЛЭП.",
+   "en": "The Dalmatian pelican is the largest pelican in the world, with curly feathers on its head and neck. It feeds on fish in large lakes and river deltas and in Uzbekistan is found around the Amu Darya and the Aral Sea region. Threats are drying of wetlands, disturbance and power lines."
+  }
+ },
+ {
+  "id": 97,
+  "location": {
+   "lat": 41,
+   "lng": 61.5
+  },
+  "category": "birds",
+  "image": "pallas-fish-eagle.jpg",
+  "video": "",
+  "aliases": "pallas baliqchi burguti, pallas's fish eagle, band-tailed fish eagle, орлан-долгохвост, долгохвост",
+  "name": {
+   "uz": "Pallas baliqchi burguti",
+   "ru": "Орлан-долгохвост",
+   "en": "Pallas's Fish Eagle"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Pallas baliqchi burguti Osiyodagi yirik daryo va ko'llar bo'yida yashaydigan baliqchi yirtqich qush. O'zbekistonda yirik suv havzalari yaqinida uchraydi. Xavflar — botqoqliklarning buzilishi, suv ifloslanishi va uya joylariga bezovtalik.",
+   "ru": "Орлан-долгохвост — рыбоядная хищная птица больших рек и озёр Азии. В Узбекистане встречается у крупных водоёмов. Угрозы — деградация водно-болотных угодий, загрязнение воды и беспокойство у гнёзд.",
+   "en": "Pallas's fish eagle is a fish-eating raptor of large rivers and lakes across Asia. In Uzbekistan it occurs near major water bodies. Threats are degradation of wetlands, water pollution and disturbance at nests."
+  }
+ },
+ {
+  "id": 98,
+  "location": {
+   "lat": 32.1,
+   "lng": 130.3
+  },
+  "category": "birds",
+  "image": "hooded-crane.jpg",
+  "video": "",
+  "aliases": "qoraqalpoq turna, hooded crane, чёрный журавль, журавль-монах",
+  "name": {
+   "uz": "Qoraqalpoq turna",
+   "ru": "Чёрный журавль (журавль-монах)",
+   "en": "Hooded Crane"
+  },
+  "status": {
+   "uz": "Zaif (IUCN: VU)",
+   "ru": "Уязвимый (IUCN: VU)",
+   "en": "Vulnerable (IUCN: VU)"
+  },
+  "description": {
+   "uz": "Qoraqalpoq turna boshi va bo'yni oq, tanasi qoramtir kulrang turna. Rossiyaning sharqidagi botqoqliklarda uyalaydi, qishda asosan Yaponiya (Izumi), Koreya va Xitoyga uchib ketadi. Xavflar — botqoqliklarning yo'qolishi va qishlash joylarining ayrim hududlarda to'planib qolishi.",
+   "ru": "Чёрный журавль (журавль-монах) — журавль с белой головой и шеей и тёмно-серым телом. Гнездится на болотах востока России, зимует главным образом в Японии (Идзуми), Корее и Китае. Угрозы — потеря болот и концентрация зимующих птиц в нескольких районах.",
+   "en": "The hooded crane has a white head and neck and a dark grey body. It breeds in bogs in eastern Russia and winters mainly in Japan (Izumi), Korea and China. Threats are loss of wetlands and the concentration of wintering birds in a few places."
+  }
+ },
+ {
+  "id": 99,
+  "location": {
+   "lat": 27.3,
+   "lng": 95.5
+  },
+  "category": "birds",
+  "image": "white-winged-duck.jpg",
+  "video": "",
+  "aliases": "oq qanotli o'rdak, white-winged duck, white-winged wood duck, белокрылая утка, белокрылая лесная утка",
+  "name": {
+   "uz": "Oq qanotli o'rdak",
+   "ru": "Белокрылая лесная утка",
+   "en": "White-winged Duck"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Oq qanotli o'rdak tropik o'rmonlardagi sokin botqoq va daryolarda yashaydigan, asosan tungi qush. Daraxt kovaklarida uya quradi. Xavflar — o'rmonlarning kesilishi, botqoqliklarning qurishi va ov.",
+   "ru": "Белокрылая лесная утка обитает на тихих болотах и реках тропических лесов и ведёт преимущественно ночной образ жизни; гнездится в дуплах деревьев. Угрозы — вырубка лесов, осушение болот и охота.",
+   "en": "The white-winged duck lives on quiet swamps and rivers in tropical forest and is mostly nocturnal, nesting in tree cavities. Threats are deforestation, drainage of wetlands and hunting."
+  }
+ },
+ {
+  "id": 100,
+  "location": {
+   "lat": -45.8,
+   "lng": 170.7
+  },
+  "category": "birds",
+  "image": "yellow-eyed-penguin.jpg",
+  "video": "",
+  "aliases": "sariq ko'zli pingvin, yellow-eyed penguin, hoiho, желтоглазый пингвин",
+  "name": {
+   "uz": "Sariq ko'zli pingvin",
+   "ru": "Желтоглазый пингвин",
+   "en": "Yellow-eyed Penguin"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Sariq ko'zli pingvin (hoiho) Yangi Zelandiyaga xos, dunyodagi eng noyob pingvinlardan biri. Sohildagi o'rmon va butazorlarda uyalaydi. Xavflar — baliq tutish to'rlariga tushish, kiritilgan yirtqichlar, kasalliklar va dengiz isishi.",
+   "ru": "Желтоглазый пингвин (хойхо) — эндемик Новой Зеландии, один из самых редких пингвинов мира. Гнездится в прибрежных лесах и кустарниках. Угрозы — попадание в рыболовные сети, интродуцированные хищники, болезни и потепление океана.",
+   "en": "The yellow-eyed penguin (hoiho) is endemic to New Zealand and one of the world's rarest penguins. It nests in coastal forest and scrub. Threats are fishing bycatch, introduced predators, disease and ocean warming."
+  }
+ },
+ {
+  "id": 101,
+  "location": {
+   "lat": -1,
+   "lng": 17
+  },
+  "category": "birds",
+  "image": "african-grey-parrot.jpg",
+  "video": "",
+  "aliases": "afrika kulrang to'tiqushi, african grey parrot, grey parrot, jaco, серый попугай, жако",
+  "name": {
+   "uz": "Afrika kulrang to'tiqushi",
+   "ru": "Серый попугай (жако)",
+   "en": "African Grey Parrot"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Afrika kulrang to'tiqushi Markaziy va G'arbiy Afrika yomg'ir o'rmonlarida yashaydi va odam ovozini taqlid qilish qobiliyati bilan mashhur. Xavflar — uy hayvoni sifatida tutish va savdo, hamda o'rmonlarning kesilishi.",
+   "ru": "Серый попугай (жако) обитает в дождевых лесах Центральной и Западной Африки и известен способностью подражать человеческой речи. Угрозы — отлов для торговли домашними питомцами и вырубка лесов.",
+   "en": "The African grey parrot lives in the rainforests of Central and West Africa and is famous for imitating human speech. Threats are capture for the pet trade and deforestation."
+  }
+ },
+ {
+  "id": 102,
+  "location": {
+   "lat": 9.8,
+   "lng": 118.7
+  },
+  "category": "birds",
+  "image": "philippine-cockatoo.jpg",
+  "video": "",
+  "aliases": "filippin kakadusi, philippine cockatoo, red-vented cockatoo, kalangay, филиппинский какаду",
+  "name": {
+   "uz": "Filippin kakadusi",
+   "ru": "Филиппинский какаду",
+   "en": "Philippine Cockatoo"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Filippin kakadusi oq patli, dumi ostida qizil patlari bor qush bo'lib, Filippinning, ayniqsa Palavan orolining mangr va qirg'oq o'rmonlarida yashaydi. Xavflar — uy hayvoni uchun tutish va yashash joylarining yo'qolishi.",
+   "ru": "Филиппинский какаду — белый попугай с красными перьями под хвостом, обитает в мангровых и прибрежных лесах Филиппин, особенно на острове Палаван. Угрозы — отлов для торговли и потеря мест обитания.",
+   "en": "The Philippine cockatoo is a white parrot with red feathers under the tail, living in the mangrove and coastal forests of the Philippines, especially Palawan. Threats are trapping for the pet trade and habitat loss."
+  }
+ },
+ {
+  "id": 103,
+  "location": {
+   "lat": -14,
+   "lng": -65.5
+  },
+  "category": "birds",
+  "image": "blue-throated-macaw.jpg",
+  "video": "",
+  "aliases": "ko'k tomoq ara, blue-throated macaw, caninde macaw, синегорлый ара",
+  "name": {
+   "uz": "Ko'k tomoq ara",
+   "ru": "Синегорлый ара",
+   "en": "Blue-throated Macaw"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Ko'k tomoq ara faqat Boliviyaning Beni savannalarida uchraydigan, tomog'i ko'k rangli yirik to'tiqush. Xavflar — uy hayvoni uchun tutish, yashash joylarining o'zgarishi va uya uchun mos daraxt kovaklarining yetishmasligi.",
+   "ru": "Синегорлый ара — крупный попугай с голубым горлом, встречающийся только в саваннах Бени в Боливии. Угрозы — отлов для торговли, изменение мест обитания и нехватка подходящих дупел для гнездования.",
+   "en": "The blue-throated macaw is a large parrot with a blue throat, found only in the Beni savannas of Bolivia. Threats are capture for the pet trade, habitat change and a shortage of suitable nest cavities."
+  }
+ },
+ {
+  "id": 104,
+  "location": {
+   "lat": 29,
+   "lng": 116.3
+  },
+  "category": "underwater",
+  "image": "yangtze-finless-porpoise.jpg",
+  "video": "",
+  "aliases": "yantszi delfinsimon cho'chqasi, yangtze finless porpoise, yangtze porpoise, янцзыйская морская свинья, китайская морская свинья",
+  "name": {
+   "uz": "Yantszi delfinsimon cho'chqasi",
+   "ru": "Янцзыйская морская свинья",
+   "en": "Yangtze Finless Porpoise"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Yantszi delfinsimon cho'chqasi — yagona chuchuk suvda yashaydigan delfinsimon cho'chqa, orqasida suzgich qanoti yo'q. Faqat Xitoyning Yantszi daryosi va unga tutash Poyanxu hamda Dontinxu ko'llarida uchraydi. Xavflar — kema qatnovi, baliq tutish to'rlari, ifloslanish va yashash joylarining o'zgarishi.",
+   "ru": "Янцзыйская морская свинья — единственная пресноводная морская свинья, у неё нет спинного плавника. Встречается только в реке Янцзы и связанных с ней озёрах Поянху и Дунтинху в Китае. Угрозы — судоходство, рыболовные сети, загрязнение и изменение среды обитания.",
+   "en": "The Yangtze finless porpoise is the only freshwater porpoise and has no dorsal fin. It lives only in China's Yangtze River and the connected Poyang and Dongting lakes. Threats are ship traffic, fishing gear, pollution and habitat change."
+  }
+ },
+ {
+  "id": 105,
+  "location": {
+   "lat": 12.5,
+   "lng": 106
+  },
+  "category": "underwater",
+  "image": "irrawaddy-dolphin.jpg",
+  "video": "",
+  "aliases": "irravadi delfini, irrawaddy dolphin, иравадийский дельфин",
+  "name": {
+   "uz": "Irravadi delfini",
+   "ru": "Иравадийский дельфин",
+   "en": "Irrawaddy Dolphin"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Irravadi delfini do'ngpeshona boshli, tumshuqsiz delfin; Janubiy va Janubi-Sharqiy Osiyoning qirg'oq suvlari, daryo deltalari va ayrim daryolarida yashaydi. Asosiy xavf — baliq tutish to'rlariga tushib qolish, suv ifloslanishi va to'g'onlar.",
+   "ru": "Иравадийский дельфин — дельфин с округлой головой без выраженного клюва; обитает в прибрежных водах, устьях и некоторых реках Южной и Юго-Восточной Азии. Главные угрозы — попадание в рыболовные сети, загрязнение воды и плотины.",
+   "en": "The Irrawaddy dolphin has a rounded head with no distinct beak and lives in coastal waters, river mouths and some rivers of South and Southeast Asia. Main threats are entanglement in fishing nets, water pollution and dams."
+  }
+ },
+ {
+  "id": 106,
+  "location": {
+   "lat": 25.6,
+   "lng": 85.1
+  },
+  "category": "underwater",
+  "image": "ganges-river-dolphin.jpg",
+  "video": "",
+  "aliases": "gang daryo delfini, ganges river dolphin, susu, гангский дельфин, гангский речной дельфин",
+  "name": {
+   "uz": "Gang daryo delfini",
+   "ru": "Гангский дельфин",
+   "en": "Ganges River Dolphin"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Gang daryo delfini deyarli ko'r bo'lib, loyqa suvda exolokatsiya yordamida yo'l topadi va ko'pincha yon tomoni bilan suzadi. Gang va Brahmaputra daryo tizimlarida yashaydi. Xavflar — baliq tutish to'rlariga tushish, to'g'onlar va suv ifloslanishi.",
+   "ru": "Гангский дельфин почти слеп и ориентируется в мутной воде с помощью эхолокации, часто плавая на боку. Обитает в речных системах Ганга и Брахмапутры. Угрозы — попадание в рыболовные сети, плотины и загрязнение воды.",
+   "en": "The Ganges river dolphin is nearly blind and navigates murky water by echolocation, often swimming on its side. It lives in the Ganges and Brahmaputra river systems. Threats are fishing-net entanglement, dams and water pollution."
+  }
+ },
+ {
+  "id": 107,
+  "location": {
+   "lat": 27.7,
+   "lng": 68.9
+  },
+  "category": "underwater",
+  "image": "indus-river-dolphin.jpg",
+  "video": "",
+  "aliases": "hind daryo delfini, indus river dolphin, bhulan, индский дельфин, индский речной дельфин",
+  "name": {
+   "uz": "Hind daryo delfini",
+   "ru": "Индский дельфин",
+   "en": "Indus River Dolphin"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Hind daryo delfini Hind daryosining pastki oqimida (asosan Pokistonda) yashaydi, ko'rish qobiliyati juda zaif va exolokatsiyaga tayanadi. Xavflar — to'g'onlar va irrigatsiya tufayli suv oqimining o'zgarishi, baliq tutish va ifloslanish.",
+   "ru": "Индский дельфин обитает в нижнем течении реки Инд (главным образом в Пакистане); зрение у него очень слабое, он полагается на эхолокацию. Угрозы — плотины и ирригация, изменяющие сток, рыболовство и загрязнение.",
+   "en": "The Indus river dolphin lives in the lower Indus River (mainly in Pakistan); its eyesight is very poor and it relies on echolocation. Threats are dams and irrigation that alter water flow, fishing and pollution."
+  }
+ },
+ {
+  "id": 108,
+  "location": {
+   "lat": -43.7,
+   "lng": 173
+  },
+  "category": "underwater",
+  "image": "hectors-dolphin.jpg",
+  "video": "",
+  "aliases": "hektor delfini, hector's dolphin, new zealand dolphin, дельфин гектора, новозеландский дельфин",
+  "name": {
+   "uz": "Hektor delfini",
+   "ru": "Дельфин Гектора",
+   "en": "Hector's Dolphin"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Hektor delfini dunyodagi eng kichik delfinlardan biri bo'lib, dumaloq orqa suzgichi bor va faqat Yangi Zelandiya qirg'oqlarida uchraydi. Asosiy xavf — qirg'oq yaqinida o'rnatilgan baliq tutish to'rlariga tushib qolish.",
+   "ru": "Дельфин Гектора — один из самых маленьких дельфинов в мире, с округлым спинным плавником; встречается только у берегов Новой Зеландии. Главная угроза — попадание в рыболовные сети у побережья.",
+   "en": "Hector's dolphin is one of the world's smallest dolphins, with a rounded dorsal fin, and occurs only in New Zealand coastal waters. The main threat is entanglement in fishing nets set near the coast."
+  }
+ },
+ {
+  "id": 109,
+  "location": {
+   "lat": -37,
+   "lng": 174.3
+  },
+  "category": "underwater",
+  "image": "maui-dolphin.jpg",
+  "video": "",
+  "aliases": "maui delfini, māui dolphin, maui dolphin, дельфин мауи",
+  "name": {
+   "uz": "Maui delfini",
+   "ru": "Дельфин Мауи",
+   "en": "Māui Dolphin"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Maui delfini — Hektor delfinining Yangi Zelandiya Shimoliy orolining g'arbiy qirg'og'ida yashovchi kenja turi va dunyodagi eng noyob dengiz delfini; atigi bir necha o'nlab individ qolgan. Asosiy xavf — baliq tutish to'rlariga tushib qolish.",
+   "ru": "Дельфин Мауи — подвид дельфина Гектора, обитающий у западного побережья Северного острова Новой Зеландии и самый редкий морской дельфин в мире; осталось лишь несколько десятков особей. Главная угроза — попадание в рыболовные сети.",
+   "en": "The Māui dolphin is a subspecies of Hector's dolphin living off the west coast of New Zealand's North Island and the world's rarest marine dolphin, with only a few dozen individuals left. The main threat is entanglement in fishing nets."
+  }
+ },
+ {
+  "id": 110,
+  "location": {
+   "lat": 45,
+   "lng": -30
+  },
+  "category": "underwater",
+  "image": "sei-whale.jpg",
+  "video": "",
+  "aliases": "sey kiti, sei whale, сейвал, сейвальный кит",
+  "name": {
+   "uz": "Sey kiti",
+   "ru": "Сейвал",
+   "en": "Sei Whale"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Sey kiti dunyodagi eng tez suzuvchi mo'ylovli kitlardan biri bo'lib, okeanning ochiq suvlarida planktonlar va mayda baliqlar bilan oziqlanadi. XX asrdagi ommaviy kit ovi uning sonini keskin kamaytirgan; hozirgi xavflar — kemalar bilan to'qnashuv va to'rlarga o'ralib qolish.",
+   "ru": "Сейвал — один из самых быстрых усатых китов; питается планктоном и мелкой рыбой в открытом океане. Массовый китобойный промысел XX века резко сократил его численность; сейчас угрожают столкновения с судами и запутывание в сетях.",
+   "en": "The sei whale is one of the fastest baleen whales and feeds on plankton and small fish in the open ocean. Industrial whaling in the 20th century sharply reduced its numbers; today ship strikes and entanglement are the main threats."
+  }
+ },
+ {
+  "id": 111,
+  "location": {
+   "lat": -22.7,
+   "lng": 113.7
+  },
+  "category": "underwater",
+  "image": "whale-shark.jpg",
+  "video": "",
+  "aliases": "kit akulasi, whale shark, китовая акула",
+  "name": {
+   "uz": "Kit akulasi",
+   "ru": "Китовая акула",
+   "en": "Whale Shark"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Kit akulasi dunyodagi eng yirik baliq bo'lib, planktonlar va mayda hayvonlarni filtrlab oziqlanadi, odamga xavfsiz. Iliq dengizlarda yashaydi. Xavflar — baliq ovi, kemalar bilan to'qnashuv va tasodifan ovlanib qolish.",
+   "ru": "Китовая акула — самая крупная рыба в мире; питается, отфильтровывая планктон и мелких животных, для человека безопасна. Обитает в тёплых морях. Угрозы — промысел, столкновения с судами и прилов.",
+   "en": "The whale shark is the largest fish in the world and filter-feeds on plankton and small animals; it is harmless to people. It lives in warm seas. Threats are fishing, ship strikes and bycatch."
+  }
+ },
+ {
+  "id": 112,
+  "location": {
+   "lat": 24.4,
+   "lng": -75.5
+  },
+  "category": "underwater",
+  "image": "oceanic-whitetip-shark.png",
+  "video": "",
+  "aliases": "okean oq uchli akulasi, oceanic whitetip shark, oceanic whitetip, длиннокрылая акула, океаническая белоперая акула",
+  "name": {
+   "uz": "Okean oq uchli akulasi",
+   "ru": "Длиннокрылая акула",
+   "en": "Oceanic Whitetip Shark"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Okean oq uchli akulasi ochiq okeanning iliq suvlarida yashaydi, uzun dumaloq qanotlarining uchlari oq. Bir paytlar eng ko'p tarqalgan akulalardan biri edi, ammo qanotlari uchun ovlash va uzun ilmoqli tizimlarga tushib qolish tufayli soni keskin kamaygan.",
+   "ru": "Длиннокрылая акула обитает в тёплых водах открытого океана; концы её длинных округлых плавников белые. Когда-то это была одна из самых многочисленных акул, но из-за добычи плавников и прилова на ярусах её численность резко упала.",
+   "en": "The oceanic whitetip shark lives in warm open-ocean waters and has long rounded fins with white tips. Once among the most abundant sharks, its numbers have crashed because of fin harvesting and longline bycatch."
+  }
+ },
+ {
+  "id": 113,
+  "location": {
+   "lat": 1.7,
+   "lng": -92
+  },
+  "category": "underwater",
+  "image": "scalloped-hammerhead.jpg",
+  "video": "",
+  "aliases": "bolg'a akula, scalloped hammerhead, hammerhead shark, зубчатая акула-молот, акула-молот",
+  "name": {
+   "uz": "Bolg'a akula (tishli bolg'a-baliq)",
+   "ru": "Зубчатая акула-молот",
+   "en": "Scalloped Hammerhead"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Bolg'a akula boshining bolg'aga o'xshash kengaygan shakli bilan ajraladi va iliq dengizlarda yirik to'dalar hosil qiladi. Qanotlari uchun ovlash va tasodifan to'rlarga tushib qolish uning sonini keskin kamaytirgan.",
+   "ru": "Зубчатая акула-молот отличается широкой молотообразной головой и образует крупные стаи в тёплых морях. Добыча плавников и прилов резко сократили её численность.",
+   "en": "The scalloped hammerhead is recognised by its broad hammer-shaped head and forms large schools in warm seas. Fin harvesting and bycatch have sharply reduced its numbers."
+  }
+ },
+ {
+  "id": 114,
+  "location": {
+   "lat": -17.9,
+   "lng": 123.6
+  },
+  "category": "underwater",
+  "image": "largetooth-sawfish.jpg",
+  "video": "",
+  "aliases": "katta tishli arra-baliq, arra-baliq, largetooth sawfish, freshwater sawfish, обыкновенная рыба-пила, рыба-пила",
+  "name": {
+   "uz": "Katta tishli arra-baliq",
+   "ru": "Обыкновенная рыба-пила",
+   "en": "Largetooth Sawfish"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Katta tishli arra-baliq tumshug'i uzun, ikki tomonida tishlari bor arra shaklida bo'lgan skatlarga yaqin yirik tog'ayli baliq; qirg'oq suvlarida va daryolarda yashaydi. Tumshug'i to'rlarga ilashib qolishi, yashash joylarining buzilishi va ov uning sonini keskin kamaytirgan.",
+   "ru": "Обыкновенная рыба-пила — крупный скат с вытянутым пилообразным рострумом с зубцами по бокам; обитает в прибрежных водах и реках. Из-за запутывания рострума в сетях, разрушения среды обитания и вылова её численность резко сократилась.",
+   "en": "The largetooth sawfish is a large ray with a long saw-like snout lined with teeth, living in coastal waters and rivers. Entanglement of the snout in nets, habitat destruction and fishing have sharply reduced its numbers."
+  }
+ },
+ {
+  "id": 115,
+  "location": {
+   "lat": 5.7,
+   "lng": -53.9
+  },
+  "category": "underwater",
+  "image": "leatherback-sea-turtle.jpg",
+  "video": "",
+  "aliases": "charm qobiqli dengiz toshbaqasi, leatherback sea turtle, leatherback turtle, кожистая черепаха",
+  "name": {
+   "uz": "Charm qobiqli dengiz toshbaqasi",
+   "ru": "Кожистая черепаха",
+   "en": "Leatherback Sea Turtle"
+  },
+  "status": {
+   "uz": "Zaif (IUCN: VU) — global baho",
+   "ru": "Уязвимый (IUCN: VU) — глобальная оценка",
+   "en": "Vulnerable (IUCN: VU) — global assessment"
+  },
+  "description": {
+   "uz": "Charm qobiqli dengiz toshbaqasi — dengiz toshbaqalari orasida eng yirigi; qattiq qobig'i o'rniga teriga o'xshash qatlam bilan qoplangan. Asosan meduzalar bilan oziqlanadi. Xavflar — baliq tutish asboblariga tushish, tuxumlarning yig'ilishi va plastik chiqindilarni yutish.",
+   "ru": "Кожистая черепаха — самая крупная морская черепаха; вместо твёрдого панциря у неё кожистый покров. Питается в основном медузами. Угрозы — прилов в рыболовных снастях, сбор яиц и проглатывание пластикового мусора.",
+   "en": "The leatherback is the largest sea turtle; instead of a hard shell it has a leathery covering. It feeds mainly on jellyfish. Threats are fishing bycatch, egg harvesting and ingestion of plastic debris."
+  }
+ },
+ {
+  "id": 116,
+  "location": {
+   "lat": 10.5,
+   "lng": -83.4
+  },
+  "category": "underwater",
+  "image": "green-sea-turtle.jpg",
+  "video": "",
+  "aliases": "yashil dengiz toshbaqasi, green sea turtle, green turtle, зелёная морская черепаха, зелёная черепаха",
+  "name": {
+   "uz": "Yashil dengiz toshbaqasi",
+   "ru": "Зелёная морская черепаха",
+   "en": "Green Sea Turtle"
+  },
+  "status": {
+   "uz": "Xavotir tug'dirmaydi (IUCN: LC) — global baho (2025); ayrim mintaqaviy populyatsiyalar zaif",
+   "ru": "Наименьшая озабоченность (IUCN: LC) — глобальная оценка (2025); некоторые региональные популяции уязвимы",
+   "en": "Least Concern (IUCN: LC) — global assessment (2025); some regional subpopulations remain threatened"
+  },
+  "description": {
+   "uz": "Yashil dengiz toshbaqasi tropik va subtropik dengizlarda yashaydi; kattalari asosan dengiz o'tlari bilan oziqlanadi. 2025-yilda IUCN uni «Xavf ostida» (EN) maqomidan «Xavotir tug'dirmaydi» (LC) maqomiga o'tkazdi — bu muhofaza muvaffaqiyati, biroq ayrim mintaqaviy populyatsiyalar hali ham zaif.",
+   "ru": "Зелёная морская черепаха обитает в тропических и субтропических морях; взрослые особи питаются преимущественно морскими травами. В 2025 году МСОП перевёл вид из категории «Вымирающий» (EN) в «Наименьшая озабоченность» (LC) — это успех охраны, но отдельные региональные популяции остаются уязвимыми.",
+   "en": "The green sea turtle lives in tropical and subtropical seas, and adults feed mainly on seagrass. In 2025 IUCN moved it from Endangered (EN) to Least Concern (LC) — a conservation success, though some regional populations remain at risk."
+  }
+ },
+ {
+  "id": 117,
+  "location": {
+   "lat": 30.5,
+   "lng": 114.3
+  },
+  "category": "fish",
+  "image": "chinese-paddlefish.jpg",
+  "video": "",
+  "aliases": "xitoy kuraksimon baliqi, chinese paddlefish, chinese swordfish, китайский веслонос, псефур китайский",
+  "name": {
+   "uz": "Xitoy kuraksimon baliqi",
+   "ru": "Китайский веслонос",
+   "en": "Chinese Paddlefish"
+  },
+  "status": {
+   "uz": "Butunlay yo'q bo'lgan (IUCN: EX)",
+   "ru": "Исчезнувший (IUCN: EX)",
+   "en": "Extinct (IUCN: EX)"
+  },
+  "description": {
+   "uz": "Xitoy kuraksimon baliqi Yantszi daryosining eng yirik chuchuk suv baliqlaridan biri edi. Oxirgi marta 2003-yilda qayd etilgan; 2020-yilgi tadqiqot uning 2005–2010-yillar oralig'ida yo'qolganini taxmin qildi, IUCN esa uni 2022-yilda butunlay yo'qolgan deb e'lon qildi. Sabablari — haddan tashqari ov va to'g'onlar qurilishi.",
+   "ru": "Китайский веслонос был одной из крупнейших пресноводных рыб реки Янцзы. Последний раз его регистрировали в 2003 году; исследование 2020 года оценило время вымирания в 2005–2010 годах, а МСОП в 2022 году объявил вид полностью вымершим. Причины — чрезмерный вылов и строительство плотин.",
+   "en": "The Chinese paddlefish was one of the largest freshwater fish of the Yangtze River. It was last recorded in 2003; a 2020 study estimated extinction between 2005 and 2010, and IUCN declared it Extinct in 2022. Causes were overfishing and dam construction."
+  }
+ },
+ {
+  "id": 118,
+  "location": {
+   "lat": 20.3,
+   "lng": 100.4
+  },
+  "category": "fish",
+  "image": "mekong-giant-catfish.jpg",
+  "video": "",
+  "aliases": "mekong ulkan laqqasi, mekong giant catfish, giant catfish, гигантский меконгский сом, гигантский сом",
+  "name": {
+   "uz": "Mekong ulkan laqqasi",
+   "ru": "Гигантский меконгский сом",
+   "en": "Mekong Giant Catfish"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Mekong ulkan laqqasi dunyodagi eng yirik chuchuk suv baliqlaridan biri bo'lib, Mekong daryosi bo'ylab uzoq masofaga ko'chadi. Haddan tashqari ov va to'g'onlar ko'chish yo'llarini to'sib, uning sonini keskin kamaytirgan.",
+   "ru": "Гигантский меконгский сом — одна из крупнейших пресноводных рыб мира, совершающая дальние миграции по реке Меконг. Чрезмерный вылов и плотины, перекрывающие пути миграции, резко сократили его численность.",
+   "en": "The Mekong giant catfish is one of the world's largest freshwater fish and migrates long distances along the Mekong River. Overfishing and dams that block migration routes have sharply reduced its numbers."
+  }
+ },
+ {
+  "id": 119,
+  "location": {
+   "lat": 13.5,
+   "lng": 105.97
+  },
+  "category": "fish",
+  "image": "giant-freshwater-stingray.jpg",
+  "video": "",
+  "aliases": "ulkan chuchuk suv skati, giant freshwater stingray, giant freshwater whipray, гигантский пресноводный скат",
+  "name": {
+   "uz": "Ulkan chuchuk suv skati",
+   "ru": "Гигантский пресноводный скат",
+   "en": "Giant Freshwater Stingray"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Ulkan chuchuk suv skati dunyodagi eng yirik chuchuk suv baliqlaridan biri bo'lib, Janubi-Sharqiy Osiyo daryolarida yashaydi. Tasodifan ovlanib qolish, daryolarning o'zgartirilishi va ifloslanish uning sonini kamaytirmoqda.",
+   "ru": "Гигантский пресноводный скат — одна из крупнейших пресноводных рыб, обитает в реках Юго-Восточной Азии. Прилов, изменение рек и загрязнение сокращают его численность.",
+   "en": "The giant freshwater stingray is one of the largest freshwater fish, living in rivers of Southeast Asia. Bycatch, river modification and pollution are reducing its numbers."
+  }
+ },
+ {
+  "id": 120,
+  "location": {
+   "lat": 40.9,
+   "lng": 68.8
+  },
+  "category": "fish",
+  "image": "syr-darya-shovelnose.jpg",
+  "video": "",
+  "aliases": "sirdaryo kurakburuni, sirdaryo kurakburun, syr darya shovelnose, syr darya sturgeon, сырдарьинский лопатонос, лопатонос",
+  "name": {
+   "uz": "Sirdaryo kurakburuni",
+   "ru": "Сырдарьинский лопатонос",
+   "en": "Syr Darya Shovelnose Sturgeon"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Sirdaryo kurakburuni faqat Sirdaryo havzasiga xos endemik, qadimiy turdagi ma'danli baliq; bir paytlar daryoning yuqorisidan etagigacha yashagan. Suv olinishi, to'g'onlar, ifloslanish va Orol dengizining qurishi sabab uning soni keskin kamaygan, tabiatda saqlanib qolgan-qolmaganligi shubhali. O'zbekiston Qizil kitobiga kiritilgan.",
+   "ru": "Сырдарьинский лопатонос — эндемичный реликтовый осетровый, обитавший в бассейне Сырдарьи от верховьев до устья. Забор воды, плотины, загрязнение и усыхание Аральского моря резко сократили его численность; сохранился ли он в природе — под вопросом. Внесён в Красную книгу Узбекистана.",
+   "en": "The Syr Darya shovelnose is an endemic relict sturgeon of the Syr Darya basin that once lived from the upper river to its mouth. Water abstraction, dams, pollution and the drying of the Aral Sea have sharply reduced its numbers, and whether it survives in the wild is uncertain. It is listed in the Red Data Book of Uzbekistan."
+  }
+ },
+ {
+  "id": 121,
+  "location": {
+   "lat": 42.5,
+   "lng": 59.8
+  },
+  "category": "fish",
+  "image": "ship-sturgeon.jpg",
+  "video": "",
+  "aliases": "ship, ship baliq, ship sturgeon, fringebarbel sturgeon, aral sturgeon, шип, аральский шип",
+  "name": {
+   "uz": "Ship",
+   "ru": "Шип",
+   "en": "Ship Sturgeon"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Ship — yirik, o'tkinchi osyotrsimon baliq bo'lib, Orol, Kaspiy va Qora dengiz havzalarida tarqalgan. O'zbekistonda Amudaryoning quyi va o'rta oqimida uchraydi, ilgari Orol dengizi va Sirdaryoda ham yashagan. Xavflar — to'g'onlar, haddan tashqari ov va yashash joylarining buzilishi. O'zbekiston Qizil kitobiga kiritilgan.",
+   "ru": "Шип — крупный проходной осетровый, распространённый в бассейнах Аральского, Каспийского и Чёрного морей. В Узбекистане встречается в нижнем и среднем течении Амударьи, ранее обитал также в Аральском море и Сырдарье. Угрозы — плотины, чрезмерный вылов и деградация мест обитания. Внесён в Красную книгу Узбекистана.",
+   "en": "The ship sturgeon is a large migratory sturgeon found in the Aral, Caspian and Black Sea basins. In Uzbekistan it occurs in the lower and middle Amu Darya and formerly also lived in the Aral Sea and the Syr Darya. Threats are dams, overfishing and habitat degradation. It is listed in the Red Data Book of Uzbekistan."
+  }
+ },
+ {
+  "id": 122,
+  "location": {
+   "lat": 41.5,
+   "lng": 64
+  },
+  "category": "reptiles",
+  "image": "central-asian-tortoise.jpg",
+  "video": "",
+  "aliases": "o'rta osiyo toshbaqasi, toshbaqa, central asian tortoise, horsfield's tortoise, russian tortoise, среднеазиатская черепаха, степная черепаха",
+  "name": {
+   "uz": "O'rta Osiyo toshbaqasi",
+   "ru": "Среднеазиатская черепаха",
+   "en": "Central Asian Tortoise"
+  },
+  "status": {
+   "uz": "Zaif (IUCN: VU)",
+   "ru": "Уязвимый (IUCN: VU)",
+   "en": "Vulnerable (IUCN: VU)"
+  },
+  "description": {
+   "uz": "O'rta Osiyo toshbaqasi cho'l va dasht hududlarida yashaydi, issiq va quruq davrlarni inda o'tkazib, bahorda qisqa vaqt faol bo'ladi. O'zbekistonda keng tarqalgan. Xavflar — uy hayvoni sifatida tutish, yashash joylarining haydalishi va yaylov bosimi.",
+   "ru": "Среднеазиатская черепаха обитает в пустынях и степях, жаркое сухое время пережидает в норе и активна лишь короткий период весной. В Узбекистане широко распространена. Угрозы — отлов для содержания в неволе, распашка мест обитания и выпас скота.",
+   "en": "The Central Asian tortoise lives in deserts and steppes, spending hot dry periods in burrows and being active only for a short time in spring. It is widespread in Uzbekistan. Threats are capture for the pet trade, ploughing of habitat and grazing pressure."
+  }
+ },
+ {
+  "id": 123,
+  "location": {
+   "lat": 31,
+   "lng": 29
+  },
+  "category": "reptiles",
+  "image": "egyptian-tortoise.jpg",
+  "video": "",
+  "aliases": "misr toshbaqasi, egyptian tortoise, kleinmann's tortoise, египетская черепаха",
+  "name": {
+   "uz": "Misr toshbaqasi",
+   "ru": "Египетская черепаха",
+   "en": "Egyptian Tortoise"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Misr toshbaqasi dunyodagi eng kichik toshbaqalardan biri bo'lib, Misr va Liviyaning qurg'oqchil qirg'oq hududlarida yashaydi. Uy hayvoni uchun noqonuniy tutish va yashash joylarining yo'qolishi uning sonini keskin kamaytirgan.",
+   "ru": "Египетская черепаха — одна из самых маленьких черепах мира, обитает в засушливых прибрежных районах Египта и Ливии. Незаконный отлов для торговли и потеря мест обитания резко сократили её численность.",
+   "en": "The Egyptian tortoise is one of the world's smallest tortoises, living in the arid coastal regions of Egypt and Libya. Illegal collection for the pet trade and habitat loss have sharply reduced its numbers."
+  }
+ },
+ {
+  "id": 124,
+  "location": {
+   "lat": -24.5,
+   "lng": 45.5
+  },
+  "category": "reptiles",
+  "image": "radiated-tortoise.jpg",
+  "video": "",
+  "aliases": "nurli toshbaqa, radiated tortoise, лучистая черепаха",
+  "name": {
+   "uz": "Nurli toshbaqa",
+   "ru": "Лучистая черепаха",
+   "en": "Radiated Tortoise"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Nurli toshbaqa qobig'idagi yulduzsimon nurli naqshi bilan mashhur, faqat Madagaskarning janubidagi quruq tikanli o'rmonlarda yashaydi. Xavflar — go'sht uchun ovlash, uy hayvoni savdosi uchun noqonuniy tutish va yashash joylarining yo'qolishi.",
+   "ru": "Лучистая черепаха известна звездчатым узором на панцире и обитает только в сухих колючих лесах юга Мадагаскара. Угрозы — добыча на мясо, незаконный отлов для торговли и потеря мест обитания.",
+   "en": "The radiated tortoise is known for the star-like pattern on its shell and lives only in the dry spiny forests of southern Madagascar. Threats are hunting for meat, illegal collection for the pet trade and habitat loss."
+  }
+ },
+ {
+  "id": 125,
+  "location": {
+   "lat": -16,
+   "lng": 45.3
+  },
+  "category": "reptiles",
+  "image": "angonoka-tortoise.jpg",
+  "video": "",
+  "aliases": "angonoka, omoch toshbaqasi, ploughshare tortoise, angonoka tortoise, ангоноки, плужная черепаха",
+  "name": {
+   "uz": "Angonoka (omoch toshbaqasi)",
+   "ru": "Мадагаскарская плоскоспинная черепаха (ангоноки)",
+   "en": "Ploughshare Tortoise"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Angonoka dunyodagi eng noyob quruqlik toshbaqalaridan biri bo'lib, faqat Madagaskarning shimoli-g'arbidagi Bali ko'rfazi atrofida yashaydi. Xavflar — noqonuniy tutish va savdo, o'rmon yong'inlari va yashash joylarining yo'qolishi.",
+   "ru": "Ангоноки — одна из самых редких сухопутных черепах мира, обитает только вокруг залива Бали на северо-западе Мадагаскара. Угрозы — незаконный отлов и торговля, пожары и потеря мест обитания.",
+   "en": "The ploughshare tortoise (angonoka) is one of the world's rarest land tortoises and lives only around Baly Bay in north-western Madagascar. Threats are illegal collection and trade, bush fires and habitat loss."
+  }
+ },
+ {
+  "id": 126,
+  "location": {
+   "lat": 27.5,
+   "lng": 84.3
+  },
+  "category": "reptiles",
+  "image": "gharial.jpg",
+  "video": "",
+  "aliases": "gavial, gharial, gavialis, гавиал, гангский гавиал",
+  "name": {
+   "uz": "Gavial",
+   "ru": "Гавиал",
+   "en": "Gharial"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Gavial ingichka, uzun tumshug'i bilan baliq tutishga moslashgan timsohsimon sudralib yuruvchi; Hindiston yarimorolining toza daryolarida yashaydi. Xavflar — baliq tutish to'rlariga tushish, to'g'onlar, qum qazib olish va daryo yashash joylarining o'zgarishi.",
+   "ru": "Гавиал — крокодилоподобная рептилия с тонкой длинной мордой, приспособленной для ловли рыбы; обитает в чистых реках Индостана. Угрозы — попадание в рыболовные сети, плотины, добыча песка и изменение речной среды.",
+   "en": "The gharial is a crocodilian with a long thin snout adapted for catching fish, living in the clean rivers of the Indian subcontinent. Threats are fishing-net entanglement, dams, sand mining and changes to river habitat."
+  }
+ },
+ {
+  "id": 127,
+  "location": {
+   "lat": 17.3,
+   "lng": 122.2
+  },
+  "category": "reptiles",
+  "image": "philippine-crocodile.jpg",
+  "video": "",
+  "aliases": "filippin timsohi, philippine crocodile, mindoro crocodile, филиппинский крокодил",
+  "name": {
+   "uz": "Filippin timsohi",
+   "ru": "Филиппинский крокодил",
+   "en": "Philippine Crocodile"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Filippin timsohi faqat Filippinga xos kichik chuchuk suv timsohi. Tabiatda juda kam qolgan; xavflar — ovlash, baliq tutishning portlovchi va zaharli usullari hamda yashash joylarining yo'qolishi. Mahalliy hamjamiyatlar bilan hamkorlikdagi muhofaza dasturlari mavjud.",
+   "ru": "Филиппинский крокодил — небольшой пресноводный крокодил, эндемик Филиппин. В природе остался в очень малом числе; угрозы — охота, варварские методы рыбной ловли и потеря мест обитания. Действуют охранные программы с участием местных общин.",
+   "en": "The Philippine crocodile is a small freshwater crocodile endemic to the Philippines. Very few remain in the wild; threats are hunting, destructive fishing methods and habitat loss. Conservation programmes involving local communities are under way."
+  }
+ },
+ {
+  "id": 128,
+  "location": {
+   "lat": 11.5,
+   "lng": 103.5
+  },
+  "category": "reptiles",
+  "image": "siamese-crocodile.jpg",
+  "video": "",
+  "aliases": "siam timsohi, siamese crocodile, сиамский крокодил",
+  "name": {
+   "uz": "Siam timsohi",
+   "ru": "Сиамский крокодил",
+   "en": "Siamese Crocodile"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Siam timsohi Janubi-Sharqiy Osiyoning chuchuk suv botqoqlik va sekin oqar daryolarida yashaydi. Tabiatdagi populyatsiyasi juda kichik; xavflar — yashash joylarining yo'qolishi, ov va boshqa timsoh turlari bilan chatishish.",
+   "ru": "Сиамский крокодил обитает в пресноводных болотах и медленных реках Юго-Восточной Азии. Его дикая популяция очень мала; угрозы — потеря мест обитания, охота и гибридизация с другими видами крокодилов.",
+   "en": "The Siamese crocodile lives in freshwater swamps and slow rivers of Southeast Asia. Its wild population is very small; threats are habitat loss, hunting and hybridisation with other crocodile species."
+  }
+ },
+ {
+  "id": 129,
+  "location": {
+   "lat": 31,
+   "lng": 118.5
+  },
+  "category": "reptiles",
+  "image": "chinese-alligator.jpg",
+  "video": "",
+  "aliases": "xitoy alligatori, chinese alligator, yangtze alligator, китайский аллигатор, янцзыйский аллигатор",
+  "name": {
+   "uz": "Xitoy alligatori",
+   "ru": "Китайский аллигатор",
+   "en": "Chinese Alligator"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Xitoy alligatori Yantszi daryosining quyi oqimidagi kichik hududga xos kichik alligator turi; qishda uyquga ketadi. Tabiatdagi populyatsiyasi juda kichik; xavflar — yashash joylarining qishloq xo'jaligiga aylantirilishi va ifloslanish.",
+   "ru": "Китайский аллигатор — небольшой аллигатор, эндемик ограниченного района нижнего течения Янцзы; зимой впадает в спячку. Дикая популяция очень мала; угрозы — превращение мест обитания в сельхозугодья и загрязнение.",
+   "en": "The Chinese alligator is a small alligator endemic to a limited area of the lower Yangtze and hibernates in winter. Its wild population is very small; threats are conversion of habitat to farmland and pollution."
+  }
+ },
+ {
+  "id": 130,
+  "location": {
+   "lat": -8.55,
+   "lng": 119.49
+  },
+  "category": "reptiles",
+  "image": "komodo-dragon.jpg",
+  "video": "",
+  "aliases": "komodo ajdahosi, komodo dragon, komodo monitor, комодский варан, комодский дракон",
+  "name": {
+   "uz": "Komodo ajdahosi",
+   "ru": "Комодский варан",
+   "en": "Komodo Dragon"
+  },
+  "status": {
+   "uz": "Xavf ostida (IUCN: EN)",
+   "ru": "Вымирающий (IUCN: EN)",
+   "en": "Endangered (IUCN: EN)"
+  },
+  "description": {
+   "uz": "Komodo ajdahosi dunyodagi eng yirik tirik kaltakesak bo'lib, faqat Indoneziyaning Komodo, Rinka, Flores va ayrim kichik orollarida yashaydi. Xavflar — yashash joylarining yo'qolishi, o'lja hayvonlarining kamayishi va iqlim o'zgarishi tufayli dengiz sathining ko'tarilishi.",
+   "ru": "Комодский варан — самая крупная из ныне живущих ящериц, обитает только на островах Комодо, Ринча, Флорес и некоторых малых островах Индонезии. Угрозы — потеря мест обитания, сокращение численности добычи и повышение уровня моря из-за изменения климата.",
+   "en": "The Komodo dragon is the largest living lizard and lives only on the Indonesian islands of Komodo, Rinca, Flores and a few small islands. Threats are habitat loss, declining prey and sea-level rise caused by climate change."
+  }
+ },
+ {
+  "id": 131,
+  "location": {
+   "lat": 30,
+   "lng": 110
+  },
+  "category": "amphibians",
+  "image": "chinese-giant-salamander.jpg",
+  "video": "",
+  "aliases": "xitoy ulkan salamandrasi, chinese giant salamander, giant salamander, китайская гигантская саламандра, гигантская саламандра",
+  "name": {
+   "uz": "Xitoy ulkan salamandrasi",
+   "ru": "Китайская гигантская саламандра",
+   "en": "Chinese Giant Salamander"
+  },
+  "status": {
+   "uz": "Kritik xavf ostida (IUCN: CR)",
+   "ru": "На грани исчезновения (IUCN: CR)",
+   "en": "Critically Endangered (IUCN: CR)"
+  },
+  "description": {
+   "uz": "Xitoy ulkan salamandrasi dunyodagi eng yirik amfibiya bo'lib, uzunligi bir yarim metrdan oshishi mumkin; Xitoyning tog'li toza oqar suvlarida yashaydi. Xavflar — go'sht uchun haddan tashqari ovlash, yashash joylarining buzilishi va ifloslanish.",
+   "ru": "Китайская гигантская саламандра — крупнейшее земноводное мира, длина может превышать полтора метра; обитает в чистых горных водотоках Китая. Угрозы — чрезмерный вылов на мясо, разрушение мест обитания и загрязнение.",
+   "en": "The Chinese giant salamander is the world's largest amphibian, reaching over one and a half metres, and lives in clean mountain streams of China. Threats are overharvesting for food, habitat destruction and pollution."
+  }
+ }
+]

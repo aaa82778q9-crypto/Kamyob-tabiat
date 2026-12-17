@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boshqaruv paneli — KAMYOB TABIAT</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="/manifest.json">
+<link rel="apple-touch-icon" href="/img/logo.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin.css">
+<script src="/js/csrf.js"></script>
+</head>
+<body class="admin-body">
+
+  <header class="admin-header">
+    <div class="admin-header-inner">
+      <h1>🌿 Boshqaruv paneli</h1>
+      <div class="admin-header-actions">
+        <a href="home.html" class="btn-ghost">Saytga qaytish</a>
+        <button type="button" id="logoutBtn" class="btn-ghost">Chiqish</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-main">
+
+    <section class="admin-card" id="cmsCard"><div id="cmsRoot"></div></section>
+
+    <section class="admin-card">
+      <h2>Ommaviy import (Excel/CSV)</h2>
+      <p class="admin-csv-note">
+        Ko'plab turni birdaniga qo'shish yoki yangilash uchun CSV fayl yuklang.
+        Avval namuna faylni yuklab oling, uni Excel'da to'ldiring, so'ng shu yerga qaytadan yuklang.
+        <code>id</code> ustuni bo'sh qoldirilsa — yangi tur qo'shiladi; mavjud ID yozilsa — o'sha tur yangilanadi.
+      </p>
+      <div class="admin-csv-actions">
+        <a href="/api/admin/import-template" class="btn-ghost" download>Namuna CSV yuklab olish</a>
+        <input type="file" id="csvFile" accept=".csv" aria-label="CSV faylni tanlang">
+        <button type="button" id="csvImportBtn" class="btn-gold">Import qilish</button>
+      </div>
+      <div id="csvResult" class="admin-csv-result"></div>
+    </section>
+
+    <section class="admin-card" id="formCard">
+      <h2 id="formTitle">Yangi tur qo'shish</h2>
+      <form id="speciesForm" class="admin-form">
+        <input type="hidden" id="editId" value="">
+
+        <div class="admin-grid">
+          <label class="field">
+            <span>Turkum *</span>
+            <select id="f_category" required>
+              <option value="plants">O'simliklar</option>
+              <option value="animals">Hayvonlar</option>
+              <option value="underwater">Suv osti</option>
+              <option value="birds">Qushlar</option>
+              <option value="fish">Baliqlar</option>
+              <option value="reptiles">Sudralib yuruvchilar</option>
+              <option value="amphibians">Amfibiyalar</option>
+              <option value="insects">Hasharotlar</option>
+              <option value="fungi">Zamburug'lar</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Rasm</span>
+            <input type="file" id="f_image_file" accept="image/jpeg,image/png,image/webp,image/gif">
+            <input type="hidden" id="f_image">
+            <div id="imagePreviewWrap" class="admin-image-preview-wrap">
+              <img id="imagePreview" class="admin-image-preview" alt="" hidden>
+              <span id="imageUploadStatus" class="admin-image-status"></span>
+            </div>
+          </label>
+          <label class="field">
+            <span>Video havolasi (ixtiyoriy)</span>
+            <input type="text" id="f_video" placeholder="https://youtube.com/...">
+          </label>
+          <label class="field">
+            <span>Qidiruv kalit so'zlari (vergul bilan)</span>
+            <input type="text" id="f_aliases" placeholder="panda, big panda, катта панда">
+          </label>
+          <label class="field">
+            <span>Kenglik (lat) — xaritada ko'rsatish uchun</span>
+            <input type="text" id="f_lat" placeholder="masalan: 41.3">
+          </label>
+          <label class="field">
+            <span>Uzunlik (lng) — xaritada ko'rsatish uchun</span>
+            <input type="text" id="f_lng" placeholder="masalan: 69.3">
+          </label>
+        </div>
+
+        <div class="admin-lang-block">
+          <h3>🇺🇿 O'zbekcha (majburiy)</h3>
+          <div class="admin-grid">
+            <label class="field"><span>Nomi *</span><input type="text" id="f_name_uz" required></label>
+            <label class="field"><span>Holati *</span><input type="text" id="f_status_uz" required placeholder="masalan: Xavf ostida"></label>
+          </div>
+          <label class="field"><span>Tavsifi *</span><textarea id="f_description_uz" rows="4" required></textarea></label>
+        </div>
+
+        <div class="admin-lang-block">
+          <h3>🇷🇺 Ruscha (ixtiyoriy)</h3>
+          <div class="admin-grid">
+            <label class="field"><span>Nomi</span><input type="text" id="f_name_ru"></label>
+            <label class="field"><span>Holati</span><input type="text" id="f_status_ru"></label>
+          </div>
+          <label class="field"><span>Tavsifi</span><textarea id="f_description_ru" rows="4"></textarea></label>
+        </div>
+
+        <div class="admin-lang-block">
+          <h3>🇬🇧 Inglizcha (ixtiyoriy)</h3>
+          <div class="admin-grid">
+            <label class="field"><span>Nomi</span><input type="text" id="f_name_en"></label>
+            <label class="field"><span>Holati</span><input type="text" id="f_status_en"></label>
+          </div>
+          <label class="field"><span>Tavsifi</span><textarea id="f_description_en" rows="4"></textarea></label>
+        </div>
+
+        <div class="admin-form-actions">
+          <button type="submit" class="btn-gold">Saqlash</button>
+          <button type="button" id="cancelEditBtn" class="btn-ghost" hidden>Bekor qilish</button>
+          <span id="formMsg" class="admin-msg"></span>
+        </div>
+      </form>
+    </section>
+
+    <section class="admin-card" id="donationsCard" hidden>
+      <h2>Xayriyalar</h2>
+      <p class="admin-donation-summary" id="donationSummary"></p>
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr><th>Sana</th><th>Summa</th><th>Holat</th><th>Buyurtma ID</th></tr>
+          </thead>
+          <tbody id="donationsTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="admin-card">
+      <h2>Mavjud turlar (<span id="speciesCount">0</span>)</h2>
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr><th>ID</th><th>Rasm</th><th>Nomi (UZ)</th><th>Turkum</th><th>Amallar</th></tr>
+          </thead>
+          <tbody id="speciesTableBody">
+            <tr><td colspan="5">Yuklanmoqda…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+<script>
+const CATEGORY_LABEL = { plants: "O'simliklar", animals: "Hayvonlar", underwater: "Suv osti", birds: "Qushlar" };
+let allSpecies = [];
+
+async function checkAccess() {
+  const r = await fetch("/api/admin/whoami", { credentials: "same-origin" });
+  if (!r.ok) throw new Error(`Admin tekshiruvi bajarilmadi (HTTP ${r.status})`);
+  const data = await r.json();
+  if (!data.isAdmin) {
+    document.body.innerHTML = '<div class="admin-access-denied">' +
+      '<h1>Ruxsat yo\'q</h1><p>Bu sahifa faqat administrator uchun.</p>' +
+      '<p><a href="home.html">Bosh sahifaga qaytish</a></p></div>';
+    return false;
+  }
+  return true;
+}
+
+async function loadSpecies() {
+  const tbody = document.getElementById("speciesTableBody");
+  tbody.innerHTML = '<tr><td colspan="5">Yuklanmoqda…</td></tr>';
+  try {
+    const r = await fetch("/api/admin/species");
+    if (!r.ok) throw new Error("Yuklab bo'lmadi");
+    const data = await r.json();
+    allSpecies = data.results.map(s => ({
+      ...s,
+      name: s.name || s.names || {},
+      status: s.status || s.status_text || {},
+      description: s.description || (s.text && s.text.description) || {},
+      location: s.location || (s.lat != null && s.lng != null ? { lat: s.lat, lng: s.lng } : null)
+    }));
+    document.getElementById("speciesCount").textContent = data.count;
+    tbody.innerHTML = allSpecies.map(s => `
+      <tr>
+        <td>${s.id}</td>
+        <td>${s.image ? `<img src="img/${encodeURIComponent(s.image)}" alt="" class="admin-thumb">` : "—"}</td>
+        <td>${escapeHtml(s.name.uz)}</td>
+        <td>${CATEGORY_LABEL[s.category] || s.category}</td>
+        <td>
+          <button type="button" class="btn-ghost admin-btn-sm" data-edit="${s.id}">Tahrirlash</button>
+          <button type="button" class="btn-ghost admin-btn-sm admin-btn-danger" data-delete="${s.id}">O'chirish</button>
+        </td>
+      </tr>
+    `).join("");
+  } catch (e) {
+    tbody.innerHTML = `<tr><td colspan="5">Xatolik: ${e.message}</td></tr>`;
+  }
+}
+
+function escapeHtml(str) {
+  return String(str || "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+}
+
+function showImagePreview(filename) {
+  const img = document.getElementById("imagePreview");
+  if (filename) {
+    img.src = `img/${encodeURIComponent(filename)}`;
+    img.hidden = false;
+  } else {
+    img.hidden = true;
+    img.src = "";
+  }
+}
+
+function fillForm(s) {
+  document.getElementById("editId").value = s.id;
+  document.getElementById("f_category").value = s.category;
+  document.getElementById("f_image").value = s.image || "";
+  document.getElementById("f_video").value = s.video || "";
+  document.getElementById("f_aliases").value = s.aliases || "";
+  document.getElementById("f_lat").value = (s.location && s.location.lat != null) ? s.location.lat : "";
+  document.getElementById("f_lng").value = (s.location && s.location.lng != null) ? s.location.lng : "";
+  document.getElementById("f_name_uz").value = s.name.uz || "";
+  document.getElementById("f_name_ru").value = s.name.ru || "";
+  document.getElementById("f_name_en").value = s.name.en || "";
+  document.getElementById("f_status_uz").value = s.status.uz || "";
+  document.getElementById("f_status_ru").value = s.status.ru || "";
+  document.getElementById("f_status_en").value = s.status.en || "";
+  document.getElementById("f_description_uz").value = s.description.uz || "";
+  document.getElementById("f_description_ru").value = s.description.ru || "";
+  document.getElementById("f_description_en").value = s.description.en || "";
+  document.getElementById("formTitle").textContent = `#${s.id} — tahrirlash`;
+  document.getElementById("cancelEditBtn").hidden = false;
+  document.getElementById("imageUploadStatus").textContent = "";
+  showImagePreview(s.image);
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function resetForm() {
+  document.getElementById("speciesForm").reset();
+  document.getElementById("editId").value = "";
+  document.getElementById("f_image").value = "";
+  document.getElementById("imageUploadStatus").textContent = "";
+  showImagePreview(null);
+  document.getElementById("formTitle").textContent = "Yangi tur qo'shish";
+  document.getElementById("cancelEditBtn").hidden = true;
+}
+
+document.getElementById("f_image_file").addEventListener("change", async (e) => {
+  const file = e.target.files[0];
+  const status = document.getElementById("imageUploadStatus");
+  if (!file) return;
+  status.textContent = "Yuklanmoqda…";
+  const formData = new FormData();
+  formData.append("image", file);
+  try {
+    const r = await fetch("/api/admin/upload-image", { method: "POST", body: formData });
+    const data = await r.json();
+    if (!r.ok) throw new Error(data.error || "Xatolik yuz berdi.");
+    document.getElementById("f_image").value = data.filename;
+    showImagePreview(data.filename);
+    status.textContent = "Yuklandi ✓";
+  } catch (err) {
+    status.textContent = err.message;
+  }
+});
+
+document.getElementById("csvImportBtn").addEventListener("click", async () => {
+  const fileInput = document.getElementById("csvFile");
+  const resultBox = document.getElementById("csvResult");
+  const file = fileInput.files[0];
+  if (!file) { resultBox.textContent = "Avval fayl tanlang."; return; }
+
+  resultBox.textContent = "Yuklanmoqda…";
+  const formData = new FormData();
+  formData.append("file", file);
+  try {
+    const r = await fetch("/api/admin/import-csv", { method: "POST", body: formData });
+    const data = await r.json();
+    if (!r.ok) throw new Error(data.error || "Xatolik yuz berdi.");
+    let msg = `✓ ${data.created} ta yangi tur qo'shildi, ${data.updated} ta yangilandi.`;
+    if (data.failed.length) {
+      msg += `<br><span class="admin-csv-error-count">${data.failed.length} ta qatorda xatolik:</span><ul class="admin-csv-errors">` +
+        data.failed.map(f => `<li>${f.row}-qator: ${escapeHtml(f.error)}</li>`).join("") + "</ul>";
+    }
+    resultBox.innerHTML = msg;
+    fileInput.value = "";
+    loadSpecies();
+  } catch (err) {
+    resultBox.textContent = err.message;
+  }
+});
+
+document.getElementById("cancelEditBtn").addEventListener("click", resetForm);
+
+document.getElementById("speciesTableBody").addEventListener("click", async (e) => {
+  const button = e.target.closest("button[data-edit], button[data-delete]");
+  if (!button) return;
+  const editId = button.dataset.edit;
+  const deleteId = button.dataset.delete;
+  if (editId) {
+    const s = allSpecies.find(x => String(x.id) === editId);
+    if (s) fillForm(s);
+  }
+  if (deleteId) {
+    if (!confirm(`#${deleteId} turini rostdan ham o'chirmoqchimisiz?`)) return;
+    try {
+      const r = await fetch(`/api/admin/species/${deleteId}`, { method: "DELETE" });
+      const data = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(data.error || `HTTP ${r.status}`);
+      await loadSpecies();
+    } catch (err) {
+      alert(`O'chirishda xatolik: ${err.message}`);
+    }
+  }
+});
+
+document.getElementById("speciesForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const submitButton = e.submitter;
+  const msg = document.getElementById("formMsg");
+  if (submitButton) submitButton.disabled = true;
+  msg.textContent = "Saqlanmoqda…";
+  msg.className = "admin-msg";
+
+  const editId = document.getElementById("editId").value;
+  const body = {
+    category: document.getElementById("f_category").value,
+    image: document.getElementById("f_image").value,
+    video: document.getElementById("f_video").value,
+    aliases: document.getElementById("f_aliases").value,
+    lat: document.getElementById("f_lat").value,
+    lng: document.getElementById("f_lng").value,
+    name_uz: document.getElementById("f_name_uz").value,
+    name_ru: document.getElementById("f_name_ru").value,
+    name_en: document.getElementById("f_name_en").value,
+    status_uz: document.getElementById("f_status_uz").value,
+    status_ru: document.getElementById("f_status_ru").value,
+    status_en: document.getElementById("f_status_en").value,
+    description_uz: document.getElementById("f_description_uz").value,
+    description_ru: document.getElementById("f_description_ru").value,
+    description_en: document.getElementById("f_description_en").value
+  };
+
+  try {
+    const url = editId ? `/api/admin/species/${editId}` : "/api/admin/species";
+    const method = editId ? "PUT" : "POST";
+    const r = await fetch(url, { method, headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    const data = await r.json();
+    if (!r.ok) throw new Error(data.error || "Xatolik yuz berdi.");
+    msg.textContent = "Saqlandi ✓";
+    msg.className = "admin-msg admin-msg-ok";
+    resetForm();
+    loadSpecies();
+  } catch (err) {
+    msg.textContent = err.message;
+    msg.className = "admin-msg admin-msg-error";
+  } finally {
+    if (submitButton) submitButton.disabled = false;
+  }
+});
+
+document.getElementById("logoutBtn").addEventListener("click", async () => {
+  await fetch("/api/auth/logout", { method: "POST" });
+  location.href = "index.html";
+});
+
+async function loadDonations() {
+  const card = document.getElementById("donationsCard");
+  const tbody = document.getElementById("donationsTableBody");
+  try {
+    const r = await fetch("/api/admin/donations");
+    if (!r.ok) return;
+    const data = await r.json();
+    if (!data.count) return; // hech qanday xayriya bo'lmasa bo'limni ko'rsatmaymiz
+    card.hidden = false;
+    document.getElementById("donationSummary").textContent =
+      `Jami ${data.count} ta urinish, ${data.paidCount} tasi to'langan — umumiy ${data.totalPaid.toLocaleString("uz-UZ")} so'm`;
+    const STATUS_LABEL = { paid: "To'langan", pending: "Kutilmoqda", prepared: "Tasdiqlanmoqda", cancelled: "Bekor qilingan" };
+    tbody.innerHTML = data.results.map(d => `
+      <tr>
+        <td>${new Date(d.created).toLocaleString("uz-UZ")}</td>
+        <td>${Number(d.amount).toLocaleString("uz-UZ")} so'm</td>
+        <td>${STATUS_LABEL[d.status] || escapeHtml(d.status)}</td>
+        <td class="admin-donation-id">${escapeHtml(d.id)}</td>
+      </tr>
+    `).join("");
+  } catch (e) { /* xayriya bo'limi ixtiyoriy — xato bo'lsa shunchaki ko'rsatilmaydi */ }
+}
+
+(async () => {
+  try {
+    const ok = await checkAccess();
+    if (ok) { loadSpecies(); loadDonations(); }
+  } catch (err) {
+    document.getElementById("speciesTableBody").innerHTML = `<tr><td colspan="5">Admin sahifasi ishga tushmadi: ${escapeHtml(err.message)}</td></tr>`;
+    document.getElementById("formMsg").textContent = err.message;
+  }
+})();
+</script>
+<script src="/js/admin-cms.js"></script>
+</body>
+</html>

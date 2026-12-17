@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-tr-uz="AI yordamchi — Kamyob Tabiat" data-tr-ru="AI-помощник — Kamyob Tabiat" data-tr-en="AI assistant — Kamyob Tabiat">AI yordamchi — Kamyob Tabiat</title>
+<meta name="description" content="Qizil kitob, noyob turlar va saytdan foydalanish bo'yicha savollarga javob beruvchi AI yordamchi." data-tr-uz="Qizil kitob, noyob turlar va saytdan foydalanish bo'yicha savollarga javob beruvchi AI yordamchi." data-tr-ru="AI-помощник отвечает на вопросы о Красной книге, редких видах и работе с сайтом." data-tr-en="An AI assistant answering questions about the Red Book, rare species and using the site.">
+<link rel="icon" href="./img/logo.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0b120c">
+<link rel="apple-touch-icon" href="./img/logo.png">
+<link rel="canonical" href="https://kamyobtabiat.uz/assistant.html">
+<meta name="robots" content="noindex, follow">
+<link rel="stylesheet" href="./css/style.css">
+<link rel="stylesheet" href="/css/assistant.css">
+</head>
+<body class="ai-page">
+
+<div class="ai-bg" aria-hidden="true"><span class="ai-orb o1"></span><span class="ai-orb o2"></span><span class="ai-orb o3"></span></div>
+
+<main class="ai-shell">
+  <header class="ai-top">
+    <a href="home.html" class="brand">
+      <img src="./img/logo.png" alt="">
+      <span class="brand-word">Kamyob <b>Tabiat</b></span>
+    </a>
+    <div class="ai-top-right">
+      <button class="ai-theme" id="aiTheme" type="button" aria-label="Mavzu" data-tr-aria-uz="Mavzu" data-tr-aria-ru="Тема" data-tr-aria-en="Theme">☼</button>
+      <div class="lang-switch" id="aiLang" aria-label="Til tanlash" data-tr-aria-uz="Til tanlash" data-tr-aria-ru="Выбор языка" data-tr-aria-en="Select language">
+        <button type="button" data-lang="uz">UZ</button><button type="button" data-lang="ru">RU</button><button type="button" data-lang="en">EN</button>
+      </div>
+      <a href="home.html" class="ai-close" id="aiClose" aria-label="Yopish va saytga qaytish" data-tr-aria-uz="Yopish va saytga qaytish" data-tr-aria-ru="Закрыть и вернуться на сайт" data-tr-aria-en="Close and return to the site"><span aria-hidden="true">×</span></a>
+    </div>
+  </header>
+
+  <div class="ai-layout">
+    <aside class="ai-side" aria-label="Mavzular" data-tr-aria-uz="Mavzular" data-tr-aria-ru="Темы" data-tr-aria-en="Topics">
+      <span class="ai-badge-lg">✦ AI</span>
+      <h1 data-tr-uz="AI yordamchi" data-tr-ru="AI-помощник" data-tr-en="AI assistant">AI yordamchi</h1>
+      <p class="ai-lead" data-tr-uz="Men faqat tabiat va shu saytdan foydalanish bo'yicha yordam beraman. Boshqa mavzularda (avtomobil, film, o'yin va h.k.) javob bermayman." data-tr-ru="Я помогаю только по теме природы и работы с сайтом. На другие темы (автомобили, фильмы, игры и т. д.) не отвечаю." data-tr-en="I only help with nature and with using this site. I do not answer about other topics (cars, films, games, etc.).">Men faqat tabiat va shu saytdan foydalanish bo'yicha yordam beraman. Boshqa mavzularda (avtomobil, film, o'yin va h.k.) javob bermayman.</p>
+
+      <div class="ai-topic">
+        <span class="ai-topic-ico" aria-hidden="true">🌿</span>
+        <div>
+          <h2 data-tr-uz="Tabiat va Qizil kitob" data-tr-ru="Природа и Красная книга" data-tr-en="Nature and the Red Book">Tabiat va Qizil kitob</h2>
+          <p data-tr-uz="Hayvonlar, qushlar, baliqlar, o'simliklar, zamburug'lar, hasharotlar; IUCN holati, xavflar, muhofaza." data-tr-ru="Животные, птицы, рыбы, растения, грибы, насекомые; статус МСОП, угрозы, охрана." data-tr-en="Animals, birds, fish, plants, fungi, insects; IUCN status, threats, conservation.">Hayvonlar, qushlar, baliqlar, o'simliklar, zamburug'lar, hasharotlar; IUCN holati, xavflar, muhofaza.</p>
+        </div>
+      </div>
+      <div class="ai-topic">
+        <span class="ai-topic-ico" aria-hidden="true">🧭</span>
+        <div>
+          <h2 data-tr-uz="Saytdan foydalanish" data-tr-ru="Работа с сайтом" data-tr-en="Using the site">Saytdan foydalanish</h2>
+          <p data-tr-uz="Qidiruv, rejimlar, taqqoslash, sevimlilar va muammolarni hal qilish." data-tr-ru="Поиск, режимы, сравнение, избранное и решение проблем." data-tr-en="Search, modes, compare, favorites and fixing problems.">Qidiruv, rejimlar, taqqoslash, sevimlilar va muammolarni hal qilish.</p>
+        </div>
+      </div>
+
+      <p class="ai-note" data-tr-uz="Javoblar sayt bazasiga asoslanadi. Muhim ma'lumotni manba bilan tekshiring." data-tr-ru="Ответы основаны на базе сайта. Важные данные проверяйте по источникам." data-tr-en="Answers are based on the site database. Verify important facts against the sources.">Javoblar sayt bazasiga asoslanadi. Muhim ma'lumotni manba bilan tekshiring.</p>
+    </aside>
+
+    <section class="ai-chat" aria-label="Suhbat" data-tr-aria-uz="Suhbat" data-tr-aria-ru="Чат" data-tr-aria-en="Chat">
+      <div class="ai-log" id="aiLog" role="log" aria-live="polite"></div>
+      <div class="ai-chips" id="aiChips"></div>
+      <form class="ai-form" id="aiForm" autocomplete="off">
+        <input type="text" id="aiInput" maxlength="300" aria-label="Savol" data-tr-aria-uz="Savol" data-tr-aria-ru="Вопрос" data-tr-aria-en="Question" placeholder="Savolingizni yozing…" data-tr-uz="Savolingizni yozing…" data-tr-ru="Напишите вопрос…" data-tr-en="Type your question…">
+        <button type="submit" id="aiSend" class="btn-gold" aria-label="Yuborish" data-tr-aria-uz="Yuborish" data-tr-aria-ru="Отправить" data-tr-aria-en="Send"><span data-tr-uz="Yuborish" data-tr-ru="Отправить" data-tr-en="Send">Yuborish</span></button>
+      </form>
+    </section>
+  </div>
+</main>
+
+<script src="/js/csrf.js"></script>
+<script src="/js/assistant.js"></script>
+</body>
+</html>

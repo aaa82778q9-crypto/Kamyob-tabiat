@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{{HEAD}}
+<link rel="icon" href="/img/logo.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0b120c">
+<link rel="apple-touch-icon" href="/img/logo.png">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/platform.css">
+
+
+</head>
+<body {{BODY_ATTRS}}>
+{{HEADER}}
+<main id="main" tabindex="-1">
+<div class="container p-main"><div class="container p-head"><span class="kicker" data-tr-uz="Taqqoslash" data-tr-ru="Сравнение" data-tr-en="Comparison">Taqqoslash</span><h1 data-tr-uz="Turlarni taqqoslash" data-tr-ru="Сравнение видов" data-tr-en="Compare species">Turlarni taqqoslash</h1><p data-tr-uz="2 tadan 4 tagacha turni jadvalda solishtiring." data-tr-ru="Сравните от 2 до 4 видов в таблице." data-tr-en="Compare 2 to 4 species in a table.">2 tadan 4 tagacha turni jadvalda solishtiring.</p></div><div class="f-field" style="max-width:420px;margin-bottom:20px"><label for="cmpPicker" data-tr-uz="Tur qo'shish" data-tr-ru="Добавить вид" data-tr-en="Add species">Tur qo'shish</label><input id="cmpPicker" type="search" autocomplete="off"><ul class="sg-list" id="cmpSug"></ul></div><div id="cmpBox"></div></div>
+</main>
+{{FOOTER}}
+
+<script src="/js/csrf.js"></script>
+<script src="/js/site.js"></script>
+<script src="/js/platform.js"></script>
+</body>
+</html>

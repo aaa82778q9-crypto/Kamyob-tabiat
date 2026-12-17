@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{{HEAD}                                                                                                                                             }
+<link rel="icon" href="/img/logo.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0b120c">
+<link rel="apple-touch-icon" href="/img/logo.png">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/platform.css">
+
+
+</head>
+<body {{BODY_ATTRS}}>
+{{HEADER}}
+<main id="main" tabindex="-1">
+<div class="container p-main"><div class="container p-head"><span class="kicker" data-tr-uz="Raqamli Qizil Kitob" data-tr-ru="Цифровая Красная книга" data-tr-en="Digital Red Book">Raqamli Qizil Kitob</span><h1 data-tr-uz="Turlar katalogi" data-tr-ru="Каталог видов" data-tr-en="Species catalog">Turlar katalogi</h1><p data-tr-uz="Noyob va yo'qolib borayotgan turlar: Qizil Kitob va IUCN holati alohida ko'rsatiladi." data-tr-ru="Редкие и исчезающие виды: статусы Красной книги и МСОП показаны отдельно." data-tr-en="Rare and endangered species: Red Book and IUCN statuses are shown separately.">Noyob va yo'qolib borayotgan turlar: Qizil Kitob va IUCN holati alohida ko'rsatiladi.</p></div>
+<div class="toolbar"><span id="spCount" role="status" aria-live="polite"></span><div class="seg" role="group" aria-label="Mode"><button type="button" data-mode="global" data-tr-uz="Global" data-tr-ru="Глобально" data-tr-en="Global">Global</button><button type="button" data-mode="uzbekistan" data-tr-uz="🇺🇿 O'zbekiston" data-tr-ru="🇺🇿 Узбекистан" data-tr-en="🇺🇿 Uzbekistan">🇺🇿 O'zbekiston</button></div></div>
+<form class="filters" id="catFilters" aria-label="Filtrlar" data-tr-aria-uz="Filtrlar" data-tr-aria-ru="Фильтры" data-tr-aria-en="Filters"></form>
+<div class="sp-grid" id="spGrid" aria-live="polite"></div><div class="pager" id="spPager"></div></div>
+</main>
+{{FOOTER}}
+
+<script src="/js/csrf.js"></script>
+<script src="/js/site.js"></script>
+<script src="/js/platform.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{{HEAD}}
+<link rel="icon" href="/img/logo.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0b120c">
+<link rel="apple-touch-icon" href="/img/logo.png">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/platform.css">
+
+
+</head>
+<body {{BODY_ATTRS}}>
+{{HEADER}}
+<main id="main" tabindex="-1">
+<div class="container p-main"><div class="container p-head"><span class="kicker" data-tr-uz="Ta'lim" data-tr-ru="Образование" data-tr-en="Education">Ta'lim</span><h1 data-tr-uz="Ekologik ta'lim" data-tr-ru="Экологическое образование" data-tr-en="Ecology education">Ekologik ta'lim</h1><p data-tr-uz="Bazadagi haqiqiy ma'lumotlardan tuzilgan viktorina, faktlar va maqolalar." data-tr-ru="Викторина, факты и статьи на основе реальных данных базы." data-tr-en="Quizzes, facts and articles built from real database records.">Bazadagi haqiqiy ma'lumotlardan tuzilgan viktorina, faktlar va maqolalar.</p></div>
+<div class="seg" role="tablist" style="margin-bottom:24px"><button type="button" role="tab" class="active" aria-selected="true" data-tab="quiz" data-tr-uz="Viktorina" data-tr-ru="Викторина" data-tr-en="Quiz">Viktorina</button><button type="button" role="tab" aria-selected="false" data-tab="facts" data-tr-uz="Faktlar" data-tr-ru="Факты" data-tr-en="Facts">Faktlar</button><button type="button" role="tab" aria-selected="false" data-tab="art" data-tr-uz="Maqolalar" data-tr-ru="Статьи" data-tr-en="Articles">Maqolalar</button></div>
+<div id="eduRoot"><div id="paneQuiz" role="tabpanel"></div><div id="paneFacts" role="tabpanel" hidden></div><div id="paneArt" role="tabpanel" hidden></div></div></div>
+</main>
+{{FOOTER}}
+
+<script src="/js/csrf.js"></script>
+<script src="/js/site.js"></script>
+<script src="/js/platform.js"></script>
+</body>
+</html>
