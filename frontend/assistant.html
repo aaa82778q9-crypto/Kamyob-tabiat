@@ -60,7 +60,15 @@
     <section class="ai-chat" aria-label="Suhbat" data-tr-aria-uz="Suhbat" data-tr-aria-ru="Чат" data-tr-aria-en="Chat">
       <div class="ai-log" id="aiLog" role="log" aria-live="polite"></div>
       <div class="ai-chips" id="aiChips"></div>
+      <div class="ai-preview" id="aiPreview" hidden>
+        <img id="aiPreviewImg" alt="">
+        <button type="button" id="aiPreviewDel" aria-label="Rasmni olib tashlash" data-tr-aria-uz="Rasmni olib tashlash" data-tr-aria-ru="Убрать фото" data-tr-aria-en="Remove photo">×</button>
+      </div>
       <form class="ai-form" id="aiForm" autocomplete="off">
+        <input type="file" id="aiFile" accept="image/jpeg,image/png,image/webp" hidden>
+        <button type="button" class="ai-icon" id="aiAttach" aria-label="Rasm yuborish" title="Rasm yuborish" data-tr-aria-uz="Rasm yuborish" data-tr-aria-ru="Отправить фото" data-tr-aria-en="Send a photo" data-tr-title-uz="Rasm yuborish" data-tr-title-ru="Отправить фото" data-tr-title-en="Send a photo">📷</button>
+        <button type="button" class="ai-icon" id="aiMic" aria-label="Ovoz bilan yozish" title="Ovoz bilan yozish" aria-pressed="false" data-tr-aria-uz="Ovoz bilan yozish" data-tr-aria-ru="Голосовой ввод" data-tr-aria-en="Voice input" data-tr-title-uz="Ovoz bilan yozish" data-tr-title-ru="Голосовой ввод" data-tr-title-en="Voice input">🎤</button>
+        <button type="button" class="ai-icon" id="aiSpeak" aria-label="Javoblarni ovoz bilan o'qish" title="Javoblarni ovoz bilan o'qish" aria-pressed="false" data-tr-aria-uz="Javoblarni ovoz bilan o'qish" data-tr-aria-ru="Озвучивать ответы" data-tr-aria-en="Read answers aloud" data-tr-title-uz="Javoblarni ovoz bilan o'qish" data-tr-title-ru="Озвучивать ответы" data-tr-title-en="Read answers aloud">🔇</button>
         <input type="text" id="aiInput" maxlength="300" aria-label="Savol" data-tr-aria-uz="Savol" data-tr-aria-ru="Вопрос" data-tr-aria-en="Question" placeholder="Savolingizni yozing…" data-tr-uz="Savolingizni yozing…" data-tr-ru="Напишите вопрос…" data-tr-en="Type your question…">
         <button type="submit" id="aiSend" class="btn-gold" aria-label="Yuborish" data-tr-aria-uz="Yuborish" data-tr-aria-ru="Отправить" data-tr-aria-en="Send"><span data-tr-uz="Yuborish" data-tr-ru="Отправить" data-tr-en="Send">Yuborish</span></button>
       </form>

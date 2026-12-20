@@ -1,7 +1,7 @@
 // Kamyob Tabiat — ochiq REST API (/api/species, /api/search/*, /api/map/*, /api/statistics va h.k.)
 const { wrap, ApiError, pickLang, paginate, normalize, tr } = require("./lib");
 const Q = require("./query");
-const { csrfToken } = require("./security");
+const { csrfToken, sniffImage } = require("./security");
 const ai = require("./ai");
 const assistant = require("./assistant");
 
@@ -158,8 +158,17 @@ function mountApi(app, ctx) {
   app.post("/api/assistant/ask", ctx.aiLimiter, wrap(async (req, res) => {
     const ds = await dataset.get(), b = req.body || {};
     const hist = Array.isArray(b.history) ? b.history.slice(-4).map((h) => ({ role: h && h.role === "assistant" ? "assistant" : "user", text: String((h && h.text) || "").slice(0, 300) })) : [];
+    // Ixtiyoriy rasm: { mime, data(base64) }. Turi faylning haqiqiy baytlari bo'yicha tekshiriladi (mime'ga ishonilmaydi).
+    let image = null;
+    if (b.image != null) {
+      const data = b.image && typeof b.image.data === "string" ? b.image.data : "";
+      if (!data || data.length > 1_600_000 || !/^[A-Za-z0-9+/]+={0,2}$/.test(data)) throw new ApiError(400, "Rasm yaroqsiz yoki juda katta.", "validation_error");
+      const buf = Buffer.from(data, "base64"), mime = sniffImage(buf);
+      if (!mime || mime === "image/gif") throw new ApiError(400, "Faqat JPG, PNG yoki WebP rasm yuboring.", "validation_error");
+      image = { mime, data };
+    }
     res.setHeader("Cache-Control", "no-store");
-    res.json(await assistant.ask(ctx.env, ds, String(b.q || ""), pickLang(normalize(b.lang)), hist));
+    res.json(await assistant.ask(ctx.env, ds, String(b.q || ""), pickLang(normalize(b.lang)), hist, image));
   }));
 
   // ---- taqqoslash ----

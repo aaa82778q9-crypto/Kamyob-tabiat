@@ -11,7 +11,12 @@
   };
   var $ = function (s) { return document.querySelector(s); };
   var log = $("#aiLog"), form = $("#aiForm"), input = $("#aiInput"), send = $("#aiSend"), chips = $("#aiChips");
-  var chat = [], busy = false;
+  var X = {
+    uz: { photoBad: "Faqat JPG, PNG yoki WebP rasm yuboring.", photoBig: "Rasm juda katta yoki o'qib bo'lmadi. Boshqa rasm tanlang.", nomic: "Bu brauzerda ovozli kiritish ishlamaydi. Chrome yoki Edge'dan foydalaning.", micDenied: "Mikrofonga ruxsat berilmadi. Brauzer sozlamalaridan mikrofonga ruxsat bering.", novoice: "Qurilmangizda o'zbekcha ovoz topilmadi, shuning uchun javob matn ko'rinishida. Rus yoki ingliz tilida ovoz ishlaydi.", listening: "Tinglayapman…", attach: "Rasm yuborish", mic: "Ovoz bilan yozish", speak: "Javoblarni ovoz bilan o'qish", del: "Rasmni olib tashlash", photoQ: "Bu nima?" },
+    ru: { photoBad: "Отправьте фото в формате JPG, PNG или WebP.", photoBig: "Фото слишком большое или не читается. Выберите другое.", nomic: "В этом браузере голосовой ввод не работает. Используйте Chrome или Edge.", micDenied: "Нет доступа к микрофону. Разрешите его в настройках браузера.", novoice: "На устройстве нет узбекского голоса, поэтому ответ только текстом. Русский и английский озвучиваются.", listening: "Слушаю…", attach: "Отправить фото", mic: "Голосовой ввод", speak: "Озвучивать ответы", del: "Убрать фото", photoQ: "Что это?" },
+    en: { photoBad: "Please send a JPG, PNG or WebP photo.", photoBig: "The photo is too large or unreadable. Pick another one.", nomic: "Voice input does not work in this browser. Use Chrome or Edge.", micDenied: "Microphone access was denied. Allow it in your browser settings.", novoice: "No Uzbek voice found on this device, so the answer stays as text. Russian and English can be read aloud.", listening: "Listening…", attach: "Send a photo", mic: "Voice input", speak: "Read answers aloud", del: "Remove photo", photoQ: "What is this?" }
+  };
+  var chat = [], busy = false, pending = null, viaVoice = false;
   function lang() { var l = ""; try { l = localStorage.getItem("kt_lang") || ""; } catch (e) {} return UI[l] ? l : (UI[document.documentElement.lang] ? document.documentElement.lang : "uz"); }
   function t() { return UI[lang()]; }
 
@@ -53,24 +58,30 @@
     d.innerHTML = '<span class="ai-typing"><i></i><i></i><i></i></span>'; log.appendChild(d); log.scrollTop = log.scrollHeight; return d;
   }
   function ask(q) {
-    q = String(q || "").trim(); if (!q || busy) return;
+    q = String(q || "").trim(); if ((!q && !pending) || busy) return;
+    var img = pending; pending = null; showPreview();
+    var spoken = viaVoice; viaVoice = false; cancelSpeech();
     busy = true; send.disabled = true; input.value = "";
-    add("me", q);
+    var me = document.createElement("div"); me.className = "ai-msg me";
+    if (img) { var pic = document.createElement("img"); pic.className = "ai-pic"; pic.alt = ""; pic.src = img.preview; me.appendChild(pic); }
+    me.appendChild(document.createTextNode(q || X[lang()].photoQ)); log.appendChild(me); log.scrollTop = log.scrollHeight;
     var tp = typing();
     fetch("/api/csrf", { credentials: "same-origin" })
       .then(function (r) { if (!r.ok) throw new Error(t().err); return r.json(); })
       .then(function (csrf) {
         var headers = { "Content-Type": "application/json" };
         if (csrf.token) headers["X-CSRF-Token"] = csrf.token;
-        return fetch("/api/assistant/ask", { method: "POST", headers: headers, credentials: "same-origin", body: JSON.stringify({ q: q, lang: lang(), history: chat.slice(-4) }) });
+        return fetch("/api/assistant/ask", { method: "POST", headers: headers, credentials: "same-origin", body: JSON.stringify({ q: q, lang: lang(), history: chat.slice(-4), image: img ? { mime: img.mime, data: img.data } : undefined }) });
       })
       .then(function (r) { return r.json().then(function (d) { if (!r.ok) throw new Error(d.error || "err"); return d; }); })
       .then(function (d) {
         tp.remove();
         var box = add("bot" + (d.on_topic === false ? " warn" : ""), d.answer || t().err);
         if (d.on_topic !== false) addRefs(box, d.references);
-        chat.push({ role: "user", text: q }); chat.push({ role: "assistant", text: String(d.answer || "").slice(0, 300) });
+        chat.push({ role: "user", text: q || (img ? "[photo]" : "") }); chat.push({ role: "assistant", text: String(d.answer || "").slice(0, 300) });
         if (chat.length > 8) chat = chat.slice(-8);
+        if (d.need_photo && !img) { attach.classList.add("hint"); setTimeout(function () { attach.classList.remove("hint"); }, 4000); }
+        if (d.on_topic !== false && d.answer && (speakOn || spoken)) speak(String(d.answer));
       })
       .catch(function (e) { tp.remove(); add("bot warn", (e && e.message && e.message !== "err" && e.message.length < 160) ? e.message : t().err); })
       .then(function () { busy = false; send.disabled = false; input.focus(); });
@@ -103,6 +114,98 @@
   });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") $("#aiClose").click(); });
 
+  // ---- Rasm yuborish ----
+  var attach = $("#aiAttach"), fileIn = $("#aiFile"), mic = $("#aiMic"), spk = $("#aiSpeak"), prev = $("#aiPreview"), prevImg = $("#aiPreviewImg"), prevDel = $("#aiPreviewDel");
+  function showPreview() {
+    if (pending) { prevImg.src = pending.preview; prev.hidden = false; } else { prevImg.removeAttribute("src"); prev.hidden = true; }
+  }
+  // Rasm brauzerda kichraytiriladi (eng uzun tomoni 1024px, JPEG): server 1,6 MB dan katta rasmni qabul qilmaydi.
+  function prepImage(file) {
+    return new Promise(function (resolve, reject) {
+      if (!file || !/^image\/(jpeg|png|webp)$/.test(file.type)) return reject(new Error("type"));
+      var url = URL.createObjectURL(file), im = new Image();
+      im.onload = function () {
+        var s = Math.min(1, 1024 / Math.max(im.width, im.height)), c = document.createElement("canvas");
+        c.width = Math.max(1, Math.round(im.width * s)); c.height = Math.max(1, Math.round(im.height * s));
+        var g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(im, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        var q = 0.85, d;
+        do { d = c.toDataURL("image/jpeg", q); q -= 0.15; } while (d.length > 1500000 && q > 0.3);
+        if (d.length > 1500000) return reject(new Error("big"));
+        resolve({ mime: "image/jpeg", data: d.split(",")[1], preview: d });
+      };
+      im.onerror = function () { URL.revokeObjectURL(url); reject(new Error("bad")); };
+      im.src = url;
+    });
+  }
+  attach.addEventListener("click", function () { fileIn.click(); });
+  fileIn.addEventListener("change", function () {
+    var f = fileIn.files && fileIn.files[0]; fileIn.value = ""; if (!f) return;
+    prepImage(f).then(function (p) { pending = p; showPreview(); input.focus(); })
+      .catch(function (e) { add("bot warn", e && e.message === "type" ? X[lang()].photoBad : X[lang()].photoBig); });
+  });
+  prevDel.addEventListener("click", function () { pending = null; showPreview(); });
+
+  // ---- Ovozli kiritish (brauzerning o'z nutq tanish xizmati) ----
+  var LOC = { uz: "uz-UZ", ru: "ru-RU", en: "en-US" };
+  var SR = window.SpeechRecognition || window.webkitSpeechRecognition, rec = null, listening = false;
+  function stopMic() { if (rec) { try { rec.stop(); } catch (e) {} } }
+  mic.addEventListener("click", function () {
+    if (!SR) { add("bot warn", X[lang()].nomic); return; }
+    if (listening) { stopMic(); return; }
+    cancelSpeech();
+    var finalText = "", r = new SR(); rec = r;
+    r.lang = LOC[lang()]; r.interimResults = true; r.continuous = false; r.maxAlternatives = 1;
+    r.onstart = function () { listening = true; mic.classList.add("rec"); mic.setAttribute("aria-pressed", "true"); input.placeholder = X[lang()].listening; };
+    r.onresult = function (e) {
+      var all = ""; finalText = "";
+      for (var i = 0; i < e.results.length; i++) { all += e.results[i][0].transcript; if (e.results[i].isFinal) finalText += e.results[i][0].transcript; }
+      input.value = all.slice(0, 300);
+    };
+    r.onerror = function (e) { if (e.error === "not-allowed" || e.error === "service-not-allowed") add("bot warn", X[lang()].micDenied); };
+    r.onend = function () {
+      listening = false; mic.classList.remove("rec"); mic.setAttribute("aria-pressed", "false"); applyLang();
+      var txt = (finalText || input.value).trim();
+      if (txt) { viaVoice = true; ask(txt); }
+    };
+    try { r.start(); } catch (e) { listening = false; }
+  });
+  if (!SR) mic.title = X[lang()].nomic;
+
+  // ---- Javobni ovoz bilan o'qish (brauzerning o'z ovozlari) ----
+  var synth = window.speechSynthesis, speakOn = false, warnedVoice = false;
+  try { speakOn = localStorage.getItem("kt_ai_speak") === "1"; } catch (e) {}
+  function cancelSpeech() { if (synth) { try { synth.cancel(); } catch (e) {} } }
+  function pickVoice(l) {
+    var vs = synth.getVoices() || [], code = LOC[l].toLowerCase();
+    for (var i = 0; i < vs.length; i++) if (String(vs[i].lang).toLowerCase().replace("_", "-") === code) return vs[i];
+    for (var j = 0; j < vs.length; j++) if (String(vs[j].lang).toLowerCase().indexOf(l) === 0) return vs[j];
+    return null;
+  }
+  function speak(text) {
+    if (!synth) return;
+    var l = lang(), v = pickVoice(l);
+    if (!v && l === "uz") { if (!warnedVoice) { warnedVoice = true; add("bot warn", X.uz.novoice); } return; }
+    cancelSpeech();
+    var u = new SpeechSynthesisUtterance(text.replace(/\s+/g, " ").slice(0, 700)); u.lang = LOC[l]; if (v) u.voice = v;
+    synth.speak(u);
+  }
+  function syncSpeak() { spk.textContent = speakOn ? "🔊" : "🔇"; spk.setAttribute("aria-pressed", speakOn ? "true" : "false"); }
+  if (!synth) spk.hidden = true;
+  spk.addEventListener("click", function () {
+    speakOn = !speakOn; try { localStorage.setItem("kt_ai_speak", speakOn ? "1" : "0"); } catch (e) {}
+    if (!speakOn) cancelSpeech(); syncSpeak();
+  });
+  syncSpeak();
+  window.addEventListener("pagehide", cancelSpeech);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") { stopMic(); cancelSpeech(); } });
+
+  var origApply = applyLang;
+  applyLang = function () {
+    origApply(); var x = X[lang()];
+    attach.title = x.attach; mic.title = x.mic; spk.title = x.speak; prevDel.title = x.del;
+    attach.setAttribute("aria-label", x.attach); mic.setAttribute("aria-label", x.mic); spk.setAttribute("aria-label", x.speak); prevDel.setAttribute("aria-label", x.del);
+  };
   applyLang();
   add("bot", t().hello);
   input.focus();

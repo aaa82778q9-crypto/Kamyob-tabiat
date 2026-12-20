@@ -73,6 +73,8 @@ app.use((req, res, next) => {
   }).catch(() => next());
 });
 const PUBLIC_SITE = /^(1|true|yes)$/i.test(process.env.PUBLIC_SITE || "");
+// AI yordamchi rasm (base64) qabul qiladi, shuning uchun faqat shu yo'l uchun kattaroq limit; qolgan hamma yo'llarda 32 KB.
+app.use("/api/assistant/ask", express.json({ limit: "2mb" }));
 app.use(express.json({ limit: "32kb" }));
 app.use(express.urlencoded({ extended: false, limit: "32kb" }));
 
