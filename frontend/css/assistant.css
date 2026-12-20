@@ -94,3 +94,12 @@ body.ai-page.light-mode .lang-switch button.active{background:#7a5410;color:#fff
 /* mobil: sayt umumiy CSS'i til tugmalarini yashirmasin */
 .ai-top .lang-switch{display:inline-flex!important;position:static}
 @media (max-width:420px){.ai-top .brand-word{display:none}}
+
+/* telefon: yozish maydoni butun qatorni egallaydi, tugmalar uning tagida (aks holda maydon siqilib ko'rinmay qoladi) */
+@media (max-width:640px){
+  .ai-form{flex-wrap:wrap;gap:10px;padding:12px 14px 14px}
+  .ai-form input[type="text"]{order:-1;flex:1 1 100%;font-size:16px;padding:13px 18px}
+  .ai-form .ai-icon{width:44px;height:44px}
+  .ai-form #aiSend{flex:1 1 auto;min-width:96px;height:44px;margin-left:auto}
+  .ai-preview{padding:10px 14px 0}
+}
